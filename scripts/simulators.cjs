@@ -4,7 +4,7 @@ const sim=(args,timeout=180000)=>cp.execFileSync('xcrun',['simctl',...args],{enc
 const inventory=JSON.parse(sim(['list','devices','available','--json']));const runtimes=Object.keys(inventory.devices).filter(x=>x.includes('.iOS-')).sort((a,b)=>b.localeCompare(a,undefined,{numeric:true}));
 let safariServer;
 async function startServer(){
- const log=fs.openSync(path.join(dir,'safaridriver-startup.log'),'a');
+ const log=fs.openSync(path.join(dir,'safaridriver-startup.txt'),'a');
  safariServer=cp.spawn('/usr/bin/safaridriver',['--port','4444','--diagnose'],{stdio:['ignore',log,log]});
  let spawnError;safariServer.on('error',e=>{spawnError=e});
  for(let attempt=0;attempt<30;attempt++){
@@ -15,7 +15,7 @@ async function startServer(){
  throw Error('Explicit native safaridriver did not become ready; inspect startup log');
 }
 (async()=>{const results=[];await startServer();for(const type of ['iPhone','iPad']){let driver,device,runtime;const result={startedAt:new Date().toISOString(),target:target.href,testKind:'Safari-in-iOS-iPadOS-Simulator',physicalDevice:false,deviceType:type};try{
-for(const r of runtimes){device=inventory.devices[r].find(d=>d.isAvailable&&d.name.startsWith(type));if(device){runtime=r;break;}}if(!device)throw Error('No available '+type+' simulator');result.device={name:device.name,runtime};sim(['boot',device.udid],60000);sim(['bootstatus',device.udid,'-b']);
+for(const r of runtimes){device=inventory.devices[r].find(d=>d.isAvailable&&d.name.startsWith(type));if(device){runtime=r;break;}}if(!device)throw Error('No available '+type+' simulator');result.device={name:device.name,runtime};sim(['boot',device.udid],60000);sim(['bootstatus',device.udid,'-b']);cp.execFileSync('open',['-a','Simulator','--args','-CurrentDeviceUDID',device.udid],{timeout:30000});sim(['launch',device.udid,'com.apple.mobilesafari'],30000);sim(['openurl',device.udid,target.href],30000);await new Promise(r=>setTimeout(r,5000));sim(['io',device.udid,'screenshot',path.join(dir,type+'-native-before-driver.png')],30000);result.nativeNavigation={urlRequested:target.href,screenshot:type+'-native-before-driver.png',readiness:'native launch and 5 second wait; DOM not yet verified'};
 driver=await new Builder().usingServer('http://127.0.0.1:4444').withCapabilities({browserName:'safari',platformName:'iOS','safari:useSimulator':true,'safari:deviceUDID':device.udid}).build();const caps=await driver.getCapabilities();result.browser=Object.fromEntries(['browserName','browserVersion','platformName','safari:platformVersion'].map(k=>[k,caps.get(k)]));await driver.manage().setTimeouts({pageLoad:60000,script:15000});await driver.get(target.href);await driver.executeScript('document.addEventListener("submit",function(e){e.preventDefault()},true)');
 for(const button of await driver.findElements(By.css('.mhcookie-accept-required')))if(await button.isDisplayed()){await button.click();break;}
 await driver.executeAsyncScript('const done=arguments[arguments.length-1];Promise.race([document.fonts.ready,new Promise(r=>setTimeout(r,8000))]).then(()=>done())');
