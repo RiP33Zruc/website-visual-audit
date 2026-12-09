@@ -13,6 +13,7 @@ on:
           - desktop
           - batch
           - batch-initial
+          - focused
           - simulators
         default: desktop
       simulator_runtime:
@@ -72,6 +73,9 @@ jobs:
           TARGET_URL: ${{ inputs.url }}
           SIMULATOR_RUNTIME: ${{ inputs.simulator_runtime }}
         run: node scripts/simulators.cjs
+      - name: Verify settled sections in real Safari
+        if: inputs.mode == 'focused'
+        run: node scripts/safari-focused.cjs
       - name: Save ordinary results without artifact or cache storage
         if: always()
         run: |
