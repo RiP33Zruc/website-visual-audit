@@ -13,6 +13,13 @@ on:
           - desktop
           - simulators
         default: desktop
+      simulator_runtime:
+        description: Prefer installed iOS 18.6 or the latest installed runtime
+        type: choice
+        options:
+          - stable
+          - latest
+        default: stable
 permissions:
   contents: write
 concurrency:
@@ -38,6 +45,7 @@ jobs:
           mkdir -p "results/run-$GITHUB_RUN_ID"
           xcrun simctl list devices available --json > "results/run-$GITHUB_RUN_ID/simulator-inventory.json"
           sw_vers > "results/run-$GITHUB_RUN_ID/macos.txt"
+          xcodebuild -version > "results/run-$GITHUB_RUN_ID/xcode.txt"
       - run: sudo safaridriver --enable
       - name: Test real Safari
         if: inputs.mode == 'desktop'
@@ -48,6 +56,7 @@ jobs:
         if: inputs.mode == 'simulators'
         env:
           TARGET_URL: ${{ inputs.url }}
+          SIMULATOR_RUNTIME: ${{ inputs.simulator_runtime }}
         run: node scripts/simulators.cjs
       - name: Save ordinary results without artifact or cache storage
         if: always()
