@@ -1,0 +1,178 @@
+{
+  "images": [
+    {
+      "height": 231.984375,
+      "aspectRatio": "auto",
+      "id": "",
+      "src": "https://viva.richard-polak.cz/wp-content/themes/bricks-child/assets/img/clouds/bm_vivamarketing_podklady_webdesign_1_1_cloud4.svg",
+      "width": 768,
+      "objectFit": "fill",
+      "maxHeight": "none",
+      "complete": true,
+      "maxWidth": "none",
+      "naturalWidth": 300,
+      "naturalHeight": 90
+    },
+    {
+      "height": 202.984375,
+      "aspectRatio": "auto",
+      "id": "",
+      "src": "https://viva.richard-polak.cz/wp-content/themes/bricks-child/assets/img/clouds/bm_vivamarketing_podklady_webdesign_1_1_cloud2.svg",
+      "width": 672,
+      "objectFit": "fill",
+      "maxHeight": "none",
+      "complete": true,
+      "maxWidth": "none",
+      "naturalWidth": 300,
+      "naturalHeight": 90
+    },
+    {
+      "height": 202.078125,
+      "aspectRatio": "auto",
+      "id": "",
+      "src": "https://viva.richard-polak.cz/wp-content/themes/bricks-child/assets/img/clouds/bm_vivamarketing_podklady_webdesign_1_1_cloud1.svg",
+      "width": 672,
+      "objectFit": "fill",
+      "maxHeight": "none",
+      "complete": true,
+      "maxWidth": "none",
+      "naturalWidth": 300,
+      "naturalHeight": 90
+    },
+    {
+      "height": 47.984375,
+      "aspectRatio": "auto",
+      "id": "",
+      "src": "https://viva.richard-polak.cz/wp-content/uploads/2025/10/logo-invert.svg",
+      "width": 150.390625,
+      "objectFit": "fill",
+      "maxHeight": "48px",
+      "complete": true,
+      "maxWidth": "100%",
+      "naturalWidth": 2256,
+      "naturalHeight": 720
+    },
+    {
+      "height": 752.625,
+      "aspectRatio": "16 / 9",
+      "id": "brxe-crewim",
+      "src": "https://viva.richard-polak.cz/wp-content/uploads/2026/12/DSC02242-1024x683.jpg",
+      "width": 1338,
+      "objectFit": "cover",
+      "maxHeight": "none",
+      "complete": true,
+      "maxWidth": "100%",
+      "naturalWidth": 1024,
+      "naturalHeight": 683
+    },
+    {
+      "height": 449.25,
+      "aspectRatio": "auto 1024 / 683",
+      "id": "brxe-nxtxnj",
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201024%20683'%3E%3C/svg%3E",
+      "width": 672.5625,
+      "objectFit": "fill",
+      "maxHeight": "none",
+      "complete": true,
+      "maxWidth": "100%",
+      "naturalWidth": 224,
+      "naturalHeight": 150
+    },
+    {
+      "height": 0,
+      "aspectRatio": "auto",
+      "id": "brxe-vlwxij",
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201%201'%3E%3C/svg%3E",
+      "width": 0,
+      "objectFit": "fill",
+      "maxHeight": "none",
+      "complete": true,
+      "maxWidth": "100%",
+      "naturalWidth": 150,
+      "naturalHeight": 150
+    },
+    {
+      "height": 0,
+      "aspectRatio": "auto",
+      "id": "brxe-mthrpl",
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201%201'%3E%3C/svg%3E",
+      "width": 0,
+      "objectFit": "fill",
+      "maxHeight": "none",
+      "complete": true,
+      "maxWidth": "100%",
+      "naturalWidth": 150,
+      "naturalHeight": 150
+    },
+    {
+      "height": 0,
+      "aspectRatio": "auto",
+      "id": "brxe-uyrxli",
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201%201'%3E%3C/svg%3E",
+      "width": 0,
+      "objectFit": "fill",
+      "maxHeight": "none",
+      "complete": true,
+      "maxWidth": "100%",
+      "naturalWidth": 150,
+      "naturalHeight": 150
+    },
+    {
+      "height": 52,
+      "aspectRatio": "auto",
+      "id": "",
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201%201'%3E%3C/svg%3E",
+      "width": 0,
+      "objectFit": "fill",
+      "maxHeight": "52px",
+      "complete": false,
+      "maxWidth": "100%",
+      "naturalWidth": 0,
+      "naturalHeight": 0
+    },
+    {
+      "height": 60,
+      "aspectRatio": "auto",
+      "id": "",
+      "src": "https://viva.richard-polak.cz/wp-content/uploads/2025/10/logo-invert.svg",
+      "width": 188,
+      "objectFit": "fill",
+      "maxHeight": "60px",
+      "complete": true,
+      "maxWidth": "100%",
+      "naturalWidth": 2256,
+      "naturalHeight": 720
+    },
+    {
+      "height": 50,
+      "aspectRatio": "auto",
+      "id": "mhcookie-dialog-logo",
+      "src": "https://viva.richard-polak.cz/wp-content/uploads/2025/10/favicon.png",
+      "width": 50,
+      "objectFit": "fill",
+      "maxHeight": "50px",
+      "complete": true,
+      "maxWidth": "100%",
+      "naturalWidth": 1181,
+      "naturalHeight": 1181
+    }
+  ],
+  "fonts": "loaded",
+  "title": "O nás - Výkonnostní online marketing - ViVa marketing",
+  "document": {
+    "width": 1905,
+    "height": 5581,
+    "clientWidth": 1905
+  },
+  "cssSupport": {
+    "bevel": false,
+    "dvh": true,
+    "svh": true
+  },
+  "viewport": {
+    "width": 1920,
+    "dpr": 1,
+    "height": 1080
+  },
+  "url": "https://viva.richard-polak.cz/o-nas/"
+}
