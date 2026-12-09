@@ -4,7 +4,7 @@ Small, reusable scripts for on-demand, read-only website audits. Initial workflo
 
 ## Cost constraints
 - Public repository only; the job refuses to run in a private repository.
-- Fixed standard `macos-15` runner. No larger or paid runners.
+- Standard runner choice limited to `macos-15` and `macos-15-intel`. No larger or paid runners.
 - Manual `workflow_dispatch` only. No schedule, push trigger, or automatic reruns.
 - No Actions cache and no uploaded Actions artifacts.
 - Ordinary screenshots, measurements, and environment information are committed under `results/run-<id>/` in this public repository.
@@ -21,3 +21,6 @@ Local use on a Mac: `npm ci`, enable Safari remote automation, then `TARGET_URL=
 This is a pilot, not a complete audit or a claim that the site passed. Desktop Safari in a hosted macOS environment is not a physical Mac display test. iOS/iPadOS Simulator inventory only records available devices; it does not demonstrate a simulator test. No physical iPhone or iPad is tested.
 
 No forms are submitted, no files uploaded, and no site content or settings changed. A supported cookie control may be used in the isolated browser session. Only public frontend data is recorded. Do not commit credentials, private configuration, authenticated sessions, or WordPress/MCP exports.
+
+## Simulator pilot outcome (2026-12-09)
+Desktop Safari succeeded in run48343404129. Simulator attempts on both standard ARM and Intel runners did not reach a verified webpage. Final Intel run48361108222 timed out at iPhone bootstatus and iPad boot. Treat simulator support as unavailable in this tested setup, not as a website failure. Results and command diagnostics are preserved under results/. No further retries run automatically.
