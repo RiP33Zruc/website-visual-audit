@@ -1,0 +1,2428 @@
+{
+  "scrollY": 1936,
+  "fonts": "loaded",
+  "selector": "#brxe-nfepqv",
+  "cookieVisible": false,
+  "nodes": [
+    {
+      "opacity": "1",
+      "id": "brxe-nfepqv",
+      "src": null,
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-nfepqv",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "SECTION",
+      "text": "Jsme partnerySpolupracujeme s předními platformami výkonnostního marketingu. Držíme krok s nejnovějšími nástroji a pravidelně obnovujeme naše odborné certifikac",
+      "complete": null,
+      "naturalWidth": null,
+      "rect": {
+        "y": 100.40625,
+        "w": 1905,
+        "x": 0,
+        "h": 587
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "0",
+      "id": "brxe-cudpoj",
+      "src": null,
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-cudpoj",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "0",
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 18)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "grid",
+          "id": "brxe-jlqscz",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-cbaeap",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-nfepqv",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "H2",
+      "text": "Jsme partnery",
+      "complete": null,
+      "naturalWidth": null,
+      "rect": {
+        "y": 239.746337890625,
+        "w": 633.0799560546875,
+        "x": 288.9599914550781,
+        "h": 131.31982421875
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "0.88",
+      "id": "",
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20388%20222'%3E%3C/svg%3E",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "0.88",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, -2465.503906, 0)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-ptview",
+          "animation": "none",
+          "maskImage": "linear-gradient(to right, rgba(0, 0, 0, 0), rgb(0, 0, 0) 16%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0))",
+          "opacity": "0",
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 16)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-jonddo",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-cbaeap",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-nfepqv",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "IMG",
+      "text": null,
+      "complete": true,
+      "naturalWidth": 139,
+      "rect": {
+        "y": 467.206298828125,
+        "w": 137.016357421875,
+        "x": -2120.2939453125,
+        "h": 78.39990234375
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "0.88",
+      "id": "",
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20317%20304'%3E%3C/svg%3E",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "0.88",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, -2465.503906, 0)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-ptview",
+          "animation": "none",
+          "maskImage": "linear-gradient(to right, rgba(0, 0, 0, 0), rgb(0, 0, 0) 16%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0))",
+          "opacity": "0",
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 16)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-jonddo",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-cbaeap",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-nfepqv",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "IMG",
+      "text": null,
+      "complete": true,
+      "naturalWidth": 83,
+      "rect": {
+        "y": 467.206298828125,
+        "w": 81.7381591796875,
+        "x": -1904.8775634765625,
+        "h": 78.39990234375
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "0.88",
+      "id": "",
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20250'%3E%3C/svg%3E",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "0.88",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, -2465.503906, 0)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-ptview",
+          "animation": "none",
+          "maskImage": "linear-gradient(to right, rgba(0, 0, 0, 0), rgb(0, 0, 0) 16%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0))",
+          "opacity": "0",
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 16)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-jonddo",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-cbaeap",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-nfepqv",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "IMG",
+      "text": null,
+      "complete": true,
+      "naturalWidth": 160,
+      "rect": {
+        "y": 467.206298828125,
+        "w": 156.800048828125,
+        "x": -1744.739501953125,
+        "h": 78.39990234375
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "0.88",
+      "id": "",
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20250'%3E%3C/svg%3E",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "0.88",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, -2465.503906, 0)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-ptview",
+          "animation": "none",
+          "maskImage": "linear-gradient(to right, rgba(0, 0, 0, 0), rgb(0, 0, 0) 16%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0))",
+          "opacity": "0",
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 16)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-jonddo",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-cbaeap",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-nfepqv",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "IMG",
+      "text": null,
+      "complete": true,
+      "naturalWidth": 160,
+      "rect": {
+        "y": 467.206298828125,
+        "w": 156.7999267578125,
+        "x": -1509.5394287109375,
+        "h": 78.39990234375
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "0.88",
+      "id": "",
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20250'%3E%3C/svg%3E",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "0.88",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, -2465.503906, 0)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-ptview",
+          "animation": "none",
+          "maskImage": "linear-gradient(to right, rgba(0, 0, 0, 0), rgb(0, 0, 0) 16%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0))",
+          "opacity": "0",
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 16)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-jonddo",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-cbaeap",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-nfepqv",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "IMG",
+      "text": null,
+      "complete": true,
+      "naturalWidth": 160,
+      "rect": {
+        "y": 467.206298828125,
+        "w": 156.800048828125,
+        "x": -1274.3394775390625,
+        "h": 78.39990234375
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "0.88",
+      "id": "",
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20250'%3E%3C/svg%3E",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "0.88",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, -2465.503906, 0)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-ptview",
+          "animation": "none",
+          "maskImage": "linear-gradient(to right, rgba(0, 0, 0, 0), rgb(0, 0, 0) 16%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0))",
+          "opacity": "0",
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 16)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-jonddo",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-cbaeap",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-nfepqv",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "IMG",
+      "text": null,
+      "complete": true,
+      "naturalWidth": 160,
+      "rect": {
+        "y": 467.206298828125,
+        "w": 156.7999267578125,
+        "x": -1039.139404296875,
+        "h": 78.39990234375
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "0.88",
+      "id": "",
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20250'%3E%3C/svg%3E",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "0.88",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, -2465.503906, 0)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-ptview",
+          "animation": "none",
+          "maskImage": "linear-gradient(to right, rgba(0, 0, 0, 0), rgb(0, 0, 0) 16%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0))",
+          "opacity": "0",
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 16)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-jonddo",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-cbaeap",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-nfepqv",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "IMG",
+      "text": null,
+      "complete": true,
+      "naturalWidth": 160,
+      "rect": {
+        "y": 467.206298828125,
+        "w": 156.79998779296875,
+        "x": -803.939453125,
+        "h": 78.39990234375
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "0.88",
+      "id": "brxe-drwgoe",
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20388%20222'%3E%3C/svg%3E",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-drwgoe",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "0.88",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, -2465.503906, 0)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-ptview",
+          "animation": "none",
+          "maskImage": "linear-gradient(to right, rgba(0, 0, 0, 0), rgb(0, 0, 0) 16%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0))",
+          "opacity": "0",
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 16)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-jonddo",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-cbaeap",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-nfepqv",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "IMG",
+      "text": null,
+      "complete": true,
+      "naturalWidth": 139,
+      "rect": {
+        "y": 467.206298828125,
+        "w": 137.0162353515625,
+        "x": -556.9794311523438,
+        "h": 78.384521484375
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "0.88",
+      "id": "brxe-pxlykm",
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20317%20304'%3E%3C/svg%3E",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-pxlykm",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "0.88",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, -2465.503906, 0)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-ptview",
+          "animation": "none",
+          "maskImage": "linear-gradient(to right, rgba(0, 0, 0, 0), rgb(0, 0, 0) 16%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0))",
+          "opacity": "0",
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 16)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-jonddo",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-cbaeap",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-nfepqv",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "IMG",
+      "text": null,
+      "complete": true,
+      "naturalWidth": 83,
+      "rect": {
+        "y": 467.206298828125,
+        "w": 81.73812866210938,
+        "x": -318.043212890625,
+        "h": 78.384521484375
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "0.88",
+      "id": "brxe-wrjotl",
+      "src": "https://viva.richard-polak.cz/wp-content/uploads/2026/01/Ecomail.png",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-wrjotl",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "0.88",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, -2465.503906, 0)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-ptview",
+          "animation": "none",
+          "maskImage": "linear-gradient(to right, rgba(0, 0, 0, 0), rgb(0, 0, 0) 16%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0))",
+          "opacity": "0",
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 16)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-jonddo",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-cbaeap",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-nfepqv",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "IMG",
+      "text": null,
+      "complete": true,
+      "naturalWidth": 500,
+      "rect": {
+        "y": 467.206298828125,
+        "w": 156.79998779296875,
+        "x": -134.38507080078125,
+        "h": 78.39990234375
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "0.88",
+      "id": "brxe-twkqye",
+      "src": "https://viva.richard-polak.cz/wp-content/uploads/2026/01/Smartemailing.png",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-twkqye",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "0.88",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, -2465.503906, 0)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-ptview",
+          "animation": "none",
+          "maskImage": "linear-gradient(to right, rgba(0, 0, 0, 0), rgb(0, 0, 0) 16%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0))",
+          "opacity": "0",
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 16)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-jonddo",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-cbaeap",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-nfepqv",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "IMG",
+      "text": null,
+      "complete": true,
+      "naturalWidth": 500,
+      "rect": {
+        "y": 467.206298828125,
+        "w": 156.79998779296875,
+        "x": 124.33492279052734,
+        "h": 78.39990234375
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "0.88",
+      "id": "brxe-vjfqzn",
+      "src": "https://viva.richard-polak.cz/wp-content/uploads/2026/03/Leadhub.png",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-vjfqzn",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "0.88",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, -2465.503906, 0)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-ptview",
+          "animation": "none",
+          "maskImage": "linear-gradient(to right, rgba(0, 0, 0, 0), rgb(0, 0, 0) 16%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0))",
+          "opacity": "0",
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 16)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-jonddo",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-cbaeap",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-nfepqv",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "IMG",
+      "text": null,
+      "complete": true,
+      "naturalWidth": 500,
+      "rect": {
+        "y": 467.206298828125,
+        "w": 156.79998779296875,
+        "x": 383.054931640625,
+        "h": 78.39990234375
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "0.88",
+      "id": "brxe-nfzhbw",
+      "src": "https://viva.richard-polak.cz/wp-content/uploads/2026/01/Mergado.png",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-nfzhbw",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "0.88",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, -2465.503906, 0)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-ptview",
+          "animation": "none",
+          "maskImage": "linear-gradient(to right, rgba(0, 0, 0, 0), rgb(0, 0, 0) 16%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0))",
+          "opacity": "0",
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 16)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-jonddo",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-cbaeap",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-nfepqv",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "IMG",
+      "text": null,
+      "complete": true,
+      "naturalWidth": 500,
+      "rect": {
+        "y": 467.206298828125,
+        "w": 156.800048828125,
+        "x": 641.77490234375,
+        "h": 78.39990234375
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "0.88",
+      "id": "brxe-kybekw",
+      "src": "https://viva.richard-polak.cz/wp-content/uploads/2026/04/Shoptet_Partner_white_all.png",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-kybekw",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "0.88",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, -2465.503906, 0)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-ptview",
+          "animation": "none",
+          "maskImage": "linear-gradient(to right, rgba(0, 0, 0, 0), rgb(0, 0, 0) 16%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0))",
+          "opacity": "0",
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 16)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-jonddo",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-cbaeap",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-nfepqv",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "IMG",
+      "text": null,
+      "complete": true,
+      "naturalWidth": 500,
+      "rect": {
+        "y": 467.206298828125,
+        "w": 156.79998779296875,
+        "x": 900.4949340820312,
+        "h": 78.39990234375
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "0.88",
+      "id": "",
+      "src": "https://viva.richard-polak.cz/wp-content/uploads/2026/04/MBP_Badge_-_Dark_backgrounds@1x.png",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "0.88",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, -2465.503906, 0)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-ptview",
+          "animation": "none",
+          "maskImage": "linear-gradient(to right, rgba(0, 0, 0, 0), rgb(0, 0, 0) 16%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0))",
+          "opacity": "0",
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 16)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-jonddo",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-cbaeap",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-nfepqv",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "IMG",
+      "text": null,
+      "complete": true,
+      "naturalWidth": 388,
+      "rect": {
+        "y": 467.206298828125,
+        "w": 137.0162353515625,
+        "x": 1147.4549560546875,
+        "h": 78.39990234375
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "0.88",
+      "id": "",
+      "src": "https://viva.richard-polak.cz/wp-content/uploads/2026/04/Partner-RGB.png",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "0.88",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, -2465.503906, 0)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-ptview",
+          "animation": "none",
+          "maskImage": "linear-gradient(to right, rgba(0, 0, 0, 0), rgb(0, 0, 0) 16%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0))",
+          "opacity": "0",
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 16)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-jonddo",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-cbaeap",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-nfepqv",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "IMG",
+      "text": null,
+      "complete": true,
+      "naturalWidth": 317,
+      "rect": {
+        "y": 467.206298828125,
+        "w": 81.738037109375,
+        "x": 1362.8712158203125,
+        "h": 78.39990234375
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "0.88",
+      "id": "",
+      "src": "https://viva.richard-polak.cz/wp-content/uploads/2026/01/Ecomail.png",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "0.88",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, -2465.503906, 0)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-ptview",
+          "animation": "none",
+          "maskImage": "linear-gradient(to right, rgba(0, 0, 0, 0), rgb(0, 0, 0) 16%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0))",
+          "opacity": "0",
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 16)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-jonddo",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-cbaeap",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-nfepqv",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "IMG",
+      "text": null,
+      "complete": true,
+      "naturalWidth": 500,
+      "rect": {
+        "y": 467.206298828125,
+        "w": 156.800048828125,
+        "x": 1523.00927734375,
+        "h": 78.39990234375
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "0.88",
+      "id": "",
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20250'%3E%3C/svg%3E",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "0.88",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, -2465.503906, 0)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-ptview",
+          "animation": "none",
+          "maskImage": "linear-gradient(to right, rgba(0, 0, 0, 0), rgb(0, 0, 0) 16%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0))",
+          "opacity": "0",
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 16)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-jonddo",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-cbaeap",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-nfepqv",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "IMG",
+      "text": null,
+      "complete": true,
+      "naturalWidth": 160,
+      "rect": {
+        "y": 467.206298828125,
+        "w": 156.7999267578125,
+        "x": 1758.2093505859375,
+        "h": 78.39990234375
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "0.88",
+      "id": "",
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20250'%3E%3C/svg%3E",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "0.88",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, -2465.503906, 0)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-ptview",
+          "animation": "none",
+          "maskImage": "linear-gradient(to right, rgba(0, 0, 0, 0), rgb(0, 0, 0) 16%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0))",
+          "opacity": "0",
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 16)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-jonddo",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-cbaeap",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-nfepqv",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "IMG",
+      "text": null,
+      "complete": true,
+      "naturalWidth": 160,
+      "rect": {
+        "y": 467.206298828125,
+        "w": 156.7999267578125,
+        "x": 1993.4093017578125,
+        "h": 78.39990234375
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "0.88",
+      "id": "",
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20250'%3E%3C/svg%3E",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "0.88",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, -2465.503906, 0)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-ptview",
+          "animation": "none",
+          "maskImage": "linear-gradient(to right, rgba(0, 0, 0, 0), rgb(0, 0, 0) 16%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0))",
+          "opacity": "0",
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 16)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-jonddo",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-cbaeap",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-nfepqv",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "IMG",
+      "text": null,
+      "complete": true,
+      "naturalWidth": 160,
+      "rect": {
+        "y": 467.206298828125,
+        "w": 156.7998046875,
+        "x": 2228.609375,
+        "h": 78.39990234375
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "0.88",
+      "id": "",
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20500%20250'%3E%3C/svg%3E",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "0.88",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, -2465.503906, 0)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-ptview",
+          "animation": "none",
+          "maskImage": "linear-gradient(to right, rgba(0, 0, 0, 0), rgb(0, 0, 0) 16%, rgb(0, 0, 0) 84%, rgba(0, 0, 0, 0))",
+          "opacity": "0",
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 16)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-jonddo",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-cbaeap",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-nfepqv",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "IMG",
+      "text": null,
+      "complete": true,
+      "naturalWidth": 160,
+      "rect": {
+        "y": 467.206298828125,
+        "w": 156.800048828125,
+        "x": 2463.809326171875,
+        "h": 78.39990234375
+      },
+      "visibility": "visible"
+    }
+  ],
+  "viewport": {
+    "width": 1920,
+    "dpr": 1,
+    "height": 1080
+  },
+  "url": "https://viva.richard-polak.cz/"
+}

@@ -1,0 +1,569 @@
+[
+  {
+    "name": "402-1280x600-0",
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "requested": {
+      "width": 1280,
+      "height": 600
+    },
+    "actual": {
+      "width": 1280,
+      "dpr": 1,
+      "height": 600
+    },
+    "url": "https://viva.richard-polak.cz/",
+    "selector": "#start",
+    "scrollY": 666,
+    "status": "executed"
+  },
+  {
+    "name": "402-1280x600-1",
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "requested": {
+      "width": 1280,
+      "height": 600
+    },
+    "actual": {
+      "width": 1280,
+      "dpr": 1,
+      "height": 600
+    },
+    "url": "https://viva.richard-polak.cz/",
+    "selector": "#start",
+    "scrollY": 1137,
+    "status": "executed"
+  },
+  {
+    "name": "402-1280x600-2",
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "requested": {
+      "width": 1280,
+      "height": 600
+    },
+    "actual": {
+      "width": 1280,
+      "dpr": 1,
+      "height": 600
+    },
+    "url": "https://viva.richard-polak.cz/",
+    "selector": "#brxe-nfepqv",
+    "scrollY": 1557,
+    "status": "executed"
+  },
+  {
+    "name": "402-1280x600-3",
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "requested": {
+      "width": 1280,
+      "height": 600
+    },
+    "actual": {
+      "width": 1280,
+      "dpr": 1,
+      "height": 600
+    },
+    "url": "https://viva.richard-polak.cz/",
+    "selector": "#brxe-nfepqv",
+    "scrollY": 1670,
+    "status": "executed"
+  },
+  {
+    "name": "402-1280x600-4",
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "requested": {
+      "width": 1280,
+      "height": 600
+    },
+    "actual": {
+      "width": 1280,
+      "dpr": 1,
+      "height": 600
+    },
+    "url": "https://viva.richard-polak.cz/",
+    "selector": "#pripadovky",
+    "scrollY": 4850,
+    "status": "executed"
+  },
+  {
+    "name": "402-1280x600-5",
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "requested": {
+      "width": 1280,
+      "height": 600
+    },
+    "actual": {
+      "width": 1280,
+      "dpr": 1,
+      "height": 600
+    },
+    "url": "https://viva.richard-polak.cz/",
+    "selector": "#pripadovky",
+    "scrollY": 5630,
+    "status": "executed"
+  },
+  {
+    "name": "402-1440x900-6",
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "requested": {
+      "width": 1440,
+      "height": 900
+    },
+    "actual": {
+      "width": 1440,
+      "dpr": 1,
+      "height": 900
+    },
+    "url": "https://viva.richard-polak.cz/",
+    "selector": "#start",
+    "scrollY": 801,
+    "status": "executed"
+  },
+  {
+    "name": "402-1440x900-7",
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "requested": {
+      "width": 1440,
+      "height": 900
+    },
+    "actual": {
+      "width": 1440,
+      "dpr": 1,
+      "height": 900
+    },
+    "url": "https://viva.richard-polak.cz/",
+    "selector": "#start",
+    "scrollY": 1019,
+    "status": "executed"
+  },
+  {
+    "name": "402-1440x900-8",
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "requested": {
+      "width": 1440,
+      "height": 900
+    },
+    "actual": {
+      "width": 1440,
+      "dpr": 1,
+      "height": 900
+    },
+    "url": "https://viva.richard-polak.cz/",
+    "selector": "#brxe-nfepqv",
+    "scrollY": 1739,
+    "status": "executed"
+  },
+  {
+    "name": "402-1440x900-9",
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "requested": {
+      "width": 1440,
+      "height": 900
+    },
+    "actual": {
+      "width": 1440,
+      "dpr": 1,
+      "height": 900
+    },
+    "url": "https://viva.richard-polak.cz/",
+    "selector": "#pripadovky",
+    "scrollY": 5105,
+    "status": "executed"
+  },
+  {
+    "name": "402-1440x900-10",
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "requested": {
+      "width": 1440,
+      "height": 900
+    },
+    "actual": {
+      "width": 1440,
+      "dpr": 1,
+      "height": 900
+    },
+    "url": "https://viva.richard-polak.cz/",
+    "selector": "#pripadovky",
+    "scrollY": 5660,
+    "status": "executed"
+  },
+  {
+    "name": "402-1920x1080-11",
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "requested": {
+      "width": 1920,
+      "height": 1080
+    },
+    "actual": {
+      "width": 1920,
+      "dpr": 1,
+      "height": 1080
+    },
+    "url": "https://viva.richard-polak.cz/",
+    "selector": "#start",
+    "scrollY": 981,
+    "status": "executed"
+  },
+  {
+    "name": "402-1920x1080-12",
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "requested": {
+      "width": 1920,
+      "height": 1080
+    },
+    "actual": {
+      "width": 1920,
+      "dpr": 1,
+      "height": 1080
+    },
+    "url": "https://viva.richard-polak.cz/",
+    "selector": "#start",
+    "scrollY": 1036,
+    "status": "executed"
+  },
+  {
+    "name": "402-1920x1080-13",
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "requested": {
+      "width": 1920,
+      "height": 1080
+    },
+    "actual": {
+      "width": 1920,
+      "dpr": 1,
+      "height": 1080
+    },
+    "url": "https://viva.richard-polak.cz/",
+    "selector": "#brxe-nfepqv",
+    "scrollY": 1936,
+    "status": "executed"
+  },
+  {
+    "name": "402-1920x1080-14",
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "requested": {
+      "width": 1920,
+      "height": 1080
+    },
+    "actual": {
+      "width": 1920,
+      "dpr": 1,
+      "height": 1080
+    },
+    "url": "https://viva.richard-polak.cz/",
+    "selector": "#pripadovky",
+    "scrollY": 5428,
+    "status": "executed"
+  },
+  {
+    "name": "402-1920x1080-15",
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "requested": {
+      "width": 1920,
+      "height": 1080
+    },
+    "actual": {
+      "width": 1920,
+      "dpr": 1,
+      "height": 1080
+    },
+    "url": "https://viva.richard-polak.cz/",
+    "selector": "#pripadovky",
+    "scrollY": 5855,
+    "status": "executed"
+  },
+  {
+    "name": "737-1280x600-16",
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "requested": {
+      "width": 1280,
+      "height": 600
+    },
+    "actual": {
+      "width": 1280,
+      "dpr": 1,
+      "height": 600
+    },
+    "url": "https://viva.richard-polak.cz/o-nas/",
+    "selector": "#brxe-lqfpqz",
+    "scrollY": 914,
+    "status": "executed"
+  },
+  {
+    "name": "737-1280x600-17",
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "requested": {
+      "width": 1280,
+      "height": 600
+    },
+    "actual": {
+      "width": 1280,
+      "dpr": 1,
+      "height": 600
+    },
+    "url": "https://viva.richard-polak.cz/o-nas/",
+    "selector": "#brxe-lqfpqz",
+    "scrollY": 1248,
+    "status": "executed"
+  },
+  {
+    "name": "737-1440x900-18",
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "requested": {
+      "width": 1440,
+      "height": 900
+    },
+    "actual": {
+      "width": 1440,
+      "dpr": 1,
+      "height": 900
+    },
+    "url": "https://viva.richard-polak.cz/o-nas/",
+    "selector": "#brxe-lqfpqz",
+    "scrollY": 1018,
+    "status": "executed"
+  },
+  {
+    "name": "737-1440x900-19",
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "requested": {
+      "width": 1440,
+      "height": 900
+    },
+    "actual": {
+      "width": 1440,
+      "dpr": 1,
+      "height": 900
+    },
+    "url": "https://viva.richard-polak.cz/o-nas/",
+    "selector": "#brxe-lqfpqz",
+    "scrollY": 1111,
+    "status": "executed"
+  },
+  {
+    "name": "737-1920x1080-20",
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "requested": {
+      "width": 1920,
+      "height": 1080
+    },
+    "actual": {
+      "width": 1920,
+      "dpr": 1,
+      "height": 1080
+    },
+    "url": "https://viva.richard-polak.cz/o-nas/",
+    "selector": "#brxe-lqfpqz",
+    "scrollY": 1036,
+    "status": "executed"
+  },
+  {
+    "name": "7046-1280x600-21",
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "requested": {
+      "width": 1280,
+      "height": 600
+    },
+    "actual": {
+      "width": 1280,
+      "dpr": 1,
+      "height": 600
+    },
+    "url": "https://viva.richard-polak.cz/vaclav-krba/",
+    "selector": "#brxe-yrjedn",
+    "scrollY": 0,
+    "status": "executed"
+  },
+  {
+    "name": "7046-1280x600-22",
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "requested": {
+      "width": 1280,
+      "height": 600
+    },
+    "actual": {
+      "width": 1280,
+      "dpr": 1,
+      "height": 600
+    },
+    "url": "https://viva.richard-polak.cz/vaclav-krba/",
+    "selector": "#brxe-yrjedn",
+    "scrollY": 0,
+    "status": "executed"
+  },
+  {
+    "name": "7046-1440x900-23",
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "requested": {
+      "width": 1440,
+      "height": 900
+    },
+    "actual": {
+      "width": 1440,
+      "dpr": 1,
+      "height": 900
+    },
+    "url": "https://viva.richard-polak.cz/vaclav-krba/",
+    "selector": "#brxe-yrjedn",
+    "scrollY": 0,
+    "status": "executed"
+  },
+  {
+    "name": "7046-1440x900-24",
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "requested": {
+      "width": 1440,
+      "height": 900
+    },
+    "actual": {
+      "width": 1440,
+      "dpr": 1,
+      "height": 900
+    },
+    "url": "https://viva.richard-polak.cz/vaclav-krba/",
+    "selector": "#brxe-yrjedn",
+    "scrollY": 0,
+    "status": "executed"
+  },
+  {
+    "name": "7046-1920x1080-25",
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "requested": {
+      "width": 1920,
+      "height": 1080
+    },
+    "actual": {
+      "width": 1920,
+      "dpr": 1,
+      "height": 1080
+    },
+    "url": "https://viva.richard-polak.cz/vaclav-krba/",
+    "selector": "#brxe-yrjedn",
+    "scrollY": 0,
+    "status": "executed"
+  },
+  {
+    "name": "7046-1920x1080-26",
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "requested": {
+      "width": 1920,
+      "height": 1080
+    },
+    "actual": {
+      "width": 1920,
+      "dpr": 1,
+      "height": 1080
+    },
+    "url": "https://viva.richard-polak.cz/vaclav-krba/",
+    "selector": "#brxe-yrjedn",
+    "scrollY": 0,
+    "status": "executed"
+  }
+]

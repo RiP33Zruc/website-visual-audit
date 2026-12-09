@@ -1,0 +1,1488 @@
+{
+  "scrollY": 5428,
+  "fonts": "loaded",
+  "selector": "#pripadovky",
+  "cookieVisible": false,
+  "nodes": [
+    {
+      "opacity": "1",
+      "id": "pripadovky",
+      "src": null,
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "pripadovky",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "SECTION",
+      "text": "Případové studieJak vypadá cesta do stratosféry v praxi? Nahlédněte do našich realizovaných projektů, strategií a dosažených výsledků.\nJak ViVa marketing pomáhá",
+      "complete": null,
+      "naturalWidth": null,
+      "rect": {
+        "y": 100.40625,
+        "w": 1905,
+        "x": 0,
+        "h": 1327.5
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "1",
+      "id": "brxe-artttl",
+      "src": null,
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-artttl",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "grid",
+          "id": "brxe-arthed",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-artcon",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "pripadovky",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "H2",
+      "text": "Případové studie",
+      "complete": null,
+      "naturalWidth": null,
+      "rect": {
+        "y": 260.40625,
+        "w": 646,
+        "x": 282.5,
+        "h": 134
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "1",
+      "id": "",
+      "src": null,
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-artdsc",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "grid",
+          "id": "brxe-arthed",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-artcon",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "pripadovky",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "P",
+      "text": "Jak vypadá cesta do stratosféry v praxi? Nahlédněte do našich realizovaných projektů, strategií a dosažených výsledků.",
+      "complete": null,
+      "naturalWidth": null,
+      "rect": {
+        "y": 302.40625,
+        "w": 602,
+        "x": 998.5,
+        "h": 50
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "1",
+      "id": "",
+      "src": "https://viva.richard-polak.cz/wp-content/uploads/2026/03/Pripadova-studie-marketing-Krajinska-27.png",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "grid",
+          "id": "brxe-artgrd",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-artral",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-artcon",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "pripadovky",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "IMG",
+      "text": null,
+      "complete": true,
+      "naturalWidth": 851,
+      "rect": {
+        "y": 485.40625,
+        "w": 386,
+        "x": 343.5,
+        "h": 289.5
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "1",
+      "id": "",
+      "src": null,
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "grid",
+          "id": "brxe-artgrd",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-artral",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-artcon",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "pripadovky",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "H3",
+      "text": "Jak ViVa marketing pomáhá budovat značku Krajinská27 – Případová studie",
+      "complete": null,
+      "naturalWidth": null,
+      "rect": {
+        "y": 790.90625,
+        "w": 354,
+        "x": 359.5,
+        "h": 57
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "1",
+      "id": "",
+      "src": "https://viva.richard-polak.cz/wp-content/uploads/2025/11/Strecha-Budejc-marketingova-pripadova-studie.png",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "grid",
+          "id": "brxe-artgrd",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-artral",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-artcon",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "pripadovky",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "IMG",
+      "text": null,
+      "complete": true,
+      "naturalWidth": 851,
+      "rect": {
+        "y": 485.40625,
+        "w": 386,
+        "x": 759.5,
+        "h": 289.5
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "1",
+      "id": "",
+      "src": null,
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "grid",
+          "id": "brxe-artgrd",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-artral",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-artcon",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "pripadovky",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "H3",
+      "text": "Střecha Budějc – 200% nárůst v obratu | Případová studie",
+      "complete": null,
+      "naturalWidth": null,
+      "rect": {
+        "y": 790.90625,
+        "w": 354,
+        "x": 775.5,
+        "h": 57
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "1",
+      "id": "",
+      "src": "https://viva.richard-polak.cz/wp-content/uploads/2024/11/Shoptet-kampane-vs-marketingova-agentura.png",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "grid",
+          "id": "brxe-artgrd",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-artral",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-artcon",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "pripadovky",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "IMG",
+      "text": null,
+      "complete": true,
+      "naturalWidth": 851,
+      "rect": {
+        "y": 485.40625,
+        "w": 386,
+        "x": 1175.5,
+        "h": 289.5
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "1",
+      "id": "",
+      "src": null,
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "grid",
+          "id": "brxe-artgrd",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-artral",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-artcon",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "pripadovky",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "H3",
+      "text": "Proč je marketingová agentura lepší volbou pro správu kampaní než Shoptet kampaně?",
+      "complete": null,
+      "naturalWidth": null,
+      "rect": {
+        "y": 790.90625,
+        "w": 354,
+        "x": 1191.5,
+        "h": 76
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "1",
+      "id": "",
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20851%20514'%3E%3C/svg%3E",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "grid",
+          "id": "brxe-artgrd",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-artral",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-artcon",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "pripadovky",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "IMG",
+      "text": null,
+      "complete": true,
+      "naturalWidth": 479,
+      "rect": {
+        "y": 485.40625,
+        "w": 386,
+        "x": 1591.5,
+        "h": 289.5
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "1",
+      "id": "",
+      "src": null,
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "grid",
+          "id": "brxe-artgrd",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-artral",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-artcon",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "pripadovky",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "H3",
+      "text": "Jak jsme 4x zvýšili organickou návštěvnost bezkarbonu.cz",
+      "complete": null,
+      "naturalWidth": null,
+      "rect": {
+        "y": 790.90625,
+        "w": 354,
+        "x": 1607.5,
+        "h": 57
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "1",
+      "id": "",
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20850%20513'%3E%3C/svg%3E",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "grid",
+          "id": "brxe-artgrd",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-artral",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-artcon",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "pripadovky",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "IMG",
+      "text": null,
+      "complete": true,
+      "naturalWidth": 479,
+      "rect": {
+        "y": 485.40625,
+        "w": 386,
+        "x": 2007.5,
+        "h": 289.5
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "1",
+      "id": "",
+      "src": null,
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "grid",
+          "id": "brxe-artgrd",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-artral",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-artcon",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "pripadovky",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "H3",
+      "text": "Jedinečná byznysová konference v Č. Budějovicích, BYZON 2024 – online marketing",
+      "complete": null,
+      "naturalWidth": null,
+      "rect": {
+        "y": 790.90625,
+        "w": 354,
+        "x": 2023.5,
+        "h": 76
+      },
+      "visibility": "visible"
+    }
+  ],
+  "viewport": {
+    "width": 1920,
+    "dpr": 1,
+    "height": 1080
+  },
+  "url": "https://viva.richard-polak.cz/"
+}

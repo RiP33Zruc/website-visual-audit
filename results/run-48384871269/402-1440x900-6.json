@@ -1,0 +1,336 @@
+{
+  "scrollY": 801,
+  "fonts": "loaded",
+  "selector": "#start",
+  "cookieVisible": false,
+  "nodes": [
+    {
+      "opacity": "1",
+      "id": "start",
+      "src": null,
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "start",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "SECTION",
+      "text": "Stratosféraje symbolemúspěchu.Start úspěšného online marketingu není o štěstí, ale o přesném výpočtu, odolném plánu a správné posádce. U nás ve ViVa to dobře ví",
+      "complete": null,
+      "naturalWidth": null,
+      "rect": {
+        "y": 100,
+        "w": 1425,
+        "x": 0,
+        "h": 938.09375
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "0",
+      "id": "brxe-bubhou",
+      "src": null,
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-bubhou",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "0",
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 18)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "grid",
+          "id": "brxe-htguyz",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "start",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "H2",
+      "text": "Stratosféraje symbolemúspěchu.",
+      "complete": null,
+      "naturalWidth": null,
+      "rect": {
+        "y": 258.1300048828125,
+        "w": 612.5765380859375,
+        "x": 121.75,
+        "h": 698.8319091796875
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "1",
+      "id": "",
+      "src": null,
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-loofdu",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "0",
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 10)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-eoeoec",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "grid",
+          "id": "brxe-htguyz",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "start",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "P",
+      "text": "Start úspěšného online marketingu není o štěstí, ale o přesném výpočtu, odolném plánu a správné posádce. U nás ve ViVa to dobře víme — každý náš projekt je jako",
+      "complete": null,
+      "naturalWidth": null,
+      "rect": {
+        "y": 244,
+        "w": 510.48809814453125,
+        "x": 793.7881469726562,
+        "h": 98
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "1",
+      "id": "brxe-vgxnjf",
+      "src": "https://viva.richard-polak.cz/wp-content/uploads/2026/11/viva-zakladatele-klient-1024x919.png",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-vgxnjf",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-eoeoec",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "grid",
+          "id": "brxe-htguyz",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "start",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "IMG",
+      "text": null,
+      "complete": true,
+      "naturalWidth": 1024,
+      "rect": {
+        "y": 414,
+        "w": 592.890625,
+        "x": 788.578125,
+        "h": 532.09375
+      },
+      "visibility": "visible"
+    }
+  ],
+  "viewport": {
+    "width": 1440,
+    "dpr": 1,
+    "height": 900
+  },
+  "url": "https://viva.richard-polak.cz/"
+}

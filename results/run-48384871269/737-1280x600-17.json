@@ -1,0 +1,434 @@
+{
+  "scrollY": 1248,
+  "fonts": "loaded",
+  "selector": "#brxe-lqfpqz",
+  "cookieVisible": false,
+  "nodes": [
+    {
+      "opacity": "1",
+      "id": "brxe-lqfpqz",
+      "src": null,
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-lqfpqz",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "SECTION",
+      "text": "Kdo stojí za stratosférickým marketingemViVa marketing je zkratka jmen zakladatelů – Viktora a Václava.\nJe to také připomínka toho, že jsme začínali ve dvou. Dn",
+      "complete": null,
+      "naturalWidth": null,
+      "rect": {
+        "y": -233.578125,
+        "w": 1265,
+        "x": 0,
+        "h": 753.953125
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "1",
+      "id": "brxe-ogfzoi",
+      "src": null,
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-ogfzoi",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-fttsds",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-lqfpqz",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "H2",
+      "text": "Kdo stojí za stratosférickým marketingem",
+      "complete": null,
+      "naturalWidth": null,
+      "rect": {
+        "y": -173.578125,
+        "w": 1162.59375,
+        "x": 51.203125,
+        "h": 124
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "1",
+      "id": "",
+      "src": null,
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-qdhutj",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "grid",
+          "id": "brxe-omfrzt",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-fttsds",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-lqfpqz",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "P",
+      "text": "ViVa marketing je zkratka jmen zakladatelů – Viktora a Václava.",
+      "complete": null,
+      "naturalWidth": null,
+      "rect": {
+        "y": 135.390625,
+        "w": 473.25,
+        "x": 712.546875,
+        "h": 50
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "1",
+      "id": "",
+      "src": null,
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-qdhutj",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "grid",
+          "id": "brxe-omfrzt",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-fttsds",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-lqfpqz",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "P",
+      "text": "Je to také připomínka toho, že jsme začínali ve dvou. Dnešní posádka čítá již přes 20 marketingových navigátorů, kde každý má svou důležitou roli.",
+      "complete": null,
+      "naturalWidth": null,
+      "rect": {
+        "y": 199.390625,
+        "w": 473.25,
+        "x": 712.546875,
+        "h": 75
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "1",
+      "id": "brxe-nxtxnj",
+      "src": "https://viva.richard-polak.cz/wp-content/uploads/2025/12/Copy-of-IMG_6202-1024x683.webp",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-nxtxnj",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "grid",
+          "id": "brxe-omfrzt",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-fttsds",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-lqfpqz",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "IMG",
+      "text": null,
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "y": 10.421875,
+        "w": 582.15625,
+        "x": 51.203125,
+        "h": 388.953125
+      },
+      "visibility": "visible"
+    }
+  ],
+  "viewport": {
+    "width": 1280,
+    "dpr": 1,
+    "height": 600
+  },
+  "url": "https://viva.richard-polak.cz/o-nas/"
+}

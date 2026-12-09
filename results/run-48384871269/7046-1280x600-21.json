@@ -1,0 +1,356 @@
+{
+  "scrollY": 0,
+  "fonts": "loaded",
+  "selector": "#brxe-yrjedn",
+  "cookieVisible": false,
+  "nodes": [
+    {
+      "opacity": "1",
+      "id": "brxe-yrjedn",
+      "src": null,
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-yrjedn",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "SECTION",
+      "text": ".cls-1 {\n                fill: none;\n                stroke: #fff;\n                stroke-width: 1.388px;\n              }\n\n              .cls-1,\n              .",
+      "complete": null,
+      "naturalWidth": null,
+      "rect": {
+        "y": -100,
+        "w": 1265,
+        "x": 0,
+        "h": 600
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "0",
+      "id": "brxe-udbvzt",
+      "src": null,
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-udbvzt",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "0",
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 18)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-wrrdvq",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "grid",
+          "id": "brxe-wkuygq",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-xszjwe",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-yrjedn",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "H1",
+      "text": "VáclavKrba",
+      "complete": null,
+      "naturalWidth": null,
+      "rect": {
+        "y": 76.3843765258789,
+        "w": 293.38751220703125,
+        "x": 187.64625549316406,
+        "h": 137.20001220703125
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "0",
+      "id": "brxe-bfufxr",
+      "src": "https://viva.richard-polak.cz/wp-content/uploads/2025/10/logo-invert.svg",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-bfufxr",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "0",
+          "transform": "matrix(0.98, 0, 0, 0.98, 0, 18)"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-wrrdvq",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "grid",
+          "id": "brxe-wkuygq",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-xszjwe",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-yrjedn",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "IMG",
+      "text": null,
+      "complete": true,
+      "naturalWidth": 566,
+      "rect": {
+        "y": 245.58438110351562,
+        "w": 554.970947265625,
+        "x": 56.86312484741211,
+        "h": 58.79998779296875
+      },
+      "visibility": "visible"
+    },
+    {
+      "opacity": "0",
+      "id": "brxe-wygcmq",
+      "src": "https://viva.richard-polak.cz/wp-content/uploads/2026/03/Kapitan_Vaclav-1024x1024.webp",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brxe-wygcmq",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "0",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "grid",
+          "id": "brxe-wkuygq",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-xszjwe",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "brxe-yrjedn",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "brx-content",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "flex",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "visibility": "visible",
+          "clipPath": "none",
+          "display": "block",
+          "id": "",
+          "animation": "none",
+          "maskImage": "none",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "tag": "IMG",
+      "text": null,
+      "complete": true,
+      "naturalWidth": 1024,
+      "rect": {
+        "y": -83.15625,
+        "w": 566.296875,
+        "x": 647.5,
+        "h": 566.296875
+      },
+      "visibility": "visible"
+    }
+  ],
+  "viewport": {
+    "width": 1280,
+    "dpr": 1,
+    "height": 600
+  },
+  "url": "https://viva.richard-polak.cz/vaclav-krba/"
+}
