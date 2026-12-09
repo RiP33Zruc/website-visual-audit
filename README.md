@@ -1,0 +1,21 @@
+# Website visual audit
+
+Small, reusable scripts for on-demand, read-only website audits. Initial workflow tests **real desktop Safari** through Apple's SafariDriver on a standard GitHub-hosted macOS runner.
+
+## Cost constraints
+- Public repository only; the job refuses to run in a private repository.
+- Fixed standard `macos-15` runner. No larger or paid runners.
+- Manual `workflow_dispatch` only. No schedule, push trigger, or automatic reruns.
+- No Actions cache and no uploaded Actions artifacts.
+- Ordinary screenshots, measurements, and environment information are committed under `results/run-<id>/` in this public repository.
+- This configuration does not use private-repository runner minutes. GitHub's published terms remain the authority for free standard public runners.
+
+## Run
+Open **Actions → Safari read-only pilot → Run workflow**, enter a public HTTPS URL, and run it. Results appear in `results/`. Browser screenshots are viewport screenshots; measured inner dimensions are recorded separately from requested dimensions.
+
+Local use on a Mac: `npm ci`, enable Safari remote automation, then `TARGET_URL=https://example.com npm run safari`.
+
+## Coverage limits
+This is a pilot, not a complete audit or a claim that the site passed. Desktop Safari in a hosted macOS environment is not a physical Mac display test. iOS/iPadOS Simulator inventory only records available devices; it does not demonstrate a simulator test. No physical iPhone or iPad is tested.
+
+No forms are submitted, no files uploaded, and no site content or settings changed. A supported cookie control may be used in the isolated browser session. Only public frontend data is recorded. Do not commit credentials, private configuration, authenticated sessions, or WordPress/MCP exports.

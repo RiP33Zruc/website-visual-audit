@@ -1,0 +1,48 @@
+name: Safari read-only pilot
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: Public HTTPS page to inspect (no form submissions)
+        required: true
+        default: https://viva.richard-polak.cz/o-nas/
+permissions:
+  contents: write
+concurrency:
+  group: safari-manual
+  cancel-in-progress: false
+jobs:
+  safari:
+    if: github.event.repository.private == false
+    runs-on: macos-15
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify public repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: test "$(gh api "repos/$GITHUB_REPOSITORY" --jq .visibility)" = public
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Record available simulators (not a simulator test)
+        run: |
+          mkdir -p "results/run-$GITHUB_RUN_ID"
+          xcrun simctl list devices available --json > "results/run-$GITHUB_RUN_ID/simulator-inventory.json"
+          sw_vers > "results/run-$GITHUB_RUN_ID/macos.txt"
+      - run: sudo safaridriver --enable
+      - name: Test real Safari
+        env:
+          TARGET_URL: ${{ inputs.url }}
+        run: node scripts/safari.cjs
+      - name: Save ordinary results without artifact or cache storage
+        if: always()
+        run: |
+          if [ -d "results/run-$GITHUB_RUN_ID" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -- "results/run-$GITHUB_RUN_ID"
+            git diff --cached --quiet || git commit -m "Save Safari pilot results $GITHUB_RUN_ID"
+            git push
+          fi

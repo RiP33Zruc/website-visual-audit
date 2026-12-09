@@ -1,0 +1,1 @@
+{"name":"website-visual-audit","version":"0.1.0","private":true,"description":"On-demand read-only browser audits using standard public GitHub runners","scripts":{"safari":"node scripts/safari.cjs"},"dependencies":{"selenium-webdriver":"4.27.0"}}
