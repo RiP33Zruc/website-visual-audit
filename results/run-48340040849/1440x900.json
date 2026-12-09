@@ -1,0 +1,172 @@
+{
+  "document": {
+    "width": 1425,
+    "height": 5543
+  },
+  "title": "O nás - Výkonnostní online marketing - ViVa marketing",
+  "fonts": "loaded",
+  "url": "https://viva.richard-polak.cz/o-nas/",
+  "viewport": {
+    "width": 1440,
+    "dpr": 1,
+    "height": 900
+  },
+  "images": [
+    {
+      "height": 173.984375,
+      "aspectRatio": "auto",
+      "id": "",
+      "src": "https://viva.richard-polak.cz/wp-content/themes/bricks-child/assets/img/clouds/bm_vivamarketing_podklady_webdesign_1_1_cloud4.svg",
+      "width": 576,
+      "objectFit": "fill",
+      "maxHeight": "none",
+      "complete": true,
+      "maxWidth": "none",
+      "naturalWidth": 300,
+      "naturalHeight": 90
+    },
+    {
+      "height": 152.234375,
+      "aspectRatio": "auto",
+      "id": "",
+      "src": "https://viva.richard-polak.cz/wp-content/themes/bricks-child/assets/img/clouds/bm_vivamarketing_podklady_webdesign_1_1_cloud2.svg",
+      "width": 504,
+      "objectFit": "fill",
+      "maxHeight": "none",
+      "complete": true,
+      "maxWidth": "none",
+      "naturalWidth": 300,
+      "naturalHeight": 90
+    },
+    {
+      "height": 151.5625,
+      "aspectRatio": "auto",
+      "id": "",
+      "src": "https://viva.richard-polak.cz/wp-content/themes/bricks-child/assets/img/clouds/bm_vivamarketing_podklady_webdesign_1_1_cloud1.svg",
+      "width": 504,
+      "objectFit": "fill",
+      "maxHeight": "none",
+      "complete": true,
+      "maxWidth": "none",
+      "naturalWidth": 300,
+      "naturalHeight": 90
+    },
+    {
+      "height": 47.984375,
+      "aspectRatio": "auto",
+      "id": "",
+      "src": "https://viva.richard-polak.cz/wp-content/uploads/2025/10/logo-invert.svg",
+      "width": 150.390625,
+      "objectFit": "fill",
+      "maxHeight": "48px",
+      "complete": true,
+      "maxWidth": "100%",
+      "naturalWidth": 2256,
+      "naturalHeight": 720
+    },
+    {
+      "height": 737.4375,
+      "aspectRatio": "16 / 9",
+      "id": "brxe-crewim",
+      "src": "https://viva.richard-polak.cz/wp-content/uploads/2026/12/DSC02242-1024x683.jpg",
+      "width": 1311,
+      "objectFit": "cover",
+      "maxHeight": "none",
+      "complete": true,
+      "maxWidth": "100%",
+      "naturalWidth": 1024,
+      "naturalHeight": 683
+    },
+    {
+      "height": 439.828125,
+      "aspectRatio": "auto 1024 / 683",
+      "id": "brxe-nxtxnj",
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201024%20683'%3E%3C/svg%3E",
+      "width": 658.421875,
+      "objectFit": "fill",
+      "maxHeight": "none",
+      "complete": true,
+      "maxWidth": "100%",
+      "naturalWidth": 224,
+      "naturalHeight": 150
+    },
+    {
+      "height": 0,
+      "aspectRatio": "auto",
+      "id": "brxe-vlwxij",
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201%201'%3E%3C/svg%3E",
+      "width": 0,
+      "objectFit": "fill",
+      "maxHeight": "none",
+      "complete": true,
+      "maxWidth": "100%",
+      "naturalWidth": 150,
+      "naturalHeight": 150
+    },
+    {
+      "height": 0,
+      "aspectRatio": "auto",
+      "id": "brxe-mthrpl",
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201%201'%3E%3C/svg%3E",
+      "width": 0,
+      "objectFit": "fill",
+      "maxHeight": "none",
+      "complete": true,
+      "maxWidth": "100%",
+      "naturalWidth": 150,
+      "naturalHeight": 150
+    },
+    {
+      "height": 0,
+      "aspectRatio": "auto",
+      "id": "brxe-uyrxli",
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201%201'%3E%3C/svg%3E",
+      "width": 0,
+      "objectFit": "fill",
+      "maxHeight": "none",
+      "complete": true,
+      "maxWidth": "100%",
+      "naturalWidth": 150,
+      "naturalHeight": 150
+    },
+    {
+      "height": 52,
+      "aspectRatio": "auto",
+      "id": "",
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201%201'%3E%3C/svg%3E",
+      "width": 0,
+      "objectFit": "fill",
+      "maxHeight": "52px",
+      "complete": false,
+      "maxWidth": "100%",
+      "naturalWidth": 0,
+      "naturalHeight": 0
+    },
+    {
+      "height": 60,
+      "aspectRatio": "auto",
+      "id": "",
+      "src": "https://viva.richard-polak.cz/wp-content/uploads/2025/10/logo-invert.svg",
+      "width": 188,
+      "objectFit": "fill",
+      "maxHeight": "60px",
+      "complete": true,
+      "maxWidth": "100%",
+      "naturalWidth": 2256,
+      "naturalHeight": 720
+    },
+    {
+      "height": 50,
+      "aspectRatio": "auto",
+      "id": "mhcookie-dialog-logo",
+      "src": "https://viva.richard-polak.cz/wp-content/uploads/2025/10/favicon.png",
+      "width": 50,
+      "objectFit": "fill",
+      "maxHeight": "50px",
+      "complete": true,
+      "maxWidth": "100%",
+      "naturalWidth": 1181,
+      "naturalHeight": 1181
+    }
+  ]
+}

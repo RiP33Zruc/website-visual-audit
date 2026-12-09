@@ -1,0 +1,56 @@
+{
+  "startedAt": "2026-12-09T15:49:46.963Z",
+  "target": "https://viva.richard-polak.cz/o-nas/",
+  "testKind": "real-desktop-safari",
+  "physicalDevice": false,
+  "viewports": [
+    {
+      "requested": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual": {
+        "width": 1280,
+        "dpr": 1,
+        "height": 720
+      },
+      "screenshot": "1280x720.png"
+    },
+    {
+      "requested": {
+        "width": 1440,
+        "height": 900
+      },
+      "actual": {
+        "width": 1440,
+        "dpr": 1,
+        "height": 900
+      },
+      "screenshot": "1440x900.png"
+    },
+    {
+      "requested": {
+        "width": 1920,
+        "height": 1080
+      },
+      "actual": {
+        "width": 1920,
+        "dpr": 1,
+        "height": 1080
+      },
+      "screenshot": "1920x1080.png"
+    }
+  ],
+  "notes": [
+    "GitHub-hosted macOS environment; no physical iPhone/iPad test.",
+    "No form submission or file upload.",
+    "Viewport screenshot is not a full-page screenshot."
+  ],
+  "browser": {
+    "browserName": "Safari",
+    "browserVersion": "27.2",
+    "platformName": "macOS"
+  },
+  "title": "O nás - Výkonnostní online marketing - ViVa marketing",
+  "status": "executed"
+}
