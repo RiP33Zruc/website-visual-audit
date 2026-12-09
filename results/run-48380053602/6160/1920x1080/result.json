@@ -1,0 +1,28 @@
+{
+  "url": "https://viva.richard-polak.cz/jak-viva-marketing-pomaha-budovat-znacku-krajinska27-pripadova-studie/",
+  "requested": {
+    "width": 1920,
+    "height": 1080
+  },
+  "browser": {
+    "browserName": "Safari",
+    "browserVersion": "26.6",
+    "platformName": "macOS"
+  },
+  "testKind": "real-desktop-safari",
+  "physicalDevice": false,
+  "editorialExcluded": true,
+  "screenshots": [
+    {
+      "file": "6160/1920x1080/scroll-0.jpg",
+      "scrollY": 0
+    }
+  ],
+  "actual": {
+    "width": 1920,
+    "dpr": 1,
+    "height": 1080
+  },
+  "cookieVisible": false,
+  "status": "executed"
+}

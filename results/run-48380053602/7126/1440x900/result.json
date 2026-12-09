@@ -1,0 +1,28 @@
+{
+  "url": "https://viva.richard-polak.cz/kolik-stoji-reklama-na-internetu-v-roce-2026/",
+  "requested": {
+    "width": 1440,
+    "height": 900
+  },
+  "browser": {
+    "browserName": "Safari",
+    "browserVersion": "26.6",
+    "platformName": "macOS"
+  },
+  "testKind": "real-desktop-safari",
+  "physicalDevice": false,
+  "editorialExcluded": true,
+  "screenshots": [
+    {
+      "file": "7126/1440x900/scroll-0.jpg",
+      "scrollY": 0
+    }
+  ],
+  "actual": {
+    "width": 1440,
+    "dpr": 1,
+    "height": 900
+  },
+  "cookieVisible": false,
+  "status": "executed"
+}

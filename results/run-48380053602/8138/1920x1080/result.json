@@ -1,0 +1,28 @@
+{
+  "url": "https://viva.richard-polak.cz/kariera/",
+  "requested": {
+    "width": 1920,
+    "height": 1080
+  },
+  "browser": {
+    "browserName": "Safari",
+    "browserVersion": "26.6",
+    "platformName": "macOS"
+  },
+  "testKind": "real-desktop-safari",
+  "physicalDevice": false,
+  "editorialExcluded": false,
+  "screenshots": [
+    {
+      "file": "8138/1920x1080/scroll-0.jpg",
+      "scrollY": 0
+    }
+  ],
+  "actual": {
+    "width": 1920,
+    "dpr": 1,
+    "height": 1080
+  },
+  "cookieVisible": false,
+  "status": "executed"
+}
