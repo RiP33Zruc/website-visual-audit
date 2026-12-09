@@ -12,6 +12,7 @@ on:
         options:
           - desktop
           - batch
+          - batch-initial
           - simulators
         default: desktop
       simulator_runtime:
@@ -61,7 +62,9 @@ jobs:
           TARGET_URL: ${{ inputs.url }}
         run: node scripts/safari.cjs
       - name: Audit selected pages in real desktop Safari
-        if: inputs.mode == 'batch'
+        if: inputs.mode == 'batch' || inputs.mode == 'batch-initial'
+        env:
+          INITIAL_ONLY: ${{ inputs.mode == 'batch-initial' }}
         run: node scripts/safari-batch.cjs
       - name: Test Safari in iPhone and iPad simulators
         if: inputs.mode == 'simulators'
