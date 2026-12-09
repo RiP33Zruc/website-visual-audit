@@ -11,7 +11,7 @@ Small, reusable scripts for on-demand, read-only website audits. Initial workflo
 - This configuration does not use private-repository runner minutes. GitHub's published terms remain the authority for free standard public runners.
 
 ## Run
-Open **Actions → Safari read-only pilot → Run workflow**, enter a public HTTPS URL, and run it. Results appear in `results/`. Browser screenshots are viewport screenshots; measured inner dimensions are recorded separately from requested dimensions.
+Open **Actions → Safari read-only pilot → Run workflow**, enter a public HTTPS URL, choose `desktop` or `simulators`, and run it. Results appear in `results/`. Desktop screenshots are viewport screenshots; measured inner dimensions are recorded separately from requested dimensions. Simulator mode selects an available iPhone and iPad from the newest installed iOS runtime and records both WebDriver and full simulator screenshots. This is simulation, not physical-device testing.
 
 Local use on a Mac: `npm ci`, enable Safari remote automation, then `TARGET_URL=https://example.com npm run safari`.
 

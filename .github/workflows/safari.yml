@@ -6,6 +6,13 @@ on:
         description: Public HTTPS page to inspect (no form submissions)
         required: true
         default: https://viva.richard-polak.cz/o-nas/
+      mode:
+        description: Desktop Safari or Safari in iPhone/iPad simulators
+        type: choice
+        options:
+          - desktop
+          - simulators
+        default: desktop
 permissions:
   contents: write
 concurrency:
@@ -15,7 +22,7 @@ jobs:
   safari:
     if: github.event.repository.private == false
     runs-on: macos-15
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - name: Verify public repository
@@ -33,9 +40,15 @@ jobs:
           sw_vers > "results/run-$GITHUB_RUN_ID/macos.txt"
       - run: sudo safaridriver --enable
       - name: Test real Safari
+        if: inputs.mode == 'desktop'
         env:
           TARGET_URL: ${{ inputs.url }}
         run: node scripts/safari.cjs
+      - name: Test Safari in iPhone and iPad simulators
+        if: inputs.mode == 'simulators'
+        env:
+          TARGET_URL: ${{ inputs.url }}
+        run: node scripts/simulators.cjs
       - name: Save ordinary results without artifact or cache storage
         if: always()
         run: |
