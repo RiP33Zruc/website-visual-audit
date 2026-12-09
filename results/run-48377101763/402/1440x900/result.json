@@ -1,0 +1,92 @@
+{
+  "url": "https://viva.richard-polak.cz/",
+  "requested": {
+    "width": 1440,
+    "height": 900
+  },
+  "browser": {
+    "browserName": "Safari",
+    "browserVersion": "26.6",
+    "platformName": "macOS"
+  },
+  "testKind": "real-desktop-safari",
+  "physicalDevice": false,
+  "editorialExcluded": false,
+  "screenshots": [
+    {
+      "file": "402/1440x900/scroll-585.jpg",
+      "scrollY": 585
+    },
+    {
+      "file": "402/1440x900/scroll-780.jpg",
+      "scrollY": 780
+    },
+    {
+      "file": "402/1440x900/scroll-821.jpg",
+      "scrollY": 821
+    },
+    {
+      "file": "402/1440x900/scroll-1601.jpg",
+      "scrollY": 1601
+    },
+    {
+      "file": "402/1440x900/scroll-1759.jpg",
+      "scrollY": 1759
+    },
+    {
+      "file": "402/1440x900/scroll-2317.jpg",
+      "scrollY": 2317
+    },
+    {
+      "file": "402/1440x900/scroll-3097.jpg",
+      "scrollY": 3097
+    },
+    {
+      "file": "402/1440x900/scroll-3256.jpg",
+      "scrollY": 3256
+    },
+    {
+      "file": "402/1440x900/scroll-4036.jpg",
+      "scrollY": 4036
+    },
+    {
+      "file": "402/1440x900/scroll-4816.jpg",
+      "scrollY": 4816
+    },
+    {
+      "file": "402/1440x900/scroll-5125.jpg",
+      "scrollY": 5125
+    },
+    {
+      "file": "402/1440x900/scroll-5905.jpg",
+      "scrollY": 5905
+    },
+    {
+      "file": "402/1440x900/scroll-6400.jpg",
+      "scrollY": 6400
+    },
+    {
+      "file": "402/1440x900/scroll-7180.jpg",
+      "scrollY": 7180
+    },
+    {
+      "file": "402/1440x900/scroll-7960.jpg",
+      "scrollY": 7960
+    },
+    {
+      "file": "402/1440x900/scroll-8255.jpg",
+      "scrollY": 8255
+    },
+    {
+      "file": "402/1440x900/scroll-8600.jpg",
+      "scrollY": 8600
+    }
+  ],
+  "actual": {
+    "width": 1440,
+    "dpr": 1,
+    "height": 900
+  },
+  "cookieVisible": false,
+  "status": "executed"
+}

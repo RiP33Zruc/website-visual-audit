@@ -1,0 +1,40 @@
+{
+  "url": "https://viva.richard-polak.cz/category/tipy-v-marketingu/",
+  "requested": {
+    "width": 1440,
+    "height": 900
+  },
+  "browser": {
+    "browserName": "Safari",
+    "browserVersion": "26.6",
+    "platformName": "macOS"
+  },
+  "testKind": "real-desktop-safari",
+  "physicalDevice": false,
+  "editorialExcluded": false,
+  "screenshots": [
+    {
+      "file": "097bd46687/1440x900/scroll-780.jpg",
+      "scrollY": 780
+    },
+    {
+      "file": "097bd46687/1440x900/scroll-1560.jpg",
+      "scrollY": 1560
+    },
+    {
+      "file": "097bd46687/1440x900/scroll-1988.jpg",
+      "scrollY": 1988
+    },
+    {
+      "file": "097bd46687/1440x900/scroll-2009.jpg",
+      "scrollY": 2009
+    }
+  ],
+  "actual": {
+    "width": 1440,
+    "dpr": 1,
+    "height": 900
+  },
+  "cookieVisible": false,
+  "status": "executed"
+}

@@ -1,0 +1,48 @@
+{
+  "url": "https://viva.richard-polak.cz/nase-recenze-reference-a-pr-obsah/",
+  "requested": {
+    "width": 1920,
+    "height": 1080
+  },
+  "browser": {
+    "browserName": "Safari",
+    "browserVersion": "26.6",
+    "platformName": "macOS"
+  },
+  "testKind": "real-desktop-safari",
+  "physicalDevice": false,
+  "editorialExcluded": true,
+  "screenshots": [
+    {
+      "file": "7127/1920x1080/scroll-55.jpg",
+      "scrollY": 55
+    },
+    {
+      "file": "7127/1920x1080/scroll-177.jpg",
+      "scrollY": 177
+    },
+    {
+      "file": "7127/1920x1080/scroll-217.jpg",
+      "scrollY": 217
+    },
+    {
+      "file": "7127/1920x1080/scroll-796.jpg",
+      "scrollY": 796
+    },
+    {
+      "file": "7127/1920x1080/scroll-905.jpg",
+      "scrollY": 905
+    },
+    {
+      "file": "7127/1920x1080/scroll-5804.jpg",
+      "scrollY": 5804
+    }
+  ],
+  "actual": {
+    "width": 1920,
+    "dpr": 1,
+    "height": 1080
+  },
+  "cookieVisible": false,
+  "status": "executed"
+}

@@ -1,0 +1,76 @@
+{
+  "url": "https://viva.richard-polak.cz/o-nas/",
+  "requested": {
+    "width": 1280,
+    "height": 600
+  },
+  "browser": {
+    "browserName": "Safari",
+    "browserVersion": "26.6",
+    "platformName": "macOS"
+  },
+  "testKind": "real-desktop-safari",
+  "physicalDevice": false,
+  "editorialExcluded": false,
+  "screenshots": [
+    {
+      "file": "737/1280x600/scroll-480.jpg",
+      "scrollY": 480
+    },
+    {
+      "file": "737/1280x600/scroll-934.jpg",
+      "scrollY": 934
+    },
+    {
+      "file": "737/1280x600/scroll-960.jpg",
+      "scrollY": 960
+    },
+    {
+      "file": "737/1280x600/scroll-1414.jpg",
+      "scrollY": 1414
+    },
+    {
+      "file": "737/1280x600/scroll-1688.jpg",
+      "scrollY": 1688
+    },
+    {
+      "file": "737/1280x600/scroll-2168.jpg",
+      "scrollY": 2168
+    },
+    {
+      "file": "737/1280x600/scroll-2648.jpg",
+      "scrollY": 2648
+    },
+    {
+      "file": "737/1280x600/scroll-3128.jpg",
+      "scrollY": 3128
+    },
+    {
+      "file": "737/1280x600/scroll-3239.jpg",
+      "scrollY": 3239
+    },
+    {
+      "file": "737/1280x600/scroll-3719.jpg",
+      "scrollY": 3719
+    },
+    {
+      "file": "737/1280x600/scroll-4199.jpg",
+      "scrollY": 4199
+    },
+    {
+      "file": "737/1280x600/scroll-4383.jpg",
+      "scrollY": 4383
+    },
+    {
+      "file": "737/1280x600/scroll-4701.jpg",
+      "scrollY": 4701
+    }
+  ],
+  "actual": {
+    "width": 1280,
+    "dpr": 1,
+    "height": 600
+  },
+  "cookieVisible": false,
+  "status": "executed"
+}

@@ -1,0 +1,64 @@
+{
+  "url": "https://viva.richard-polak.cz/o-nas/",
+  "requested": {
+    "width": 1440,
+    "height": 900
+  },
+  "browser": {
+    "browserName": "Safari",
+    "browserVersion": "26.6",
+    "platformName": "macOS"
+  },
+  "testKind": "real-desktop-safari",
+  "physicalDevice": false,
+  "editorialExcluded": false,
+  "screenshots": [
+    {
+      "file": "737/1440x900/scroll-780.jpg",
+      "scrollY": 780
+    },
+    {
+      "file": "737/1440x900/scroll-1038.jpg",
+      "scrollY": 1038
+    },
+    {
+      "file": "737/1440x900/scroll-1818.jpg",
+      "scrollY": 1818
+    },
+    {
+      "file": "737/1440x900/scroll-1851.jpg",
+      "scrollY": 1851
+    },
+    {
+      "file": "737/1440x900/scroll-2631.jpg",
+      "scrollY": 2631
+    },
+    {
+      "file": "737/1440x900/scroll-3411.jpg",
+      "scrollY": 3411
+    },
+    {
+      "file": "737/1440x900/scroll-3429.jpg",
+      "scrollY": 3429
+    },
+    {
+      "file": "737/1440x900/scroll-4209.jpg",
+      "scrollY": 4209
+    },
+    {
+      "file": "737/1440x900/scroll-4593.jpg",
+      "scrollY": 4593
+    },
+    {
+      "file": "737/1440x900/scroll-4614.jpg",
+      "scrollY": 4614
+    }
+  ],
+  "actual": {
+    "width": 1440,
+    "dpr": 1,
+    "height": 900
+  },
+  "cookieVisible": false,
+  "status": "executed"
+}

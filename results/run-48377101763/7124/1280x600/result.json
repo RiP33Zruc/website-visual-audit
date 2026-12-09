@@ -1,0 +1,56 @@
+{
+  "url": "https://viva.richard-polak.cz/strecha-budejc-200-narust-v-obratu-pripadova-studie/",
+  "requested": {
+    "width": 1280,
+    "height": 600
+  },
+  "browser": {
+    "browserName": "Safari",
+    "browserVersion": "26.6",
+    "platformName": "macOS"
+  },
+  "testKind": "real-desktop-safari",
+  "physicalDevice": false,
+  "editorialExcluded": true,
+  "screenshots": [
+    {
+      "file": "7124/1280x600/scroll-55.jpg",
+      "scrollY": 55
+    },
+    {
+      "file": "7124/1280x600/scroll-535.jpg",
+      "scrollY": 535
+    },
+    {
+      "file": "7124/1280x600/scroll-951.jpg",
+      "scrollY": 951
+    },
+    {
+      "file": "7124/1280x600/scroll-1060.jpg",
+      "scrollY": 1060
+    },
+    {
+      "file": "7124/1280x600/scroll-1540.jpg",
+      "scrollY": 1540
+    },
+    {
+      "file": "7124/1280x600/scroll-6430.jpg",
+      "scrollY": 6430
+    },
+    {
+      "file": "7124/1280x600/scroll-6544.jpg",
+      "scrollY": 6544
+    },
+    {
+      "file": "7124/1280x600/scroll-6862.jpg",
+      "scrollY": 6862
+    }
+  ],
+  "actual": {
+    "width": 1280,
+    "dpr": 1,
+    "height": 600
+  },
+  "cookieVisible": false,
+  "status": "executed"
+}

@@ -1,0 +1,124 @@
+{
+  "url": "https://viva.richard-polak.cz/",
+  "requested": {
+    "width": 1280,
+    "height": 600
+  },
+  "browser": {
+    "browserName": "Safari",
+    "browserVersion": "26.6",
+    "platformName": "macOS"
+  },
+  "testKind": "real-desktop-safari",
+  "physicalDevice": false,
+  "editorialExcluded": false,
+  "screenshots": [
+    {
+      "file": "402/1280x600/scroll-480.jpg",
+      "scrollY": 480
+    },
+    {
+      "file": "402/1280x600/scroll-506.jpg",
+      "scrollY": 506
+    },
+    {
+      "file": "402/1280x600/scroll-687.jpg",
+      "scrollY": 687
+    },
+    {
+      "file": "402/1280x600/scroll-1167.jpg",
+      "scrollY": 1167
+    },
+    {
+      "file": "402/1280x600/scroll-1578.jpg",
+      "scrollY": 1578
+    },
+    {
+      "file": "402/1280x600/scroll-1647.jpg",
+      "scrollY": 1647
+    },
+    {
+      "file": "402/1280x600/scroll-2058.jpg",
+      "scrollY": 2058
+    },
+    {
+      "file": "402/1280x600/scroll-2111.jpg",
+      "scrollY": 2111
+    },
+    {
+      "file": "402/1280x600/scroll-2591.jpg",
+      "scrollY": 2591
+    },
+    {
+      "file": "402/1280x600/scroll-3027.jpg",
+      "scrollY": 3027
+    },
+    {
+      "file": "402/1280x600/scroll-3071.jpg",
+      "scrollY": 3071
+    },
+    {
+      "file": "402/1280x600/scroll-3507.jpg",
+      "scrollY": 3507
+    },
+    {
+      "file": "402/1280x600/scroll-3987.jpg",
+      "scrollY": 3987
+    },
+    {
+      "file": "402/1280x600/scroll-4467.jpg",
+      "scrollY": 4467
+    },
+    {
+      "file": "402/1280x600/scroll-4871.jpg",
+      "scrollY": 4871
+    },
+    {
+      "file": "402/1280x600/scroll-4947.jpg",
+      "scrollY": 4947
+    },
+    {
+      "file": "402/1280x600/scroll-5351.jpg",
+      "scrollY": 5351
+    },
+    {
+      "file": "402/1280x600/scroll-5831.jpg",
+      "scrollY": 5831
+    },
+    {
+      "file": "402/1280x600/scroll-6071.jpg",
+      "scrollY": 6071
+    },
+    {
+      "file": "402/1280x600/scroll-6551.jpg",
+      "scrollY": 6551
+    },
+    {
+      "file": "402/1280x600/scroll-7031.jpg",
+      "scrollY": 7031
+    },
+    {
+      "file": "402/1280x600/scroll-7511.jpg",
+      "scrollY": 7511
+    },
+    {
+      "file": "402/1280x600/scroll-7847.jpg",
+      "scrollY": 7847
+    },
+    {
+      "file": "402/1280x600/scroll-8327.jpg",
+      "scrollY": 8327
+    },
+    {
+      "file": "402/1280x600/scroll-8464.jpg",
+      "scrollY": 8464
+    }
+  ],
+  "actual": {
+    "width": 1280,
+    "dpr": 1,
+    "height": 600
+  },
+  "cookieVisible": false,
+  "status": "executed"
+}

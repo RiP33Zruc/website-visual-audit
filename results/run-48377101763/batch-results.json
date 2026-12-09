@@ -1,0 +1,1682 @@
+[
+  {
+    "url": "https://viva.richard-polak.cz/kariera/",
+    "requested": {
+      "width": 1280,
+      "height": 600
+    },
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "testKind": "real-desktop-safari",
+    "physicalDevice": false,
+    "editorialExcluded": false,
+    "screenshots": [
+      {
+        "file": "8138/1280x600/scroll-480.jpg",
+        "scrollY": 480
+      },
+      {
+        "file": "8138/1280x600/scroll-605.jpg",
+        "scrollY": 605
+      },
+      {
+        "file": "8138/1280x600/scroll-1085.jpg",
+        "scrollY": 1085
+      },
+      {
+        "file": "8138/1280x600/scroll-1565.jpg",
+        "scrollY": 1565
+      },
+      {
+        "file": "8138/1280x600/scroll-1749.jpg",
+        "scrollY": 1749
+      },
+      {
+        "file": "8138/1280x600/scroll-2229.jpg",
+        "scrollY": 2229
+      },
+      {
+        "file": "8138/1280x600/scroll-2709.jpg",
+        "scrollY": 2709
+      },
+      {
+        "file": "8138/1280x600/scroll-2788.jpg",
+        "scrollY": 2788
+      },
+      {
+        "file": "8138/1280x600/scroll-3106.jpg",
+        "scrollY": 3106
+      }
+    ],
+    "actual": {
+      "width": 1280,
+      "dpr": 1,
+      "height": 600
+    },
+    "cookieVisible": false,
+    "status": "executed"
+  },
+  {
+    "url": "https://viva.richard-polak.cz/kariera/",
+    "requested": {
+      "width": 1440,
+      "height": 900
+    },
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "testKind": "real-desktop-safari",
+    "physicalDevice": false,
+    "editorialExcluded": false,
+    "screenshots": [
+      {
+        "file": "8138/1440x900/scroll-639.jpg",
+        "scrollY": 639
+      },
+      {
+        "file": "8138/1440x900/scroll-1419.jpg",
+        "scrollY": 1419
+      },
+      {
+        "file": "8138/1440x900/scroll-1803.jpg",
+        "scrollY": 1803
+      },
+      {
+        "file": "8138/1440x900/scroll-2583.jpg",
+        "scrollY": 2583
+      },
+      {
+        "file": "8138/1440x900/scroll-2863.jpg",
+        "scrollY": 2863
+      },
+      {
+        "file": "8138/1440x900/scroll-2884.jpg",
+        "scrollY": 2884
+      }
+    ],
+    "actual": {
+      "width": 1440,
+      "dpr": 1,
+      "height": 900
+    },
+    "cookieVisible": false,
+    "status": "executed"
+  },
+  {
+    "url": "https://viva.richard-polak.cz/kariera/",
+    "requested": {
+      "width": 1920,
+      "height": 1080
+    },
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "testKind": "real-desktop-safari",
+    "physicalDevice": false,
+    "editorialExcluded": false,
+    "screenshots": [
+      {
+        "file": "8138/1920x1080/scroll-639.jpg",
+        "scrollY": 639
+      },
+      {
+        "file": "8138/1920x1080/scroll-1599.jpg",
+        "scrollY": 1599
+      },
+      {
+        "file": "8138/1920x1080/scroll-1805.jpg",
+        "scrollY": 1805
+      },
+      {
+        "file": "8138/1920x1080/scroll-2706.jpg",
+        "scrollY": 2706
+      }
+    ],
+    "actual": {
+      "width": 1920,
+      "dpr": 1,
+      "height": 1080
+    },
+    "cookieVisible": false,
+    "status": "executed"
+  },
+  {
+    "url": "https://viva.richard-polak.cz/kontakty/",
+    "requested": {
+      "width": 1280,
+      "height": 600
+    },
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "testKind": "real-desktop-safari",
+    "physicalDevice": false,
+    "editorialExcluded": false,
+    "screenshots": [
+      {
+        "file": "741/1280x600/scroll-185.jpg",
+        "scrollY": 185
+      },
+      {
+        "file": "741/1280x600/scroll-480.jpg",
+        "scrollY": 480
+      },
+      {
+        "file": "741/1280x600/scroll-665.jpg",
+        "scrollY": 665
+      },
+      {
+        "file": "741/1280x600/scroll-960.jpg",
+        "scrollY": 960
+      },
+      {
+        "file": "741/1280x600/scroll-1440.jpg",
+        "scrollY": 1440
+      },
+      {
+        "file": "741/1280x600/scroll-1658.jpg",
+        "scrollY": 1658
+      },
+      {
+        "file": "741/1280x600/scroll-1976.jpg",
+        "scrollY": 1976
+      }
+    ],
+    "actual": {
+      "width": 1280,
+      "dpr": 1,
+      "height": 600
+    },
+    "cookieVisible": false,
+    "status": "executed"
+  },
+  {
+    "url": "https://viva.richard-polak.cz/kontakty/",
+    "requested": {
+      "width": 1440,
+      "height": 900
+    },
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "testKind": "real-desktop-safari",
+    "physicalDevice": false,
+    "editorialExcluded": false,
+    "screenshots": [
+      {
+        "file": "741/1440x900/scroll-190.jpg",
+        "scrollY": 190
+      },
+      {
+        "file": "741/1440x900/scroll-780.jpg",
+        "scrollY": 780
+      },
+      {
+        "file": "741/1440x900/scroll-970.jpg",
+        "scrollY": 970
+      },
+      {
+        "file": "741/1440x900/scroll-1560.jpg",
+        "scrollY": 1560
+      },
+      {
+        "file": "741/1440x900/scroll-1689.jpg",
+        "scrollY": 1689
+      },
+      {
+        "file": "741/1440x900/scroll-1710.jpg",
+        "scrollY": 1710
+      }
+    ],
+    "actual": {
+      "width": 1440,
+      "dpr": 1,
+      "height": 900
+    },
+    "cookieVisible": false,
+    "status": "executed"
+  },
+  {
+    "url": "https://viva.richard-polak.cz/kontakty/",
+    "requested": {
+      "width": 1920,
+      "height": 1080
+    },
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "testKind": "real-desktop-safari",
+    "physicalDevice": false,
+    "editorialExcluded": false,
+    "screenshots": [
+      {
+        "file": "741/1920x1080/scroll-190.jpg",
+        "scrollY": 190
+      },
+      {
+        "file": "741/1920x1080/scroll-960.jpg",
+        "scrollY": 960
+      },
+      {
+        "file": "741/1920x1080/scroll-1540.jpg",
+        "scrollY": 1540
+      }
+    ],
+    "actual": {
+      "width": 1920,
+      "dpr": 1,
+      "height": 1080
+    },
+    "cookieVisible": false,
+    "status": "executed"
+  },
+  {
+    "url": "https://viva.richard-polak.cz/blog/",
+    "requested": {
+      "width": 1280,
+      "height": 600
+    },
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "testKind": "real-desktop-safari",
+    "physicalDevice": false,
+    "editorialExcluded": false,
+    "screenshots": [
+      {
+        "file": "739/1280x600/scroll-480.jpg",
+        "scrollY": 480
+      },
+      {
+        "file": "739/1280x600/scroll-960.jpg",
+        "scrollY": 960
+      },
+      {
+        "file": "739/1280x600/scroll-1440.jpg",
+        "scrollY": 1440
+      },
+      {
+        "file": "739/1280x600/scroll-1920.jpg",
+        "scrollY": 1920
+      },
+      {
+        "file": "739/1280x600/scroll-2400.jpg",
+        "scrollY": 2400
+      },
+      {
+        "file": "739/1280x600/scroll-2672.jpg",
+        "scrollY": 2672
+      },
+      {
+        "file": "739/1280x600/scroll-2990.jpg",
+        "scrollY": 2990
+      }
+    ],
+    "actual": {
+      "width": 1280,
+      "dpr": 1,
+      "height": 600
+    },
+    "cookieVisible": false,
+    "status": "executed"
+  },
+  {
+    "url": "https://viva.richard-polak.cz/blog/",
+    "requested": {
+      "width": 1440,
+      "height": 900
+    },
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "testKind": "real-desktop-safari",
+    "physicalDevice": false,
+    "editorialExcluded": false,
+    "screenshots": [
+      {
+        "file": "739/1440x900/scroll-780.jpg",
+        "scrollY": 780
+      },
+      {
+        "file": "739/1440x900/scroll-1560.jpg",
+        "scrollY": 1560
+      },
+      {
+        "file": "739/1440x900/scroll-2340.jpg",
+        "scrollY": 2340
+      },
+      {
+        "file": "739/1440x900/scroll-2624.jpg",
+        "scrollY": 2624
+      },
+      {
+        "file": "739/1440x900/scroll-2645.jpg",
+        "scrollY": 2645
+      }
+    ],
+    "actual": {
+      "width": 1440,
+      "dpr": 1,
+      "height": 900
+    },
+    "cookieVisible": false,
+    "status": "executed"
+  },
+  {
+    "url": "https://viva.richard-polak.cz/blog/",
+    "requested": {
+      "width": 1920,
+      "height": 1080
+    },
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "testKind": "real-desktop-safari",
+    "physicalDevice": false,
+    "editorialExcluded": false,
+    "screenshots": [
+      {
+        "file": "739/1920x1080/scroll-960.jpg",
+        "scrollY": 960
+      },
+      {
+        "file": "739/1920x1080/scroll-1920.jpg",
+        "scrollY": 1920
+      },
+      {
+        "file": "739/1920x1080/scroll-2482.jpg",
+        "scrollY": 2482
+      }
+    ],
+    "actual": {
+      "width": 1920,
+      "dpr": 1,
+      "height": 1080
+    },
+    "cookieVisible": false,
+    "status": "executed"
+  },
+  {
+    "url": "https://viva.richard-polak.cz/o-nas/",
+    "requested": {
+      "width": 1280,
+      "height": 600
+    },
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "testKind": "real-desktop-safari",
+    "physicalDevice": false,
+    "editorialExcluded": false,
+    "screenshots": [
+      {
+        "file": "737/1280x600/scroll-480.jpg",
+        "scrollY": 480
+      },
+      {
+        "file": "737/1280x600/scroll-934.jpg",
+        "scrollY": 934
+      },
+      {
+        "file": "737/1280x600/scroll-960.jpg",
+        "scrollY": 960
+      },
+      {
+        "file": "737/1280x600/scroll-1414.jpg",
+        "scrollY": 1414
+      },
+      {
+        "file": "737/1280x600/scroll-1688.jpg",
+        "scrollY": 1688
+      },
+      {
+        "file": "737/1280x600/scroll-2168.jpg",
+        "scrollY": 2168
+      },
+      {
+        "file": "737/1280x600/scroll-2648.jpg",
+        "scrollY": 2648
+      },
+      {
+        "file": "737/1280x600/scroll-3128.jpg",
+        "scrollY": 3128
+      },
+      {
+        "file": "737/1280x600/scroll-3239.jpg",
+        "scrollY": 3239
+      },
+      {
+        "file": "737/1280x600/scroll-3719.jpg",
+        "scrollY": 3719
+      },
+      {
+        "file": "737/1280x600/scroll-4199.jpg",
+        "scrollY": 4199
+      },
+      {
+        "file": "737/1280x600/scroll-4383.jpg",
+        "scrollY": 4383
+      },
+      {
+        "file": "737/1280x600/scroll-4701.jpg",
+        "scrollY": 4701
+      }
+    ],
+    "actual": {
+      "width": 1280,
+      "dpr": 1,
+      "height": 600
+    },
+    "cookieVisible": false,
+    "status": "executed"
+  },
+  {
+    "url": "https://viva.richard-polak.cz/o-nas/",
+    "requested": {
+      "width": 1440,
+      "height": 900
+    },
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "testKind": "real-desktop-safari",
+    "physicalDevice": false,
+    "editorialExcluded": false,
+    "screenshots": [
+      {
+        "file": "737/1440x900/scroll-780.jpg",
+        "scrollY": 780
+      },
+      {
+        "file": "737/1440x900/scroll-1038.jpg",
+        "scrollY": 1038
+      },
+      {
+        "file": "737/1440x900/scroll-1818.jpg",
+        "scrollY": 1818
+      },
+      {
+        "file": "737/1440x900/scroll-1851.jpg",
+        "scrollY": 1851
+      },
+      {
+        "file": "737/1440x900/scroll-2631.jpg",
+        "scrollY": 2631
+      },
+      {
+        "file": "737/1440x900/scroll-3411.jpg",
+        "scrollY": 3411
+      },
+      {
+        "file": "737/1440x900/scroll-3429.jpg",
+        "scrollY": 3429
+      },
+      {
+        "file": "737/1440x900/scroll-4209.jpg",
+        "scrollY": 4209
+      },
+      {
+        "file": "737/1440x900/scroll-4593.jpg",
+        "scrollY": 4593
+      },
+      {
+        "file": "737/1440x900/scroll-4614.jpg",
+        "scrollY": 4614
+      }
+    ],
+    "actual": {
+      "width": 1440,
+      "dpr": 1,
+      "height": 900
+    },
+    "cookieVisible": false,
+    "status": "executed"
+  },
+  {
+    "url": "https://viva.richard-polak.cz/o-nas/",
+    "requested": {
+      "width": 1920,
+      "height": 1080
+    },
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "testKind": "real-desktop-safari",
+    "physicalDevice": false,
+    "editorialExcluded": false,
+    "screenshots": [
+      {
+        "file": "737/1920x1080/scroll-960.jpg",
+        "scrollY": 960
+      },
+      {
+        "file": "737/1920x1080/scroll-1057.jpg",
+        "scrollY": 1057
+      },
+      {
+        "file": "737/1920x1080/scroll-1879.jpg",
+        "scrollY": 1879
+      },
+      {
+        "file": "737/1920x1080/scroll-2839.jpg",
+        "scrollY": 2839
+      },
+      {
+        "file": "737/1920x1080/scroll-3464.jpg",
+        "scrollY": 3464
+      },
+      {
+        "file": "737/1920x1080/scroll-4424.jpg",
+        "scrollY": 4424
+      },
+      {
+        "file": "737/1920x1080/scroll-4471.jpg",
+        "scrollY": 4471
+      }
+    ],
+    "actual": {
+      "width": 1920,
+      "dpr": 1,
+      "height": 1080
+    },
+    "cookieVisible": false,
+    "status": "executed"
+  },
+  {
+    "url": "https://viva.richard-polak.cz/",
+    "requested": {
+      "width": 1280,
+      "height": 600
+    },
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "testKind": "real-desktop-safari",
+    "physicalDevice": false,
+    "editorialExcluded": false,
+    "screenshots": [
+      {
+        "file": "402/1280x600/scroll-480.jpg",
+        "scrollY": 480
+      },
+      {
+        "file": "402/1280x600/scroll-506.jpg",
+        "scrollY": 506
+      },
+      {
+        "file": "402/1280x600/scroll-687.jpg",
+        "scrollY": 687
+      },
+      {
+        "file": "402/1280x600/scroll-1167.jpg",
+        "scrollY": 1167
+      },
+      {
+        "file": "402/1280x600/scroll-1578.jpg",
+        "scrollY": 1578
+      },
+      {
+        "file": "402/1280x600/scroll-1647.jpg",
+        "scrollY": 1647
+      },
+      {
+        "file": "402/1280x600/scroll-2058.jpg",
+        "scrollY": 2058
+      },
+      {
+        "file": "402/1280x600/scroll-2111.jpg",
+        "scrollY": 2111
+      },
+      {
+        "file": "402/1280x600/scroll-2591.jpg",
+        "scrollY": 2591
+      },
+      {
+        "file": "402/1280x600/scroll-3027.jpg",
+        "scrollY": 3027
+      },
+      {
+        "file": "402/1280x600/scroll-3071.jpg",
+        "scrollY": 3071
+      },
+      {
+        "file": "402/1280x600/scroll-3507.jpg",
+        "scrollY": 3507
+      },
+      {
+        "file": "402/1280x600/scroll-3987.jpg",
+        "scrollY": 3987
+      },
+      {
+        "file": "402/1280x600/scroll-4467.jpg",
+        "scrollY": 4467
+      },
+      {
+        "file": "402/1280x600/scroll-4871.jpg",
+        "scrollY": 4871
+      },
+      {
+        "file": "402/1280x600/scroll-4947.jpg",
+        "scrollY": 4947
+      },
+      {
+        "file": "402/1280x600/scroll-5351.jpg",
+        "scrollY": 5351
+      },
+      {
+        "file": "402/1280x600/scroll-5831.jpg",
+        "scrollY": 5831
+      },
+      {
+        "file": "402/1280x600/scroll-6071.jpg",
+        "scrollY": 6071
+      },
+      {
+        "file": "402/1280x600/scroll-6551.jpg",
+        "scrollY": 6551
+      },
+      {
+        "file": "402/1280x600/scroll-7031.jpg",
+        "scrollY": 7031
+      },
+      {
+        "file": "402/1280x600/scroll-7511.jpg",
+        "scrollY": 7511
+      },
+      {
+        "file": "402/1280x600/scroll-7847.jpg",
+        "scrollY": 7847
+      },
+      {
+        "file": "402/1280x600/scroll-8327.jpg",
+        "scrollY": 8327
+      },
+      {
+        "file": "402/1280x600/scroll-8464.jpg",
+        "scrollY": 8464
+      }
+    ],
+    "actual": {
+      "width": 1280,
+      "dpr": 1,
+      "height": 600
+    },
+    "cookieVisible": false,
+    "status": "executed"
+  },
+  {
+    "url": "https://viva.richard-polak.cz/",
+    "requested": {
+      "width": 1440,
+      "height": 900
+    },
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "testKind": "real-desktop-safari",
+    "physicalDevice": false,
+    "editorialExcluded": false,
+    "screenshots": [
+      {
+        "file": "402/1440x900/scroll-585.jpg",
+        "scrollY": 585
+      },
+      {
+        "file": "402/1440x900/scroll-780.jpg",
+        "scrollY": 780
+      },
+      {
+        "file": "402/1440x900/scroll-821.jpg",
+        "scrollY": 821
+      },
+      {
+        "file": "402/1440x900/scroll-1601.jpg",
+        "scrollY": 1601
+      },
+      {
+        "file": "402/1440x900/scroll-1759.jpg",
+        "scrollY": 1759
+      },
+      {
+        "file": "402/1440x900/scroll-2317.jpg",
+        "scrollY": 2317
+      },
+      {
+        "file": "402/1440x900/scroll-3097.jpg",
+        "scrollY": 3097
+      },
+      {
+        "file": "402/1440x900/scroll-3256.jpg",
+        "scrollY": 3256
+      },
+      {
+        "file": "402/1440x900/scroll-4036.jpg",
+        "scrollY": 4036
+      },
+      {
+        "file": "402/1440x900/scroll-4816.jpg",
+        "scrollY": 4816
+      },
+      {
+        "file": "402/1440x900/scroll-5125.jpg",
+        "scrollY": 5125
+      },
+      {
+        "file": "402/1440x900/scroll-5905.jpg",
+        "scrollY": 5905
+      },
+      {
+        "file": "402/1440x900/scroll-6400.jpg",
+        "scrollY": 6400
+      },
+      {
+        "file": "402/1440x900/scroll-7180.jpg",
+        "scrollY": 7180
+      },
+      {
+        "file": "402/1440x900/scroll-7960.jpg",
+        "scrollY": 7960
+      },
+      {
+        "file": "402/1440x900/scroll-8255.jpg",
+        "scrollY": 8255
+      },
+      {
+        "file": "402/1440x900/scroll-8600.jpg",
+        "scrollY": 8600
+      }
+    ],
+    "actual": {
+      "width": 1440,
+      "dpr": 1,
+      "height": 900
+    },
+    "cookieVisible": false,
+    "status": "executed"
+  },
+  {
+    "url": "https://viva.richard-polak.cz/",
+    "requested": {
+      "width": 1920,
+      "height": 1080
+    },
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "testKind": "real-desktop-safari",
+    "physicalDevice": false,
+    "editorialExcluded": false,
+    "screenshots": [
+      {
+        "file": "402/1920x1080/scroll-691.jpg",
+        "scrollY": 691
+      },
+      {
+        "file": "402/1920x1080/scroll-960.jpg",
+        "scrollY": 960
+      },
+      {
+        "file": "402/1920x1080/scroll-1001.jpg",
+        "scrollY": 1001
+      },
+      {
+        "file": "402/1920x1080/scroll-1956.jpg",
+        "scrollY": 1956
+      },
+      {
+        "file": "402/1920x1080/scroll-1961.jpg",
+        "scrollY": 1961
+      },
+      {
+        "file": "402/1920x1080/scroll-2543.jpg",
+        "scrollY": 2543
+      },
+      {
+        "file": "402/1920x1080/scroll-3503.jpg",
+        "scrollY": 3503
+      },
+      {
+        "file": "402/1920x1080/scroll-3528.jpg",
+        "scrollY": 3528
+      },
+      {
+        "file": "402/1920x1080/scroll-4488.jpg",
+        "scrollY": 4488
+      },
+      {
+        "file": "402/1920x1080/scroll-5448.jpg",
+        "scrollY": 5448
+      },
+      {
+        "file": "402/1920x1080/scroll-6408.jpg",
+        "scrollY": 6408
+      },
+      {
+        "file": "402/1920x1080/scroll-6776.jpg",
+        "scrollY": 6776
+      },
+      {
+        "file": "402/1920x1080/scroll-7736.jpg",
+        "scrollY": 7736
+      },
+      {
+        "file": "402/1920x1080/scroll-8679.jpg",
+        "scrollY": 8679
+      },
+      {
+        "file": "402/1920x1080/scroll-8696.jpg",
+        "scrollY": 8696
+      },
+      {
+        "file": "402/1920x1080/scroll-8848.jpg",
+        "scrollY": 8848
+      }
+    ],
+    "actual": {
+      "width": 1920,
+      "dpr": 1,
+      "height": 1080
+    },
+    "cookieVisible": false,
+    "status": "executed"
+  },
+  {
+    "url": "https://viva.richard-polak.cz/jak-viva-marketing-pomaha-budovat-znacku-krajinska27-pripadova-studie/",
+    "requested": {
+      "width": 1280,
+      "height": 600
+    },
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "testKind": "real-desktop-safari",
+    "physicalDevice": false,
+    "editorialExcluded": true,
+    "screenshots": [
+      {
+        "file": "6160/1280x600/scroll-55.jpg",
+        "scrollY": 55
+      },
+      {
+        "file": "6160/1280x600/scroll-535.jpg",
+        "scrollY": 535
+      },
+      {
+        "file": "6160/1280x600/scroll-1015.jpg",
+        "scrollY": 1015
+      },
+      {
+        "file": "6160/1280x600/scroll-1124.jpg",
+        "scrollY": 1124
+      },
+      {
+        "file": "6160/1280x600/scroll-1604.jpg",
+        "scrollY": 1604
+      },
+      {
+        "file": "6160/1280x600/scroll-6595.jpg",
+        "scrollY": 6595
+      },
+      {
+        "file": "6160/1280x600/scroll-6709.jpg",
+        "scrollY": 6709
+      },
+      {
+        "file": "6160/1280x600/scroll-7027.jpg",
+        "scrollY": 7027
+      }
+    ],
+    "actual": {
+      "width": 1280,
+      "dpr": 1,
+      "height": 600
+    },
+    "cookieVisible": false,
+    "status": "executed"
+  },
+  {
+    "url": "https://viva.richard-polak.cz/jak-viva-marketing-pomaha-budovat-znacku-krajinska27-pripadova-studie/",
+    "requested": {
+      "width": 1440,
+      "height": 900
+    },
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "testKind": "real-desktop-safari",
+    "physicalDevice": false,
+    "editorialExcluded": true,
+    "screenshots": [
+      {
+        "file": "6160/1440x900/scroll-55.jpg",
+        "scrollY": 55
+      },
+      {
+        "file": "6160/1440x900/scroll-835.jpg",
+        "scrollY": 835
+      },
+      {
+        "file": "6160/1440x900/scroll-1046.jpg",
+        "scrollY": 1046
+      },
+      {
+        "file": "6160/1440x900/scroll-1155.jpg",
+        "scrollY": 1155
+      },
+      {
+        "file": "6160/1440x900/scroll-6695.jpg",
+        "scrollY": 6695
+      },
+      {
+        "file": "6160/1440x900/scroll-6810.jpg",
+        "scrollY": 6810
+      },
+      {
+        "file": "6160/1440x900/scroll-6831.jpg",
+        "scrollY": 6831
+      }
+    ],
+    "actual": {
+      "width": 1440,
+      "dpr": 1,
+      "height": 900
+    },
+    "cookieVisible": false,
+    "status": "executed"
+  },
+  {
+    "url": "https://viva.richard-polak.cz/jak-viva-marketing-pomaha-budovat-znacku-krajinska27-pripadova-studie/",
+    "requested": {
+      "width": 1920,
+      "height": 1080
+    },
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "testKind": "real-desktop-safari",
+    "physicalDevice": false,
+    "editorialExcluded": true,
+    "screenshots": [
+      {
+        "file": "6160/1920x1080/scroll-55.jpg",
+        "scrollY": 55
+      },
+      {
+        "file": "6160/1920x1080/scroll-1015.jpg",
+        "scrollY": 1015
+      },
+      {
+        "file": "6160/1920x1080/scroll-1046.jpg",
+        "scrollY": 1046
+      },
+      {
+        "file": "6160/1920x1080/scroll-1155.jpg",
+        "scrollY": 1155
+      },
+      {
+        "file": "6160/1920x1080/scroll-6682.jpg",
+        "scrollY": 6682
+      }
+    ],
+    "actual": {
+      "width": 1920,
+      "dpr": 1,
+      "height": 1080
+    },
+    "cookieVisible": false,
+    "status": "executed"
+  },
+  {
+    "url": "https://viva.richard-polak.cz/nase-recenze-reference-a-pr-obsah/",
+    "requested": {
+      "width": 1280,
+      "height": 600
+    },
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "testKind": "real-desktop-safari",
+    "physicalDevice": false,
+    "editorialExcluded": true,
+    "screenshots": [
+      {
+        "file": "7127/1280x600/scroll-55.jpg",
+        "scrollY": 55
+      },
+      {
+        "file": "7127/1280x600/scroll-171.jpg",
+        "scrollY": 171
+      },
+      {
+        "file": "7127/1280x600/scroll-210.jpg",
+        "scrollY": 210
+      },
+      {
+        "file": "7127/1280x600/scroll-535.jpg",
+        "scrollY": 535
+      },
+      {
+        "file": "7127/1280x600/scroll-690.jpg",
+        "scrollY": 690
+      },
+      {
+        "file": "7127/1280x600/scroll-696.jpg",
+        "scrollY": 696
+      },
+      {
+        "file": "7127/1280x600/scroll-805.jpg",
+        "scrollY": 805
+      },
+      {
+        "file": "7127/1280x600/scroll-1285.jpg",
+        "scrollY": 1285
+      },
+      {
+        "file": "7127/1280x600/scroll-5689.jpg",
+        "scrollY": 5689
+      },
+      {
+        "file": "7127/1280x600/scroll-5833.jpg",
+        "scrollY": 5833
+      },
+      {
+        "file": "7127/1280x600/scroll-6151.jpg",
+        "scrollY": 6151
+      }
+    ],
+    "actual": {
+      "width": 1280,
+      "dpr": 1,
+      "height": 600
+    },
+    "cookieVisible": false,
+    "status": "executed"
+  },
+  {
+    "url": "https://viva.richard-polak.cz/nase-recenze-reference-a-pr-obsah/",
+    "requested": {
+      "width": 1440,
+      "height": 900
+    },
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "testKind": "real-desktop-safari",
+    "physicalDevice": false,
+    "editorialExcluded": true,
+    "screenshots": [
+      {
+        "file": "7127/1440x900/scroll-55.jpg",
+        "scrollY": 55
+      },
+      {
+        "file": "7127/1440x900/scroll-177.jpg",
+        "scrollY": 177
+      },
+      {
+        "file": "7127/1440x900/scroll-217.jpg",
+        "scrollY": 217
+      },
+      {
+        "file": "7127/1440x900/scroll-784.jpg",
+        "scrollY": 784
+      },
+      {
+        "file": "7127/1440x900/scroll-893.jpg",
+        "scrollY": 893
+      },
+      {
+        "file": "7127/1440x900/scroll-5786.jpg",
+        "scrollY": 5786
+      },
+      {
+        "file": "7127/1440x900/scroll-5931.jpg",
+        "scrollY": 5931
+      },
+      {
+        "file": "7127/1440x900/scroll-5952.jpg",
+        "scrollY": 5952
+      }
+    ],
+    "actual": {
+      "width": 1440,
+      "dpr": 1,
+      "height": 900
+    },
+    "cookieVisible": false,
+    "status": "executed"
+  },
+  {
+    "url": "https://viva.richard-polak.cz/nase-recenze-reference-a-pr-obsah/",
+    "requested": {
+      "width": 1920,
+      "height": 1080
+    },
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "testKind": "real-desktop-safari",
+    "physicalDevice": false,
+    "editorialExcluded": true,
+    "screenshots": [
+      {
+        "file": "7127/1920x1080/scroll-55.jpg",
+        "scrollY": 55
+      },
+      {
+        "file": "7127/1920x1080/scroll-177.jpg",
+        "scrollY": 177
+      },
+      {
+        "file": "7127/1920x1080/scroll-217.jpg",
+        "scrollY": 217
+      },
+      {
+        "file": "7127/1920x1080/scroll-796.jpg",
+        "scrollY": 796
+      },
+      {
+        "file": "7127/1920x1080/scroll-905.jpg",
+        "scrollY": 905
+      },
+      {
+        "file": "7127/1920x1080/scroll-5804.jpg",
+        "scrollY": 5804
+      }
+    ],
+    "actual": {
+      "width": 1920,
+      "dpr": 1,
+      "height": 1080
+    },
+    "cookieVisible": false,
+    "status": "executed"
+  },
+  {
+    "url": "https://viva.richard-polak.cz/kolik-stoji-reklama-na-internetu-v-roce-2026/",
+    "requested": {
+      "width": 1280,
+      "height": 600
+    },
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "testKind": "real-desktop-safari",
+    "physicalDevice": false,
+    "editorialExcluded": true,
+    "screenshots": [
+      {
+        "file": "7126/1280x600/scroll-55.jpg",
+        "scrollY": 55
+      },
+      {
+        "file": "7126/1280x600/scroll-171.jpg",
+        "scrollY": 171
+      },
+      {
+        "file": "7126/1280x600/scroll-210.jpg",
+        "scrollY": 210
+      },
+      {
+        "file": "7126/1280x600/scroll-535.jpg",
+        "scrollY": 535
+      },
+      {
+        "file": "7126/1280x600/scroll-690.jpg",
+        "scrollY": 690
+      },
+      {
+        "file": "7126/1280x600/scroll-696.jpg",
+        "scrollY": 696
+      },
+      {
+        "file": "7126/1280x600/scroll-805.jpg",
+        "scrollY": 805
+      },
+      {
+        "file": "7126/1280x600/scroll-1285.jpg",
+        "scrollY": 1285
+      },
+      {
+        "file": "7126/1280x600/scroll-6388.jpg",
+        "scrollY": 6388
+      },
+      {
+        "file": "7126/1280x600/scroll-6532.jpg",
+        "scrollY": 6532
+      },
+      {
+        "file": "7126/1280x600/scroll-6850.jpg",
+        "scrollY": 6850
+      }
+    ],
+    "actual": {
+      "width": 1280,
+      "dpr": 1,
+      "height": 600
+    },
+    "cookieVisible": false,
+    "status": "executed"
+  },
+  {
+    "url": "https://viva.richard-polak.cz/kolik-stoji-reklama-na-internetu-v-roce-2026/",
+    "requested": {
+      "width": 1440,
+      "height": 900
+    },
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "testKind": "real-desktop-safari",
+    "physicalDevice": false,
+    "editorialExcluded": true,
+    "screenshots": [
+      {
+        "file": "7126/1440x900/scroll-55.jpg",
+        "scrollY": 55
+      },
+      {
+        "file": "7126/1440x900/scroll-177.jpg",
+        "scrollY": 177
+      },
+      {
+        "file": "7126/1440x900/scroll-217.jpg",
+        "scrollY": 217
+      },
+      {
+        "file": "7126/1440x900/scroll-784.jpg",
+        "scrollY": 784
+      },
+      {
+        "file": "7126/1440x900/scroll-893.jpg",
+        "scrollY": 893
+      },
+      {
+        "file": "7126/1440x900/scroll-6311.jpg",
+        "scrollY": 6311
+      },
+      {
+        "file": "7126/1440x900/scroll-6456.jpg",
+        "scrollY": 6456
+      },
+      {
+        "file": "7126/1440x900/scroll-6477.jpg",
+        "scrollY": 6477
+      }
+    ],
+    "actual": {
+      "width": 1440,
+      "dpr": 1,
+      "height": 900
+    },
+    "cookieVisible": false,
+    "status": "executed"
+  },
+  {
+    "url": "https://viva.richard-polak.cz/kolik-stoji-reklama-na-internetu-v-roce-2026/",
+    "requested": {
+      "width": 1920,
+      "height": 1080
+    },
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "testKind": "real-desktop-safari",
+    "physicalDevice": false,
+    "editorialExcluded": true,
+    "screenshots": [
+      {
+        "file": "7126/1920x1080/scroll-55.jpg",
+        "scrollY": 55
+      },
+      {
+        "file": "7126/1920x1080/scroll-177.jpg",
+        "scrollY": 177
+      },
+      {
+        "file": "7126/1920x1080/scroll-217.jpg",
+        "scrollY": 217
+      },
+      {
+        "file": "7126/1920x1080/scroll-796.jpg",
+        "scrollY": 796
+      },
+      {
+        "file": "7126/1920x1080/scroll-905.jpg",
+        "scrollY": 905
+      },
+      {
+        "file": "7126/1920x1080/scroll-6213.jpg",
+        "scrollY": 6213
+      }
+    ],
+    "actual": {
+      "width": 1920,
+      "dpr": 1,
+      "height": 1080
+    },
+    "cookieVisible": false,
+    "status": "executed"
+  },
+  {
+    "url": "https://viva.richard-polak.cz/strecha-budejc-200-narust-v-obratu-pripadova-studie/",
+    "requested": {
+      "width": 1280,
+      "height": 600
+    },
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "testKind": "real-desktop-safari",
+    "physicalDevice": false,
+    "editorialExcluded": true,
+    "screenshots": [
+      {
+        "file": "7124/1280x600/scroll-55.jpg",
+        "scrollY": 55
+      },
+      {
+        "file": "7124/1280x600/scroll-535.jpg",
+        "scrollY": 535
+      },
+      {
+        "file": "7124/1280x600/scroll-951.jpg",
+        "scrollY": 951
+      },
+      {
+        "file": "7124/1280x600/scroll-1060.jpg",
+        "scrollY": 1060
+      },
+      {
+        "file": "7124/1280x600/scroll-1540.jpg",
+        "scrollY": 1540
+      },
+      {
+        "file": "7124/1280x600/scroll-6430.jpg",
+        "scrollY": 6430
+      },
+      {
+        "file": "7124/1280x600/scroll-6544.jpg",
+        "scrollY": 6544
+      },
+      {
+        "file": "7124/1280x600/scroll-6862.jpg",
+        "scrollY": 6862
+      }
+    ],
+    "actual": {
+      "width": 1280,
+      "dpr": 1,
+      "height": 600
+    },
+    "cookieVisible": false,
+    "status": "executed"
+  },
+  {
+    "url": "https://viva.richard-polak.cz/strecha-budejc-200-narust-v-obratu-pripadova-studie/",
+    "requested": {
+      "width": 1440,
+      "height": 900
+    },
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "testKind": "real-desktop-safari",
+    "physicalDevice": false,
+    "editorialExcluded": true,
+    "screenshots": [
+      {
+        "file": "7124/1440x900/scroll-55.jpg",
+        "scrollY": 55
+      },
+      {
+        "file": "7124/1440x900/scroll-835.jpg",
+        "scrollY": 835
+      },
+      {
+        "file": "7124/1440x900/scroll-1046.jpg",
+        "scrollY": 1046
+      },
+      {
+        "file": "7124/1440x900/scroll-1155.jpg",
+        "scrollY": 1155
+      },
+      {
+        "file": "7124/1440x900/scroll-6423.jpg",
+        "scrollY": 6423
+      },
+      {
+        "file": "7124/1440x900/scroll-6538.jpg",
+        "scrollY": 6538
+      },
+      {
+        "file": "7124/1440x900/scroll-6559.jpg",
+        "scrollY": 6559
+      }
+    ],
+    "actual": {
+      "width": 1440,
+      "dpr": 1,
+      "height": 900
+    },
+    "cookieVisible": false,
+    "status": "executed"
+  },
+  {
+    "url": "https://viva.richard-polak.cz/strecha-budejc-200-narust-v-obratu-pripadova-studie/",
+    "requested": {
+      "width": 1920,
+      "height": 1080
+    },
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "testKind": "real-desktop-safari",
+    "physicalDevice": false,
+    "editorialExcluded": true,
+    "screenshots": [
+      {
+        "file": "7124/1920x1080/scroll-55.jpg",
+        "scrollY": 55
+      },
+      {
+        "file": "7124/1920x1080/scroll-1015.jpg",
+        "scrollY": 1015
+      },
+      {
+        "file": "7124/1920x1080/scroll-1046.jpg",
+        "scrollY": 1046
+      },
+      {
+        "file": "7124/1920x1080/scroll-1155.jpg",
+        "scrollY": 1155
+      },
+      {
+        "file": "7124/1920x1080/scroll-6341.jpg",
+        "scrollY": 6341
+      }
+    ],
+    "actual": {
+      "width": 1920,
+      "dpr": 1,
+      "height": 1080
+    },
+    "cookieVisible": false,
+    "status": "executed"
+  },
+  {
+    "url": "https://viva.richard-polak.cz/category/tipy-v-marketingu/",
+    "requested": {
+      "width": 1280,
+      "height": 600
+    },
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "testKind": "real-desktop-safari",
+    "physicalDevice": false,
+    "editorialExcluded": false,
+    "screenshots": [
+      {
+        "file": "097bd46687/1280x600/scroll-480.jpg",
+        "scrollY": 480
+      },
+      {
+        "file": "097bd46687/1280x600/scroll-960.jpg",
+        "scrollY": 960
+      },
+      {
+        "file": "097bd46687/1280x600/scroll-1440.jpg",
+        "scrollY": 1440
+      },
+      {
+        "file": "097bd46687/1280x600/scroll-1920.jpg",
+        "scrollY": 1920
+      },
+      {
+        "file": "097bd46687/1280x600/scroll-2021.jpg",
+        "scrollY": 2021
+      },
+      {
+        "file": "097bd46687/1280x600/scroll-2339.jpg",
+        "scrollY": 2339
+      }
+    ],
+    "actual": {
+      "width": 1280,
+      "dpr": 1,
+      "height": 600
+    },
+    "cookieVisible": false,
+    "status": "executed"
+  },
+  {
+    "url": "https://viva.richard-polak.cz/category/tipy-v-marketingu/",
+    "requested": {
+      "width": 1440,
+      "height": 900
+    },
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "testKind": "real-desktop-safari",
+    "physicalDevice": false,
+    "editorialExcluded": false,
+    "screenshots": [
+      {
+        "file": "097bd46687/1440x900/scroll-780.jpg",
+        "scrollY": 780
+      },
+      {
+        "file": "097bd46687/1440x900/scroll-1560.jpg",
+        "scrollY": 1560
+      },
+      {
+        "file": "097bd46687/1440x900/scroll-1988.jpg",
+        "scrollY": 1988
+      },
+      {
+        "file": "097bd46687/1440x900/scroll-2009.jpg",
+        "scrollY": 2009
+      }
+    ],
+    "actual": {
+      "width": 1440,
+      "dpr": 1,
+      "height": 900
+    },
+    "cookieVisible": false,
+    "status": "executed"
+  },
+  {
+    "url": "https://viva.richard-polak.cz/category/tipy-v-marketingu/",
+    "requested": {
+      "width": 1920,
+      "height": 1080
+    },
+    "browser": {
+      "browserName": "Safari",
+      "browserVersion": "26.6",
+      "platformName": "macOS"
+    },
+    "testKind": "real-desktop-safari",
+    "physicalDevice": false,
+    "editorialExcluded": false,
+    "screenshots": [
+      {
+        "file": "097bd46687/1920x1080/scroll-960.jpg",
+        "scrollY": 960
+      },
+      {
+        "file": "097bd46687/1920x1080/scroll-1842.jpg",
+        "scrollY": 1842
+      }
+    ],
+    "actual": {
+      "width": 1920,
+      "dpr": 1,
+      "height": 1080
+    },
+    "cookieVisible": false,
+    "status": "executed"
+  }
+]

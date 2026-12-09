@@ -1,0 +1,36 @@
+{
+  "url": "https://viva.richard-polak.cz/kontakty/",
+  "requested": {
+    "width": 1920,
+    "height": 1080
+  },
+  "browser": {
+    "browserName": "Safari",
+    "browserVersion": "26.6",
+    "platformName": "macOS"
+  },
+  "testKind": "real-desktop-safari",
+  "physicalDevice": false,
+  "editorialExcluded": false,
+  "screenshots": [
+    {
+      "file": "741/1920x1080/scroll-190.jpg",
+      "scrollY": 190
+    },
+    {
+      "file": "741/1920x1080/scroll-960.jpg",
+      "scrollY": 960
+    },
+    {
+      "file": "741/1920x1080/scroll-1540.jpg",
+      "scrollY": 1540
+    }
+  ],
+  "actual": {
+    "width": 1920,
+    "dpr": 1,
+    "height": 1080
+  },
+  "cookieVisible": false,
+  "status": "executed"
+}

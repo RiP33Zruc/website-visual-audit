@@ -1,0 +1,68 @@
+{
+  "url": "https://viva.richard-polak.cz/kolik-stoji-reklama-na-internetu-v-roce-2026/",
+  "requested": {
+    "width": 1280,
+    "height": 600
+  },
+  "browser": {
+    "browserName": "Safari",
+    "browserVersion": "26.6",
+    "platformName": "macOS"
+  },
+  "testKind": "real-desktop-safari",
+  "physicalDevice": false,
+  "editorialExcluded": true,
+  "screenshots": [
+    {
+      "file": "7126/1280x600/scroll-55.jpg",
+      "scrollY": 55
+    },
+    {
+      "file": "7126/1280x600/scroll-171.jpg",
+      "scrollY": 171
+    },
+    {
+      "file": "7126/1280x600/scroll-210.jpg",
+      "scrollY": 210
+    },
+    {
+      "file": "7126/1280x600/scroll-535.jpg",
+      "scrollY": 535
+    },
+    {
+      "file": "7126/1280x600/scroll-690.jpg",
+      "scrollY": 690
+    },
+    {
+      "file": "7126/1280x600/scroll-696.jpg",
+      "scrollY": 696
+    },
+    {
+      "file": "7126/1280x600/scroll-805.jpg",
+      "scrollY": 805
+    },
+    {
+      "file": "7126/1280x600/scroll-1285.jpg",
+      "scrollY": 1285
+    },
+    {
+      "file": "7126/1280x600/scroll-6388.jpg",
+      "scrollY": 6388
+    },
+    {
+      "file": "7126/1280x600/scroll-6532.jpg",
+      "scrollY": 6532
+    },
+    {
+      "file": "7126/1280x600/scroll-6850.jpg",
+      "scrollY": 6850
+    }
+  ],
+  "actual": {
+    "width": 1280,
+    "dpr": 1,
+    "height": 600
+  },
+  "cookieVisible": false,
+  "status": "executed"
+}

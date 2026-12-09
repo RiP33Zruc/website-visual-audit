@@ -1,0 +1,68 @@
+{
+  "url": "https://viva.richard-polak.cz/nase-recenze-reference-a-pr-obsah/",
+  "requested": {
+    "width": 1280,
+    "height": 600
+  },
+  "browser": {
+    "browserName": "Safari",
+    "browserVersion": "26.6",
+    "platformName": "macOS"
+  },
+  "testKind": "real-desktop-safari",
+  "physicalDevice": false,
+  "editorialExcluded": true,
+  "screenshots": [
+    {
+      "file": "7127/1280x600/scroll-55.jpg",
+      "scrollY": 55
+    },
+    {
+      "file": "7127/1280x600/scroll-171.jpg",
+      "scrollY": 171
+    },
+    {
+      "file": "7127/1280x600/scroll-210.jpg",
+      "scrollY": 210
+    },
+    {
+      "file": "7127/1280x600/scroll-535.jpg",
+      "scrollY": 535
+    },
+    {
+      "file": "7127/1280x600/scroll-690.jpg",
+      "scrollY": 690
+    },
+    {
+      "file": "7127/1280x600/scroll-696.jpg",
+      "scrollY": 696
+    },
+    {
+      "file": "7127/1280x600/scroll-805.jpg",
+      "scrollY": 805
+    },
+    {
+      "file": "7127/1280x600/scroll-1285.jpg",
+      "scrollY": 1285
+    },
+    {
+      "file": "7127/1280x600/scroll-5689.jpg",
+      "scrollY": 5689
+    },
+    {
+      "file": "7127/1280x600/scroll-5833.jpg",
+      "scrollY": 5833
+    },
+    {
+      "file": "7127/1280x600/scroll-6151.jpg",
+      "scrollY": 6151
+    }
+  ],
+  "actual": {
+    "width": 1280,
+    "dpr": 1,
+    "height": 600
+  },
+  "cookieVisible": false,
+  "status": "executed"
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://viva.richard-polak.cz/blog/",
+  "requested": {
+    "width": 1920,
+    "height": 1080
+  },
+  "browser": {
+    "browserName": "Safari",
+    "browserVersion": "26.6",
+    "platformName": "macOS"
+  },
+  "testKind": "real-desktop-safari",
+  "physicalDevice": false,
+  "editorialExcluded": false,
+  "screenshots": [
+    {
+      "file": "739/1920x1080/scroll-960.jpg",
+      "scrollY": 960
+    },
+    {
+      "file": "739/1920x1080/scroll-1920.jpg",
+      "scrollY": 1920
+    },
+    {
+      "file": "739/1920x1080/scroll-2482.jpg",
+      "scrollY": 2482
+    }
+  ],
+  "actual": {
+    "width": 1920,
+    "dpr": 1,
+    "height": 1080
+  },
+  "cookieVisible": false,
+  "status": "executed"
+}
