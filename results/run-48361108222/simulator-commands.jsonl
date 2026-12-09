@@ -1,0 +1,12 @@
+{"event":"start","at":"2026-12-09T17:24:44.788Z","args":["list","devices","available","--json"]}
+{"event":"end","elapsedMs":786,"args":["list","devices","available","--json"]}
+{"event":"start","at":"2026-12-09T17:24:46.760Z","args":["boot","BEB0C3A5-7D46-4D50-B4C6-777F0A79718D"]}
+{"event":"end","elapsedMs":8053,"args":["boot","BEB0C3A5-7D46-4D50-B4C6-777F0A79718D"]}
+{"event":"start","at":"2026-12-09T17:24:54.853Z","args":["bootstatus","BEB0C3A5-7D46-4D50-B4C6-777F0A79718D","-b"]}
+{"event":"end","elapsedMs":184933,"args":["bootstatus","BEB0C3A5-7D46-4D50-B4C6-777F0A79718D","-b"]}
+{"event":"start","at":"2026-12-09T17:27:59.816Z","args":["shutdown","BEB0C3A5-7D46-4D50-B4C6-777F0A79718D"]}
+{"event":"end","elapsedMs":31923,"args":["shutdown","BEB0C3A5-7D46-4D50-B4C6-777F0A79718D"]}
+{"event":"start","at":"2026-12-09T17:29:22.937Z","args":["boot","F22FC8BB-6166-471A-868A-40317F40C6B7"]}
+{"event":"end","elapsedMs":60142,"args":["boot","F22FC8BB-6166-471A-868A-40317F40C6B7"]}
+{"event":"start","at":"2026-12-09T17:30:23.225Z","args":["shutdown","F22FC8BB-6166-471A-868A-40317F40C6B7"]}
+{"event":"end","elapsedMs":24569,"args":["shutdown","F22FC8BB-6166-471A-868A-40317F40C6B7"]}
