@@ -1,0 +1,58 @@
+{
+  "pages": [
+    {
+      "id": 8138,
+      "url": "https://viva.richard-polak.cz/kariera/",
+      "excludeEditorial": false
+    },
+    {
+      "id": 741,
+      "url": "https://viva.richard-polak.cz/kontakty/",
+      "excludeEditorial": false
+    },
+    {
+      "id": 739,
+      "url": "https://viva.richard-polak.cz/blog/",
+      "excludeEditorial": false
+    },
+    {
+      "id": 737,
+      "url": "https://viva.richard-polak.cz/o-nas/",
+      "excludeEditorial": false
+    },
+    {
+      "id": 402,
+      "url": "https://viva.richard-polak.cz/",
+      "excludeEditorial": false
+    },
+    {
+      "id": 6160,
+      "url": "https://viva.richard-polak.cz/jak-viva-marketing-pomaha-budovat-znacku-krajinska27-pripadova-studie/",
+      "excludeEditorial": true
+    },
+    {
+      "id": 7127,
+      "url": "https://viva.richard-polak.cz/nase-recenze-reference-a-pr-obsah/",
+      "excludeEditorial": true
+    },
+    {
+      "id": 7126,
+      "url": "https://viva.richard-polak.cz/kolik-stoji-reklama-na-internetu-v-roce-2026/",
+      "excludeEditorial": true
+    },
+    {
+      "id": 7124,
+      "url": "https://viva.richard-polak.cz/strecha-budejc-200-narust-v-obratu-pripadova-studie/",
+      "excludeEditorial": true
+    },
+    {
+      "id": "097bd46687",
+      "url": "https://viva.richard-polak.cz/category/tipy-v-marketingu/",
+      "excludeEditorial": false
+    }
+  ],
+  "editorialSelectors": [
+    "#brxe-csbody",
+    "#brxe-mlqqzk"
+  ]
+}
