@@ -1,0 +1,28 @@
+[
+  {
+    "startedAt": "2026-12-09T16:51:03.899Z",
+    "target": "https://viva.richard-polak.cz/o-nas/",
+    "testKind": "Safari-in-iOS-iPadOS-Simulator",
+    "physicalDevice": false,
+    "deviceType": "iPhone",
+    "device": {
+      "name": "iPhone 17 Pro",
+      "runtime": "com.apple.CoreSimulator.SimRuntime.iOS-26-2"
+    },
+    "status": "failed",
+    "error": "spawnSync xcrun ETIMEDOUT"
+  },
+  {
+    "startedAt": "2026-12-09T16:53:47.770Z",
+    "target": "https://viva.richard-polak.cz/o-nas/",
+    "testKind": "Safari-in-iOS-iPadOS-Simulator",
+    "physicalDevice": false,
+    "deviceType": "iPad",
+    "device": {
+      "name": "iPad Pro 13-inch (M5)",
+      "runtime": "com.apple.CoreSimulator.SimRuntime.iOS-26-2"
+    },
+    "status": "failed",
+    "error": "spawnSync xcrun ETIMEDOUT"
+  }
+]
