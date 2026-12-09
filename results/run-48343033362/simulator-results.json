@@ -1,0 +1,28 @@
+[
+  {
+    "startedAt": "2026-12-09T16:08:49.957Z",
+    "target": "https://viva.richard-polak.cz/o-nas/",
+    "testKind": "Safari-in-iOS-iPadOS-Simulator",
+    "physicalDevice": false,
+    "deviceType": "iPhone",
+    "device": {
+      "name": "iPhone 17 Pro",
+      "runtime": "com.apple.CoreSimulator.SimRuntime.iOS-26-2"
+    },
+    "status": "failed",
+    "error": "Timed out waiting for the WebDriver server at http://127.0.0.1:49307/"
+  },
+  {
+    "startedAt": "2026-12-09T16:11:26.591Z",
+    "target": "https://viva.richard-polak.cz/o-nas/",
+    "testKind": "Safari-in-iOS-iPadOS-Simulator",
+    "physicalDevice": false,
+    "deviceType": "iPad",
+    "device": {
+      "name": "iPad Pro 13-inch (M5)",
+      "runtime": "com.apple.CoreSimulator.SimRuntime.iOS-26-2"
+    },
+    "status": "failed",
+    "error": "Timed out waiting for the WebDriver server at http://127.0.0.1:51088/"
+  }
+]
