@@ -1,0 +1,53 @@
+{
+  "planned": 3,
+  "captured": 3,
+  "failed": 0,
+  "pending": 0,
+  "entries": [
+    {
+      "page": "home",
+      "url": "https://example.com/",
+      "profile": "safari-1280x600-d1",
+      "kind": "base",
+      "status": "captured",
+      "metric": "captures/home/safari-1280x600-d1/scroll-0.json",
+      "screenshot": "captures/home/safari-1280x600-d1/scroll-0.png",
+      "readiness": "ready"
+    },
+    {
+      "page": "home",
+      "url": "https://example.com/",
+      "profile": "safari-1440x900-d1",
+      "kind": "base",
+      "status": "captured",
+      "metric": "captures/home/safari-1440x900-d1/scroll-0.json",
+      "screenshot": "captures/home/safari-1440x900-d1/scroll-0.png",
+      "readiness": "ready"
+    },
+    {
+      "page": "home",
+      "url": "https://example.com/",
+      "profile": "safari-1920x1080-d1",
+      "kind": "base",
+      "status": "captured",
+      "metric": "captures/home/safari-1920x1080-d1/scroll-0.json",
+      "screenshot": "captures/home/safari-1920x1080-d1/scroll-0.png",
+      "readiness": "ready"
+    }
+  ],
+  "states": [
+    {
+      "page": "home",
+      "url": "https://example.com/",
+      "profile": "safari-1280x600-d1",
+      "state": "scroll-145",
+      "status": "captured",
+      "kind": "native-viewport",
+      "metric": "captures/home/safari-1280x600-d1/scroll-145.json",
+      "screenshot": "captures/home/safari-1280x600-d1/scroll-145.png",
+      "readiness": "ready",
+      "at": "2026-12-10T14:42:06.857Z"
+    }
+  ],
+  "interpretation": "Captured/executed is not a visual pass."
+}

@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "project": "public-neutral-smoke",
+  "createdAt": "2026-12-10T14:41:54.625Z",
+  "toolVersion": "0.2.0",
+  "methodHash": "993d8d5d6cb8f657b144329e296f50247ba05d073352276cf619313d23a373c9",
+  "configHash": "f5bcb43814310d757103e83b0ad4da39ed5698d0e4818083d7ef46a074609dad",
+  "testKind": "real-desktop-safari",
+  "focus": null,
+  "mode": "batch",
+  "physicalDevice": false,
+  "readOnly": true,
+  "publication": "approved-public",
+  "planned": [
+    {
+      "page": "home",
+      "url": "https://example.com/",
+      "profile": "safari-1280x600-d1",
+      "kind": "base"
+    },
+    {
+      "page": "home",
+      "url": "https://example.com/",
+      "profile": "safari-1440x900-d1",
+      "kind": "base"
+    },
+    {
+      "page": "home",
+      "url": "https://example.com/",
+      "profile": "safari-1920x1080-d1",
+      "kind": "base"
+    }
+  ],
+  "browserVersions": {
+    "safari": "27.2"
+  },
+  "limitations": [
+    "Actual desktop Safari through SafariDriver; hosted macOS is not a physical Mac/Retina test.",
+    "No mobile Safari/iOS/iPadOS verified.",
+    "Submit listener after navigation and vetted read-only actions; no network-wide POST interception as in Playwright.",
+    "No form scenarios, uploads or arbitrary actions in the native runner. Cookie action must be approved and non-mutating.",
+    "Viewport screenshot is not an exhaustive video/animation/accessibility test."
+  ],
+  "config": {
+    "schemaVersion": 1,
+    "project": "public-neutral-smoke",
+    "baseUrl": "https://example.com",
+    "scope": {
+      "pages": [
+        {
+          "key": "home",
+          "path": "/",
+          "template": "landing",
+          "components": [
+            "header",
+            "hero",
+            "footer"
+          ]
+        }
+      ],
+      "targeted": [
+        {
+          "page": "home",
+          "selectors": [
+            "body"
+          ]
+        }
+      ]
+    },
+    "matrix": {
+      "preset": "smoke",
+      "engines": [
+        "chromium",
+        "firefox",
+        "webkit"
+      ],
+      "safari": [
+        [
+          1280,
+          600
+        ],
+        [
+          1440,
+          900
+        ],
+        [
+          1920,
+          1080
+        ]
+      ]
+    },
+    "selectors": {
+      "regions": [
+        "header",
+        "main section",
+        "footer"
+      ],
+      "containers": [
+        "main",
+        ".container"
+      ],
+      "sharedTags": [],
+      "cookieNecessary": null
+    },
+    "design": {
+      "contextFiles": [],
+      "requirements": [],
+      "intentionalEffects": []
+    },
+    "scenarios": [],
+    "exceptions": [],
+    "readiness": {
+      "settleMs": 700,
+      "imagesTimeoutMs": 3000,
+      "maxScrollHeight": 30000
+    },
+    "output": {
+      "directory": "./runs",
+      "publish": "approved-public"
+    },
+    "remoteSafari": {
+      "enabled": true,
+      "publicationConsent": true,
+      "reason": "Neutral public example.com smoke test; no client data."
+    },
+    "specialization": null,
+    "limitations": []
+  },
+  "platform": "macOS"
+}
