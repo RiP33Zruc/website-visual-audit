@@ -1,0 +1,6 @@
+interface:
+  display_name: "Website Visual Audit"
+  short_description: "Technický a multimodální audit webových stránek"
+  default_prompt: "Použij $website-visual-audit k auditu podle projektové konfigurace; web neměň."
+policy:
+  allow_implicit_invocation: true

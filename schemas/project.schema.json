@@ -1,0 +1,186 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Website Visual Audit project",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "project",
+    "baseUrl",
+    "scope"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "project": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,100}$"
+    },
+    "baseUrl": {
+      "type": "string",
+      "format": "uri"
+    },
+    "scope": {
+      "type": "object",
+      "required": [
+        "pages"
+      ],
+      "properties": {
+        "pages": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "key"
+            ],
+            "properties": {
+              "key": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string"
+              },
+              "path": {
+                "type": "string"
+              },
+              "exclude": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "regions": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "components": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "targeted": {
+          "type": "array"
+        }
+      }
+    },
+    "matrix": {
+      "type": "object",
+      "properties": {
+        "preset": {
+          "enum": [
+            "smoke",
+            "responsive-standard",
+            "responsive-extended",
+            "responsive-with-boundaries"
+          ]
+        },
+        "profiles": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "engine",
+              "width",
+              "height"
+            ],
+            "properties": {
+              "engine": {
+                "enum": [
+                  "chromium",
+                  "firefox",
+                  "webkit"
+                ]
+              },
+              "width": {
+                "type": "integer",
+                "minimum": 200,
+                "maximum": 10000
+              },
+              "height": {
+                "type": "integer",
+                "minimum": 200,
+                "maximum": 10000
+              },
+              "dpr": {
+                "enum": [
+                  1,
+                  1.5,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              "touch": {
+                "type": "boolean"
+              },
+              "kind": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "engines": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "chromium",
+              "firefox",
+              "webkit"
+            ]
+          }
+        },
+        "safari": {
+          "type": "array"
+        }
+      }
+    },
+    "scenarios": {
+      "type": "array"
+    },
+    "selectors": {
+      "type": "object"
+    },
+    "design": {
+      "type": "object"
+    },
+    "output": {
+      "type": "object",
+      "properties": {
+        "publish": {
+          "enum": [
+            "never",
+            "approved-public"
+          ]
+        }
+      }
+    },
+    "remoteSafari": {
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "publicationConsent": {
+          "type": "boolean"
+        }
+      }
+    },
+    "exceptions": {
+      "type": "array"
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

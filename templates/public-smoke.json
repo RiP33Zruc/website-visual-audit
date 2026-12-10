@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "project": "public-neutral-smoke",
+  "baseUrl": "https://example.com",
+  "scope": {
+    "pages": [
+      {
+        "key": "home",
+        "path": "/",
+        "template": "landing",
+        "components": [
+          "header",
+          "hero",
+          "footer"
+        ]
+      }
+    ],
+    "targeted": [
+      {
+        "page": "home",
+        "selectors": [
+          "body"
+        ]
+      }
+    ]
+  },
+  "matrix": {
+    "preset": "smoke",
+    "engines": [
+      "chromium",
+      "firefox",
+      "webkit"
+    ],
+    "safari": [
+      [
+        1280,
+        600
+      ],
+      [
+        1440,
+        900
+      ],
+      [
+        1920,
+        1080
+      ]
+    ]
+  },
+  "selectors": {
+    "regions": [
+      "header",
+      "main section",
+      "footer"
+    ],
+    "containers": [
+      "main",
+      ".container"
+    ],
+    "sharedTags": [],
+    "cookieNecessary": null
+  },
+  "design": {
+    "contextFiles": [],
+    "requirements": [],
+    "intentionalEffects": []
+  },
+  "scenarios": [],
+  "exceptions": [],
+  "readiness": {
+    "settleMs": 700,
+    "imagesTimeoutMs": 3000,
+    "maxScrollHeight": 30000
+  },
+  "output": {
+    "directory": "./runs",
+    "publish": "approved-public"
+  },
+  "remoteSafari": {
+    "enabled": true,
+    "publicationConsent": true,
+    "reason": "Neutral public example.com smoke test; no client data."
+  },
+  "specialization": null,
+  "limitations": []
+}

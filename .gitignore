@@ -4,3 +4,6 @@ node_modules/
 *.log
 auth*
 credentials*
+.website-audit/
+.local/
+verification/local-*

@@ -1,35 +1,24 @@
-name: Safari read-only pilot
+name: Safari audit
 on:
   workflow_dispatch:
     inputs:
-      url:
-        description: Public HTTPS page to inspect (no form submissions)
+      manifest:
+        description: Approved public JSON manifest within templates/ or public-projects/
         required: true
-        default: https://viva.richard-polak.cz/o-nas/
+        default: templates/public-smoke.json
       mode:
-        description: Desktop Safari or Safari in iPhone/iPad simulators
         type: choice
-        options:
-          - desktop
-          - batch
-          - batch-initial
-          - focused
-          - simulators
-        default: desktop
-      simulator_runtime:
-        description: Prefer installed iOS 18.6 or the latest installed runtime
-        type: choice
-        options:
-          - stable
-          - latest
-        default: stable
+        options: [batch, focused]
+        default: batch
+      publish_consent:
+        description: Manifest, target URL, logs, screenshots and metrics may be PUBLIC
+        type: boolean
+        required: true
+        default: false
       runner:
-        description: Standard free public runner only
         type: choice
-        options:
-          - macos-15
-          - macos-15-intel
-        default: macos-15
+        options: [macos-15, macos-15-intel]
+        default: macos-15-intel
 permissions:
   contents: write
 concurrency:
@@ -37,53 +26,41 @@ concurrency:
   cancel-in-progress: false
 jobs:
   safari:
-    if: github.event.repository.private == false
+    if: github.event.repository.private == false && inputs.publish_consent == true
     runs-on: ${{ inputs.runner }}
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - name: Verify public repository
+      - name: Verify approved public repository and manifest path
         env:
           GH_TOKEN: ${{ github.token }}
-        run: test "$(gh api "repos/$GITHUB_REPOSITORY" --jq .visibility)" = public
+          MANIFEST: ${{ inputs.manifest }}
+        run: |
+          test "$GITHUB_REPOSITORY" = RiP33Zruc/website-visual-audit
+          test "$(gh api "repos/$GITHUB_REPOSITORY" --jq .visibility)" = public
+          node -e 'const p=require("path"),f=require("fs");const x=process.env.MANIFEST;if(!/^(templates|public-projects)\/[a-zA-Z0-9_-]+\.json$/.test(x))throw Error("Unapproved manifest path");if(!f.existsSync(x)||!f.realpathSync(x).startsWith(process.cwd()+p.sep))throw Error("Manifest missing/escapes repository")'
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - run: npm ci --ignore-scripts --no-audit --no-fund
-      - name: Record available simulators (not a simulator test)
-        run: |
-          mkdir -p "results/run-$GITHUB_RUN_ID"
-          xcrun simctl list devices available --json > "results/run-$GITHUB_RUN_ID/simulator-inventory.json"
-          sw_vers > "results/run-$GITHUB_RUN_ID/macos.txt"
-          xcodebuild -version > "results/run-$GITHUB_RUN_ID/xcode.txt"
       - run: sudo safaridriver --enable
-      - name: Test real Safari
-        if: inputs.mode == 'desktop'
+      - name: Test real desktop Safari
         env:
-          TARGET_URL: ${{ inputs.url }}
-        run: node scripts/safari.cjs
-      - name: Audit selected pages in real desktop Safari
-        if: inputs.mode == 'batch' || inputs.mode == 'batch-initial'
-        env:
-          INITIAL_ONLY: ${{ inputs.mode == 'batch-initial' }}
-        run: node scripts/safari-batch.cjs
-      - name: Test Safari in iPhone and iPad simulators
-        if: inputs.mode == 'simulators'
-        env:
-          TARGET_URL: ${{ inputs.url }}
-          SIMULATOR_RUNTIME: ${{ inputs.simulator_runtime }}
-        run: node scripts/simulators.cjs
-      - name: Verify settled sections in real Safari
-        if: inputs.mode == 'focused'
-        run: node scripts/safari-focused.cjs
-      - name: Save ordinary results without artifact or cache storage
+          MANIFEST: ${{ inputs.manifest }}
+          MODE: ${{ inputs.mode }}
+          PUBLIC_AUDIT_CONSENT: ${{ inputs.publish_consent }}
+        run: |
+          node scripts/safari-batch.cjs --config "$MANIFEST" --run "results/run-$GITHUB_RUN_ID" --mode "$MODE"
+      - name: Save approved public results (no cache or artifact storage)
         if: always()
         run: |
-          if [ -d "results/run-$GITHUB_RUN_ID" ]; then
+          if [ -f "results/run-$GITHUB_RUN_ID/manifest.json" ]; then
+            node scripts/scope-coverage.cjs --run "results/run-$GITHUB_RUN_ID"
+            node -e 'const f=require("fs"),p=require("path");let n=0,s=0;function w(d){for(const x of f.readdirSync(d,{withFileTypes:true})){const q=p.join(d,x.name);if(x.isDirectory())w(q);else{n++;s+=f.statSync(q).size}}}w("results/run-"+process.env.GITHUB_RUN_ID);if(n>800||s>100*1024*1024)throw Error("Public result budget exceeded; not publishing")'
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add -- "results/run-$GITHUB_RUN_ID"
-            git diff --cached --quiet || git commit -m "Save Safari pilot results $GITHUB_RUN_ID"
+            git diff --cached --quiet || git commit -m "Save approved public Safari audit $GITHUB_RUN_ID"
             git pull --rebase origin "$GITHUB_REF_NAME"
             git push origin "HEAD:$GITHUB_REF_NAME"
           fi

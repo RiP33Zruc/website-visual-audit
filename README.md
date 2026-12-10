@@ -1,26 +1,24 @@
-# Website visual audit
+# Website Visual Audit
 
-Small, reusable scripts for on-demand, read-only website audits. Initial workflow tests **real desktop Safari** through Apple's SafariDriver on a standard GitHub-hosted macOS runner.
+Small versioned scripts for read-only responsive/cross-browser technical collection and Codex multimodal visual review. No database, service, custom UI or paid AI API.
 
-## Cost constraints
-- Public repository only; the job refuses to run in a private repository.
-- Standard runner choice limited to `macos-15` and `macos-15-intel`. No larger or paid runners.
-- Manual `workflow_dispatch` only. No schedule, push trigger, or automatic reruns.
-- No Actions cache and no uploaded Actions artifacts.
-- Ordinary screenshots, measurements, and environment information are committed under `results/run-<id>/` in this public repository.
-- This configuration does not use private-repository runner minutes. GitHub's published terms remain the authority for free standard public runners.
+- Local Playwright: Chromium, Firefox, WebKit; configurable matrices and scoped regions.
+- Real desktop Safari: manual GitHub Actions on standard public macOS runners, explicit public-data consent.
+- Qualified image comparison, actual review/checklist journals, grouped findings, HTML reports and targeted/full regression.
+- Global Codex skill source: `skills/website-visual-audit`.
 
-## Run
-Open **Actions → Safari read-only pilot → Run workflow**, enter a public HTTPS URL, choose `desktop` or `simulators`, and run it. Results appear in `results/`. Desktop screenshots are viewport screenshots; measured inner dimensions are recorded separately from requested dimensions. Simulator mode selects an available iPhone and iPad. Choose `stable` to prefer the installed iOS 18.6 runtime, or `latest` for the newest available runtime. This is simulation, not physical-device testing.
+Start with the [Czech user guide](docs/uzivatelsky-navod.cs.md). [Data formats](docs/data-formats.md). [Reusable methodology](skills/website-visual-audit/references/methodology.md).
 
-Desktop Safari was practically verified on 2026-12-09. Simulator automation is experimental: inspect each run's result status and diagnostics. Installed devices, a running WebDriver server, or a requested native navigation do not prove a successful page test. Simulator screenshots are recorded only when the relevant native commands succeed.
+`npm ci`, `npx playwright install chromium firefox webkit`, then run scripts with explicit `--config` and `--run` paths. See `templates/project.example.json`. Local output is never automatically committed or published.
 
-Local use on a Mac: `npm ci`, enable Safari remote automation, then `TARGET_URL=https://example.com npm run safari`.
+## Cost and privacy
 
-## Coverage limits
-This is a pilot, not a complete audit or a claim that the site passed. Desktop Safari in a hosted macOS environment is not a physical Mac display test. iOS/iPadOS Simulator inventory only records available devices; it does not demonstrate a simulator test. No physical iPhone or iPad is tested.
+Only the manually dispatched workflow in this PUBLIC repository uses standard macOS hosted runners. No private caller, paid/larger runner, schedule, automatic retries, Actions cache or uploaded artifact storage. Current GitHub terms govern free public runner usage. The public workflow must be approved per project: manifest, target/logs, screenshots and measurements may be public. Never commit authenticated sessions, credentials, private project files or CMS/MCP exports.
 
-No forms are submitted, no files uploaded, and no site content or settings changed. A supported cookie control may be used in the isolated browser session. Only public frontend data is recorded. Do not commit credentials, private configuration, authenticated sessions, or WordPress/MCP exports.
+CI results are ordinary files under explicitly named `results/run-<id>` with a size/count limit. Native Safari does not provide the same network-wide non-read-request guard as local Playwright; no form/upload/mutating scenarios are supported there.
 
-## Simulator pilot outcome (2026-12-09)
-Desktop Safari succeeded in run48343404129. Simulator attempts on both standard ARM and Intel runners did not reach a verified webpage. Final Intel run48361108222 timed out at iPhone bootstatus and iPad boot. Treat simulator support as unavailable in this tested setup, not as a website failure. Results and command diagnostics are preserved under results/. No further retries run automatically.
+## Honest coverage
+
+Capturing is not reviewing, and reviewing is not passing. Codex must actually open images and record judgments before qualified comparisons count as covered. Browser emulation is not actual Safari/hardware. iOS/iPadOS simulator attempts remain unverified and disabled in supported workflows; diagnostics/experimental code are retained.
+
+Earlier already-public client evidence remains in `results/`; historical manifests are in `legacy/viva/`. They are not defaults or generic design rules. No client source/design/export files are needed to run a new project.
