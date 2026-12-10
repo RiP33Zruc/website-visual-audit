@@ -14,3 +14,5 @@
 - Public CI results can race local changes. Commit, controlled rebase and normal push; never force-push or publish all project files. Each client needs its own publication consent.
 - Browser executables may be in an existing PLAYWRIGHT_BROWSERS_PATH rather than the current sandbox default. Check preflight and the installed path before downloading another copy.
 - A client-specific finalizer with hardcoded findings/counts is not a reusable renderer. Generate all counts and findings from actual run data.
+
+- Independent forward-testing exposed report overflow from long unbroken words in real findings, and ambiguity in page-only checklists. Reports now wrap finding text; checklist records must name profiles/states and evidence hashes. Offline region filters make restricted saved-capture audits possible without new navigation.

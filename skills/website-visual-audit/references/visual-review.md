@@ -9,5 +9,8 @@ After viewing, record concrete notes with `review.cjs --run <run> --board visual
 Cookie obstruction, lazy placeholders, missing fonts, full-page sticky/fade composites or resize backbuffers require fresh qualification, not automatic defect labels. A focused NEW run uses `probe.cjs --focus <selector>` with page/profile filters. Preserve originals and link the supplement to the finding. Assess images after actual loading, not only complete/naturalWidth. An intentionally hidden responsive image is not a failed download.
 
 Record the actual per-page criteria separately, for example:
-`review.cjs --run <run> --page home --criterion contacts --reviewer <agent> --note <observations/limits> --evidence captures/home/<profile>/default.jpg`
+`review.cjs --run <run> --page home --profiles chromium-320x700-d1 --states default --criterion contacts --reviewer <agent> --note <observations/limits> --evidence captures/home/<profile>/default.jpg`
 Supported criterion keys are listed in `report.cjs` and `docs/data-formats.md`. Do not bulk-populate them without evidence. Findings live in findings.json; reports never manufacture review notes or fixed client conclusions.
+
+
+Offline omezení: `visual-regions.cjs --run <copy> --pages home --profiles chromium-320x700-d1 --states default` vybírá již uložené snímky bez HTTP požadavků. `visual/scope.json` zveřejňuje skutečný výběr; ostatní technické sloty se tím nestávají vizuálně pokryté. Neměňte scope již posouzeného vizuálního žurnálu; použijte izolovanou kopii nebo nový běh. Checklist vyžaduje explicitní profily a eviduje stavy i hashe důkazů.

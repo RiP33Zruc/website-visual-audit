@@ -44,3 +44,6 @@ Klíče: contacts, headings-and-wrapping, clipping-and-overflow, media-proportio
 Další typy: visual-recommendation, intentional-effect. Uzavřené/mimo-rozsahové nálezy nemažte; použijte status/scopeRelation/resolution. Skupina společné příčiny není důkaz jedné sdílené CSS třídy. Report automaticky nevytváří závěry ani schválení oprav.
 
 `regression.json`: explicitní výběr, baseline, kompatibilita prostředí/metodiky a regiony pixel-identical / changed-needs-review / new-region / environment-or-method-changed. Nenahrazuje nové posouzení změn ani schválený bezchybný baseline.
+
+
+Offline omezení: `visual-regions.cjs --run <copy> --pages home --profiles chromium-320x700-d1 --states default` vybírá již uložené snímky bez HTTP požadavků. `visual/scope.json` zveřejňuje skutečný výběr; ostatní technické sloty se tím nestávají vizuálně pokryté. Neměňte scope již posouzeného vizuálního žurnálu; použijte izolovanou kopii nebo nový běh. Checklist vyžaduje explicitní profily a eviduje stavy i hashe důkazů.

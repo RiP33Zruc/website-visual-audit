@@ -28,6 +28,8 @@ Discovery není úplný audit. Volitelně `node "$tool/scripts/inventory.cjs" --
 
 ## Lokální sběr a report
 
+Dostupnost browserů bez navigace ověří `node "$tool/scripts/preflight.cjs" --config <config>`.
+
 Ze kteréhokoli adresáře, s absolutními cestami:
 
 ```powershell
@@ -78,3 +80,5 @@ Aktualizujte jeden checkout na zvolený commit/release, npm ci a případně bro
 npm test spouští syntetickou fixture z dočasného adresáře mimo repo, ověřuje všechny tři enginy, cesty, resume/hash, guard, report, neautomatické review a cílenou/plnou regresi. Nevytváří tím skutečný multimodální úsudek ani Apple hardware pokrytí.
 
 Každý run má vlastní verzi/hash. Staré důkazy nepřepisujte novými nástroji. Neúspěšné postupy a podmínky jejich platnosti jsou ve skillu references/lessons-learned.md. Projektové designové volby neproměňujte v univerzální pravidla.
+
+Offline analýzu již hotového sběru lze omezit přes visual-regions.cjs --pages/--profiles/--states; uloží se přesný visual/scope.json. Při záznamu checklistu uveďte --profiles a případně --states. Jde o výběr pro posouzení, nikoli zpětné schválení ostatních profilů.

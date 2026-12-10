@@ -1,7 +1,7 @@
 'use strict';
 // Derived from the qualified ViVa region pipeline; no engine-specific shape assumptions.
 const fs=require('fs'),path=require('path'),sharp=require('sharp'),P=require('./project.cjs');
-async function regions(root){const manifest=P.read(path.join(root,'manifest.json')),entries=[...new Map(P.rows(path.join(root,'coverage.jsonl')).filter(r=>r.status==='captured'&&r.screenshot).map(r=>[r.metric,r])).values()],out=path.join(root,'visual');fs.mkdirSync(path.join(out,'regions'),{recursive:true});const scenes=[],groups=[];const thresholds=manifest.config.visualComparison||{};
+async function regions(root,filters={}){const manifest=P.read(path.join(root,'manifest.json')),allEntries=[...new Map(P.rows(path.join(root,'coverage.jsonl')).filter(r=>r.status==='captured'&&r.screenshot).map(r=>[r.metric,r])).values()],entries=allEntries.filter(r=>(!filters.pages||String(filters.pages).split(',').includes(r.page))&&(!filters.profiles||String(filters.profiles).split(',').includes(r.profile))&&(!filters.states||String(filters.states).split(',').includes(r.state||'default'))),out=path.join(root,'visual');if(!entries.length)throw Error('No matching captured visual states');const selected={pages:filters.pages||null,profiles:filters.profiles||null,states:filters.states||null};const scopeFile=path.join(out,'scope.json');if(P.rows(path.join(out,'reviews.jsonl')).length&&(!fs.existsSync(scopeFile)||P.hash(P.read(scopeFile).filters)!==P.hash(selected)))throw Error('Do not replace an already reviewed visual scope; use an isolated copy/new run');fs.mkdirSync(path.join(out,'regions'),{recursive:true});P.write(scopeFile,{filters:selected,totalCapturedStates:allEntries.length,selectedCapturedStates:entries.length,note:'Only the selected offline regions are assessed; omitted captures are not visual passes.'});const scenes=[],groups=[];const thresholds=manifest.config.visualComparison||{};
  for(const entry of entries){const m=P.read(P.within(root,entry.metric)),source=P.within(root,entry.screenshot),md=await sharp(source).metadata(),scroll=m.capture?.fullPage?0:m.capture?.scrollY||0;
   for(const [index,u]of (m.units||[]).entries()){
    let top=Math.max(0,Math.floor(u.y-scroll)),bottom=Math.min(md.height,Math.ceil(u.y+u.h-scroll)),left=Math.max(0,Math.floor(u.x)),width=Math.min(md.width-left,Math.ceil(u.w));if(bottom<=top||width<5)continue;
@@ -17,4 +17,4 @@ async function regions(root){const manifest=P.read(path.join(root,'manifest.json
   }
  }
  P.write(path.join(out,'regions.json'),scenes);P.write(path.join(out,'groups.json'),groups.map(({raw,...g})=>g));return {regions:scenes.length,references:groups.length};}
-if(require.main===module)regions(path.resolve(P.args().run)).then(console.log).catch(e=>{console.error(e);process.exitCode=1;});module.exports=regions;
+if(require.main===module)regions(path.resolve(P.args().run),P.args()).then(console.log).catch(e=>{console.error(e);process.exitCode=1;});module.exports=regions;
