@@ -14,3 +14,5 @@ Supported criterion keys are listed in `report.cjs` and `docs/data-formats.md`. 
 
 
 Offline omezení: `visual-regions.cjs --run <copy> --pages home --profiles chromium-320x700-d1 --states default` vybírá již uložené snímky bez HTTP požadavků. `visual/scope.json` zveřejňuje skutečný výběr; ostatní technické sloty se tím nestávají vizuálně pokryté. Neměňte scope již posouzeného vizuálního žurnálu; použijte izolovanou kopii nebo nový běh. Checklist vyžaduje explicitní profily a eviduje stavy i hashe důkazů.
+
+Long documents: capture.cjs uses full-page overview only up to 30,000 CSS px. Above that it records a viewport only. Compare capture.fullPage/document height and the measured units: missing sections remain unreviewed until NEW focused probe/visual-supplement runs cover them. Readiness scrolling is bounded by readiness.maxScrollHeight. Raise it when justified, but never infer full-page coverage from one top viewport or from a technical slot count.

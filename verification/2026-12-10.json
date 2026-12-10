@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-10",
+  "toolVersion": "0.2.0",
+  "finalCaptureMethodHash": "60327628df677c886092a09c124e9d1966b59952e8cd7d84a53a3587cc430f8b",
+  "testTargets": "Synthetic neutral HTML fixture and public example.com; no new client data",
+  "local": {
+    "passed": true,
+    "independentToolCheckoutOutsideOriginalProject": true,
+    "workingDirectoryOutsideToolAndOriginalProject": true,
+    "engines": {
+      "chromium": "156.0.8078.4",
+      "firefox": "157.0",
+      "webkit": "27.2"
+    },
+    "baselineCases": 12,
+    "targetedRegressionCases": 6,
+    "fullRegressionCases": 12,
+    "freshFocusedCases": 1,
+    "discoveryAndPreflight": true,
+    "resumeWithoutRecapture": true,
+    "changedConfigRejected": true,
+    "requestGuardAndCache": true,
+    "formsSubmitted": 0,
+    "unreviewedNeverAutomaticallyCovered": true,
+    "offlinePageProfileStateFilters": true,
+    "explicitChecklistProfileScope": true,
+    "reportMobileAndDesktopLinks": true
+  },
+  "skill": {
+    "schemaValidated": true,
+    "installedAtUserScope": true,
+    "independentContextForwardTest": true,
+    "forwardTestScope": "home / chromium-320x700-d1 / default only",
+    "directlyReviewedRegions": 5,
+    "criteriaRecorded": 9,
+    "syntheticFindings": 4,
+    "issuesFoundAndAddressed": [
+      "Mobile report overflow from unbroken text and commit hash",
+      "Offline derivation needs page/profile/state filters",
+      "Checklist must distinguish profile/state and preserve per-scope observations"
+    ],
+    "reportVerificationAfterFix": true,
+    "note": "Independent agent loaded the skill with no parent conversation history; not a claim that every fixture profile was multimodally audited."
+  },
+  "nativeSafari": {
+    "browserVersion": "27.2",
+    "physicalDevice": false,
+    "DPR": 1,
+    "captureSourceCommit": "d0c40144a2ae3532542f7fd38e2068a53a0f74d0",
+    "captureLogicUnchangedBySubsequentOfflineReportReviewFixes": true,
+    "batch": {
+      "run": 48570890075,
+      "status": "success",
+      "cases": 3,
+      "frames": 4,
+      "url": "https://github.com/RiP33Zruc/website-visual-audit/actions/runs/48570890075"
+    },
+    "focused": {
+      "run": 48571447752,
+      "status": "success",
+      "cases": 3,
+      "frames": 4,
+      "url": "https://github.com/RiP33Zruc/website-visual-audit/actions/runs/48571447752"
+    },
+    "viewports": [
+      [
+        1280,
+        600
+      ],
+      [
+        1440,
+        900
+      ],
+      [
+        1920,
+        1080
+      ]
+    ]
+  },
+  "costControls": {
+    "publicStandardMacOSOnly": true,
+    "manualDispatchOnly": true,
+    "noPrivateCaller": true,
+    "noActionsCacheOrUploadedArtifacts": true,
+    "noAdditionalPaidAIAPI": true,
+    "perProjectPublicationConsent": true
+  },
+  "limitations": [
+    "Physical Apple/Retina hardware not tested",
+    "Mobile Safari/iOS/iPadOS simulator remains unverified",
+    "Native Safari has no Playwright-equivalent network-wide write-request guard",
+    "Very long documents require scoped supplemental viewport captures; a top screenshot does not establish full-page coverage"
+  ]
+}

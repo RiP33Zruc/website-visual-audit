@@ -82,3 +82,7 @@ npm test spouští syntetickou fixture z dočasného adresáře mimo repo, ově�
 Každý run má vlastní verzi/hash. Staré důkazy nepřepisujte novými nástroji. Neúspěšné postupy a podmínky jejich platnosti jsou ve skillu references/lessons-learned.md. Projektové designové volby neproměňujte v univerzální pravidla.
 
 Offline analýzu již hotového sběru lze omezit přes visual-regions.cjs --pages/--profiles/--states; uloží se přesný visual/scope.json. Při záznamu checklistu uveďte --profiles a případně --states. Jde o výběr pro posouzení, nikoli zpětné schválení ostatních profilů.
+
+## Dlouhé dokumenty a hranice snímání
+
+Full-page overview se pořizuje jen do výšky 30 000 CSS px. Delší dokument má v základním běhu pouze viewportový snímek; nelze z něj tvrdit úplné vizuální pokrytí všech sekcí. Codex musí podle uložených units/geometrie pořídit cílené nové probe/visual-supplement běhy pro zbývající sekce a jejich důkazy připojit k reportu. Výchozí progresivní lazy-load scroll má rovněž rozpočtový limit; readiness.maxScrollHeight lze po vyhodnocení rozsahu zvýšit. Tato verze není neomezený crawler ani automatická certifikace všech částí dlouhého dokumentu.
