@@ -5,7 +5,7 @@ const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const a=P.args(),p=P.load(a.config),root=path.resolve(a.run),runId=process.env.GITHUB_RUN_ID||'local';
 fs.mkdirSync(root,{recursive:true});
 const write=(name,data)=>P.write(path.join(root,name),data);
-const event=data=>P.append(path.join(root,'stages.jsonl'),data);
+const event=data=>{P.append(path.join(root,'stages.jsonl'),data);if(!['webdriver-command','command'].includes(data.stage))console.log(JSON.stringify(data));};
 function command(bin,args,timeout=30000){event({stage:'command',bin,args});return cp.execFileSync(bin,args,{encoding:'utf8',timeout,maxBuffer:10*1024*1024});}
 let appium,session,smokeServer;
 async function request(method,route,body,timeout=45000){const t=Date.now();try{const r=await fetch('http://127.0.0.1:4723'+route,{method,headers:{'Content-Type':'application/json'},body:body===undefined?undefined:JSON.stringify(body),signal:AbortSignal.timeout(timeout)});const json=await r.json();if(!r.ok||json.value?.error)throw Error(`${method} ${route}: ${json.value?.message||r.status}`);return json.value;}finally{event({stage:'webdriver-command',method,route,elapsedMs:Date.now()-t});}}
@@ -13,7 +13,23 @@ const wd=(method,route,body,timeout)=>request(method,'/session/'+session+route,b
 const js=(script,args=[])=>wd('POST','/execute/sync',{script,args});
 const id=e=>e['element-6066-11e4-a52e-4f735466cecf']||e.ELEMENT;
 async function findVisible(selector){const es=await wd('POST','/elements',{using:'css selector',value:selector});for(const e of es){const visible=await js('const e=arguments[0],r=e.getBoundingClientRect(),s=getComputedStyle(e);return r.width>0&&r.height>0&&s.visibility!=="hidden"&&s.display!=="none"',[e]);if(visible)return e;}throw Error('No visible target '+selector);}
-async function click(selector){const e=await findVisible(selector);const unsafe=await js('const e=arguments[0];return e.matches("input[type=file],input[type=submit],input[type=image],button[type=submit]")||(e.tagName==="BUTTON"&&e.form&&e.type==="submit")',[e]);if(unsafe)throw Error('Submit/upload forbidden');await js('arguments[0].scrollIntoView({block:"center",behavior:"instant"})',[e]);await sleep(500);await wd('POST','/element/'+id(e)+'/click',{});}
+async function click(selector){
+ const e=await findVisible(selector);
+ const info=await js('const e=arguments[0];return {unsafe:e.matches("input[type=file],input[type=submit],input[type=image],button[type=submit]")||(e.tagName==="BUTTON"&&e.form&&e.type==="submit"),label:e.getAttribute("aria-label")||e.textContent.trim()}',[e]);
+ if(info.unsafe)throw Error('Submit/upload forbidden');
+ await js('arguments[0].scrollIntoView({block:"center",behavior:"instant"})',[e]);await sleep(600);
+ const context=await wd('GET','/context');
+ try{
+  await wd('POST','/context',{name:'NATIVE_APP'});
+  const es=await wd('POST','/elements',{using:'accessibility id',value:info.label});
+  for(const native of es){if(await wd('GET','/element/'+id(native)+'/displayed')){const rect=await wd('GET','/element/'+id(native)+'/rect');event({stage:'native-accessibility-tap',label:info.label,rect});await wd('POST','/element/'+id(native)+'/click',{});await sleep(600);return;}}
+  fs.writeFileSync(path.join(root,'native-target-missing.xml'),await wd('GET','/source'));await screenshot('native-target-missing');throw Error('Visible native accessibility target missing: '+info.label);
+ }finally{await wd('POST','/context',{name:context});}
+}
+async function activateNativeUrl(url){
+ const context=await wd('GET','/context');
+ try{await wd('POST','/context',{name:'NATIVE_APP'});const fields=await wd('POST','/elements',{using:'accessibility id',value:'URL'});if(fields.length!==1)throw Error('Expected one native Safari address field, found '+fields.length);const field=fields[0];await wd('POST','/element/'+id(field)+'/click',{});await wd('POST','/element/'+id(field)+'/clear',{});await wd('POST','/element/'+id(field)+'/value',{text:url+'\n',value:[url+'\n']});await sleep(2000);event({stage:'native-url-navigation',url});}finally{await wd('POST','/context',{name:context});}
+}
 async function screenshot(name){fs.writeFileSync(path.join(root,name+'.png'),await wd('GET','/screenshot'), 'base64');}
 async function capture(name,selectors){const m=await js('return ('+inspect.toString()+')(arguments[0])',[selectors]);m.errors=await js('return window.__auditErrors||[]');m.cookieBanner=await js('const e=document.querySelector("#cookiescript_injected");return e?{display:getComputedStyle(e).display,text:e.innerText.slice(0,800)}:null');m.testKind='Safari-iPadOS-Simulator-Appium-XCUITest';m.physicalDevice=false;m.checkedAt=new Date().toISOString();await screenshot(name);m.screenshot=name+'.png';m.screenshotSha256=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,m.screenshot))).digest('hex');write(name+'.json',m);event({stage:'capture',name,viewport:m.viewport});return m;}
 async function ready(selector){for(let i=0;i<30;i++){const found=await wd('POST','/elements',{using:'css selector',value:selector});if(found.length)return;await sleep(1000);}throw Error('Page target not ready: '+selector);}
@@ -28,18 +44,18 @@ async function main(){
  // Create an independent simulator. Appium owns boot and Safari launch; no legacy simctl launch/openurl sequence.
  const udid=command('xcrun',['simctl','create','Audit-iPad-'+runId,type.identifier,runtime.identifier],60000).trim();manifest.device={name:type.name,udid,runtime:runtime.identifier,version:runtime.version};write('manifest.json',manifest);
  smokeServer=http.createServer((req,res)=>{res.setHeader('Content-Type','text/html');res.end('<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1"><title>iPad Safari automation smoke</title><button id="open" style="font-size:28px;margin:80px" onclick="document.querySelector(\'#modal\').hidden=false">Open test dialog</button><div id="modal" hidden>SMOKE_DIALOG_VISIBLE</div>');});await new Promise(r=>smokeServer.listen(8765,'127.0.0.1',r));
- const log=fs.openSync(path.join(root,'appium.log'),'a');appium=cp.spawn(process.env.APPIUM_BIN||'appium',['--address','127.0.0.1','--port','4723','--log-timestamp','--log-no-colors'],{stdio:['ignore',log,log],env:process.env});
+ const log=fs.openSync(path.join(root,'appium.txt'),'a');appium=cp.spawn(process.env.APPIUM_BIN||'appium',['--address','127.0.0.1','--port','4723','--log-timestamp','--log-no-colors'],{stdio:['ignore',log,log],env:process.env});
  appium.on('error',e=>event({stage:'appium-spawn-error',error:e.message}));
  for(let i=0;i<60;i++){try{await request('GET','/status',undefined,1000);break;}catch{if(i===59)throw Error('Appium server not ready');await sleep(500);}}
- const caps={platformName:'iOS',browserName:'Safari','appium:automationName':'XCUITest','appium:deviceName':type.name,'appium:platformVersion':runtime.version,'appium:udid':udid,'appium:isHeadless':true,'appium:simulatorStartupTimeout':240000,'appium:wdaLaunchTimeout':180000,'appium:wdaConnectionTimeout':60000,'appium:newCommandTimeout':120,'appium:showXcodeLog':true,'appium:nativeWebTap':true,'appium:safariInitialUrl':'http://127.0.0.1:8765/','appium:webviewConnectTimeout':60000};write('requested-capabilities.json',caps);
+ const caps={platformName:'iOS',browserName:'Safari','appium:automationName':'XCUITest','appium:deviceName':type.name,'appium:platformVersion':runtime.version,'appium:udid':udid,'appium:isHeadless':true,'appium:simulatorStartupTimeout':240000,'appium:wdaLaunchTimeout':180000,'appium:wdaConnectionTimeout':60000,'appium:newCommandTimeout':120,'appium:showXcodeLog':true,'appium:nativeWebTap':false,'appium:safariInitialUrl':'http://127.0.0.1:8765/','appium:webviewConnectTimeout':60000};write('requested-capabilities.json',caps);
  event({stage:'session-create-start'});const created=await request('POST','/session',{capabilities:{alwaysMatch:caps,firstMatch:[{}]}},480000);session=created.sessionId;if(!session)throw Error('No Appium session id');write('capabilities.json',created.capabilities);manifest.stages.infrastructure='session-created';write('manifest.json',manifest);event({stage:'session-created'});
- await wd('POST','/timeouts',{pageLoad:60000,script:15000,implicit:0});await wd('POST','/url',{url:'http://127.0.0.1:8765/'},90000);await ready('#open');await click('#open');const smoke=await js('return {title:document.title,url:location.href,visible:!document.querySelector("#modal").hidden,ua:navigator.userAgent,viewport:{width:innerWidth,height:innerHeight,dpr:devicePixelRatio}}');write('web-smoke.json',smoke);await screenshot('web-smoke');if(!smoke.visible)throw Error('Native web tap smoke failed');manifest.stages.webSmoke='passed';write('manifest.json',manifest);event({stage:'web-smoke-passed'});
+ await wd('POST','/timeouts',{pageLoad:60000,script:15000,implicit:0});await wd('POST','/url',{url:'http://127.0.0.1:8765/'},90000);await ready('#open');await screenshot('web-smoke-before');write('web-smoke-contexts.json',{contexts:await wd('GET','/contexts'),context:await wd('GET','/context'),windows:await wd('GET','/window/handles')});await activateNativeUrl('http://127.0.0.1:8765/');await ready('#open');await click('#open');const smoke=await js('return {title:document.title,url:location.href,visible:!document.querySelector("#modal").hidden,ua:navigator.userAgent,viewport:{width:innerWidth,height:innerHeight,dpr:devicePixelRatio}}');write('web-smoke.json',smoke);await screenshot('web-smoke');if(!smoke.visible)throw Error('Native accessibility tap smoke failed');manifest.stages.webSmoke='passed';write('manifest.json',manifest);event({stage:'web-smoke-passed'});
  const results=[];
  for(const orientation of ['PORTRAIT','LANDSCAPE']){
   try{
-   await wd('POST','/orientation',{orientation});await sleep(800);await wd('POST','/url',{url:p.pages[0].url},90000);await ready('.mobil-video a,.desktop-video a');
+   await wd('POST','/orientation',{orientation});await sleep(800);await wd('POST','/url',{url:p.pages[0].url},90000);await activateNativeUrl(p.pages[0].url);await ready('.mobil-video a,.desktop-video a');
    await js('document.addEventListener("submit",e=>e.preventDefault(),true);window.__auditErrors=[];addEventListener("error",e=>window.__auditErrors.push({message:e.message||"resource error",src:e.target?.src||e.filename||null}),true);addEventListener("unhandledrejection",e=>window.__auditErrors.push({message:String(e.reason)}))');await sleep(2000);
-   const selectors=p.config.selectors.regions,stem=orientation.toLowerCase();await capture(stem+'-before',selectors);await click('.mobil-video a,.desktop-video a');await sleep(2000);await capture(stem+'-open-early',selectors);await sleep(5000);const open=await capture(stem+'-open-settled',selectors);
+   const selectors=p.config.selectors.regions,stem=orientation.toLowerCase();event({stage:'client-orientation-start',orientation});await capture(stem+'-before',selectors);await click('.mobil-video a,.desktop-video a');await sleep(2000);await capture(stem+'-open-early',selectors);await sleep(5000);const open=await capture(stem+'-open-settled',selectors);
    const frame=open.nodes.find(n=>n.tag==='IFRAME'),overlay=open.nodes.find(n=>n.id==='elementor-lightbox');const hasFrame=!!frame&&frame.rect.width>0&&frame.rect.height>0&&frame.style.visibility==='visible'&&frame.style.opacity!=='0';
    // Read the public player state through WebDriver's frame context; no playback action.
    if(frame){try{const iframe=await findVisible('#elementor-lightbox iframe');await wd('POST','/frame',{id:iframe});write(stem+'-player.json',await js('return {title:document.title,url:location.href,text:document.body.innerText.slice(0,2500),readyState:document.readyState}'));}catch(e){write(stem+'-player-error.json',{error:e.message});}finally{await wd('POST','/frame',{id:null});}}
@@ -56,5 +72,5 @@ main().catch(e=>{write('failure.json',{error:e.message,stack:e.stack});event({st
  try{write('final-simulator-state.json',JSON.parse(command('xcrun',['simctl','list','devices','--json'],20000)));}catch(e){event({stage:'final-inventory-error',error:e.message});}
  appium?.kill();smokeServer?.close();
  // Bounded environment diagnosis only; do not loop boot retries.
- try{fs.writeFileSync(path.join(root,'processes.txt'),command('ps',['-axo','pid,ppid,%cpu,%mem,etime,command'],10000));}catch{}
+ try{fs.writeFileSync(path.join(root,'processes.txt'),command('ps',['-axo','pid,ppid,%cpu,%mem,etime,command'],10000).split('\n').filter(l=>/CoreSimulator|Simulator|xcodebuild|WebDriverAgent|appium|Safari|launchd_sim/.test(l)).join('\n'));}catch{}
 });
