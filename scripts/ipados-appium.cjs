@@ -6,7 +6,7 @@ const a=P.args(),p=P.load(a.config),root=path.resolve(a.run),runId=process.env.G
 fs.mkdirSync(root,{recursive:true});
 const write=(name,data)=>P.write(path.join(root,name),data);
 const event=data=>{P.append(path.join(root,'stages.jsonl'),data);if(!['webdriver-command','command'].includes(data.stage))console.log(JSON.stringify(data));};
-function command(bin,args,timeout=30000){event({stage:'command',bin,args});return cp.execFileSync(bin,args,{encoding:'utf8',timeout,maxBuffer:10*1024*1024});}
+function command(bin,args,timeout=30000){const t=Date.now();event({stage:'command',bin,args,timeout});try{return cp.execFileSync(bin,args,{encoding:'utf8',timeout,maxBuffer:10*1024*1024});}finally{event({stage:'command-finished',bin,args,elapsedMs:Date.now()-t});}}
 let appium,session,smokeServer;
 async function request(method,route,body,timeout=45000){
  const started=Date.now();
@@ -63,7 +63,7 @@ async function main(){
  if(process.env.GITHUB_REPOSITORY!=='RiP33Zruc/website-visual-audit'||process.env.PUBLIC_AUDIT_CONSENT!=='true'||p.config.remoteSafari?.enabled!==true||p.config.remoteSafari?.publicationConsent!==true||p.config.output?.publish!=='approved-public')throw Error('Approved public manifest required');
  if(p.config.design?.contextFiles?.length)throw Error('No private context');for(const item of p.pages){const u=new URL(item.url);if(u.protocol!=='https:'||u.search)throw Error('Public HTTPS page without queries required');}
  const manifest={schemaVersion:1,project:p.config.project,testKind:'Safari-iPadOS-Simulator-Appium-XCUITest',physicalDevice:false,readOnly:true,publication:'approved-public',createdAt:new Date().toISOString(),configHash:p.hash,scriptHash:crypto.createHash('sha256').update(fs.readFileSync(__filename)).digest('hex'),stages:{infrastructure:'pending',webSmoke:'pending',clientInteraction:'pending'},limitations:['Simulator hardware, not physical iPad.','Vetted non-mutating controls; no network-wide POST guard.','No autoplay, fullscreen or audio certification.']};write('manifest.json',manifest);
- const inventory=JSON.parse(command('xcrun',['simctl','list','--json'],45000));write('simulator-inventory.json',inventory);write('environment.json',{xcode:command('xcodebuild',['-version']),os:command('sw_vers',[]),arch:command('uname',['-m']),developerDir:process.env.DEVELOPER_DIR,appium:'4.1.0',xcuitest:'13.9.3',imageVersion:process.env.ImageVersion});
+ const inventory=JSON.parse(command('xcrun',['simctl','list','--json'],180000));write('simulator-inventory.json',inventory);write('environment.json',{xcode:command('xcodebuild',['-version']),os:command('sw_vers',[]),arch:command('uname',['-m']),developerDir:process.env.DEVELOPER_DIR,appium:'4.1.0',xcuitest:'13.9.3',imageVersion:process.env.ImageVersion});
  const runtime=inventory.runtimes.find(r=>r.isAvailable&&r.version==='26.2'&&r.identifier.includes('.iOS-'));if(!runtime)throw Error('Approved iOS/iPadOS26.2 runtime unavailable; inspect inventory, do not silently substitute');
  const type=inventory.devicetypes.find(t=>t.name==='iPad Pro 11-inch (M4)');if(!type)throw Error('iPad device type unavailable');
  // Create an independent simulator. Appium owns boot and Safari launch; no legacy simctl launch/openurl sequence.
