@@ -8,7 +8,7 @@ on:
         default: templates/public-smoke.json
       mode:
         type: choice
-        options: [batch, focused]
+        options: [batch, focused, interaction]
         default: batch
       publish_consent:
         description: Manifest, target URL, logs, screenshots and metrics may be PUBLIC
@@ -50,7 +50,11 @@ jobs:
           MODE: ${{ inputs.mode }}
           PUBLIC_AUDIT_CONSENT: ${{ inputs.publish_consent }}
         run: |
-          node scripts/safari-batch.cjs --config "$MANIFEST" --run "results/run-$GITHUB_RUN_ID" --mode "$MODE"
+          if [ "$MODE" = interaction ]; then
+            node scripts/safari-interactions.cjs --config "$MANIFEST" --run "results/run-$GITHUB_RUN_ID" --mode interaction
+          else
+            node scripts/safari-batch.cjs --config "$MANIFEST" --run "results/run-$GITHUB_RUN_ID" --mode "$MODE"
+          fi
       - name: Save approved public results (no cache or artifact storage)
         if: always()
         run: |
