@@ -50,7 +50,7 @@
       "actions": [
         {
           "action": "click",
-          "selector": ".mobil-video a, .desktop-video a",
+          "selector": ".elementor-element-7d58abe a, .elementor-element-bd77bbc a",
           "intent": "non-mutating"
         },
         {
@@ -98,7 +98,7 @@
       "actions": [
         {
           "action": "click",
-          "selector": ".mobil-video a, .desktop-video a",
+          "selector": ".elementor-element-7d58abe a, .elementor-element-bd77bbc a",
           "intent": "non-mutating"
         },
         {
