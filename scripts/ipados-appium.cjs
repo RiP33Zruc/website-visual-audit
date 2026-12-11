@@ -31,7 +31,7 @@ async function click(selector){
  await js('arguments[0].scrollIntoView({block:"center",behavior:"instant"})',[e]);await sleep(600);
  const context=await wd('GET','/context');
  try{
-  await wd('POST','/context',{name:'NATIVE_APP'});
+  await wd('POST','/context',{name:'NATIVE_APP'});await wd('POST','/appium/settings',{settings:{defaultActiveApplication:'com.apple.mobilesafari'}});
   const es=await wd('POST','/elements',{using:'accessibility id',value:info.label});
   for(const native of es){if(await wd('GET','/element/'+id(native)+'/displayed')){const rect=await wd('GET','/element/'+id(native)+'/rect');event({stage:'native-accessibility-tap',label:info.label,rect});await wd('POST','/element/'+id(native)+'/click',{});await sleep(600);return;}}
   fs.writeFileSync(path.join(root,'native-target-missing.xml'),await wd('GET','/source'));await screenshot('native-target-missing');throw Error('Visible native accessibility target missing: '+info.label);
@@ -39,7 +39,14 @@ async function click(selector){
 }
 async function activateNativeUrl(url){
  const context=await wd('GET','/context');
- try{await wd('POST','/context',{name:'NATIVE_APP'});const fields=await wd('POST','/elements',{using:'accessibility id',value:'URL'});if(fields.length!==1)throw Error('Expected one native Safari address field, found '+fields.length);const field=fields[0];await wd('POST','/element/'+id(field)+'/click',{});await wd('POST','/element/'+id(field)+'/clear',{});await wd('POST','/element/'+id(field)+'/value',{text:url+'\n',value:[url+'\n']});await sleep(2000);event({stage:'native-url-navigation',url});}finally{await wd('POST','/context',{name:context});}
+ try{
+  await wd('POST','/context',{name:'NATIVE_APP'});await wd('POST','/appium/settings',{settings:{defaultActiveApplication:'com.apple.mobilesafari'}});
+  fs.writeFileSync(path.join(root,'native-navigation-before.xml'),await wd('GET','/source'));await screenshot('native-navigation-before');
+  const fields=await wd('POST','/elements',{using:'-ios predicate string',value:'type == "XCUIElementTypeTextField" OR type == "XCUIElementTypeSearchField"'});
+  const candidates=[];for(const e of fields){const rect=await wd('GET','/element/'+id(e)+'/rect');const visible=await wd('GET','/element/'+id(e)+'/displayed');const name=await wd('GET','/element/'+id(e)+'/attribute/name');const label=await wd('GET','/element/'+id(e)+'/attribute/label');candidates.push({e,rect,visible,name,label});}
+  write('native-address-candidates.json',candidates);const top=candidates.filter(c=>c.visible&&c.rect.y<150&&c.rect.width>150);if(top.length!==1)throw Error('Expected one visible Safari chrome address field; found '+top.length);
+  const field=top[0].e;await wd('POST','/element/'+id(field)+'/click',{});await wd('POST','/element/'+id(field)+'/clear',{});await wd('POST','/element/'+id(field)+'/value',{text:url+'\n',value:[url+'\n']});await sleep(2500);event({stage:'native-url-navigation',url,field:top[0].label||top[0].name});
+ }finally{await wd('POST','/context',{name:context});}
 }
 async function screenshot(name){fs.writeFileSync(path.join(root,name+'.png'),await wd('GET','/screenshot'), 'base64');}
 async function capture(name,selectors){const m=await js('return ('+inspect.toString()+')(arguments[0])',[selectors]);m.errors=await js('return window.__auditErrors||[]');m.cookieBanner=await js('const e=document.querySelector("#cookiescript_injected");return e?{display:getComputedStyle(e).display,text:e.innerText.slice(0,800)}:null');m.testKind='Safari-iPadOS-Simulator-Appium-XCUITest';m.physicalDevice=false;m.checkedAt=new Date().toISOString();await screenshot(name);m.screenshot=name+'.png';m.screenshotSha256=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,m.screenshot))).digest('hex');write(name+'.json',m);event({stage:'capture',name,viewport:m.viewport});return m;}
