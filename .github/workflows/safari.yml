@@ -8,7 +8,7 @@ on:
         default: templates/public-smoke.json
       mode:
         type: choice
-        options: [batch, focused]
+        options: [batch, focused, ipados-appium]
         default: batch
       publish_consent:
         description: Manifest, target URL, logs, screenshots and metrics may be PUBLIC
@@ -28,7 +28,7 @@ jobs:
   safari:
     if: github.event.repository.private == false && inputs.publish_consent == true
     runs-on: ${{ inputs.runner }}
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - name: Verify approved public repository and manifest path
@@ -41,16 +41,35 @@ jobs:
           node -e 'const p=require("path"),f=require("fs");const x=process.env.MANIFEST;if(!/^(templates|public-projects)\/[a-zA-Z0-9_-]+\.json$/.test(x))throw Error("Unapproved manifest path");if(!f.existsSync(x)||!f.realpathSync(x).startsWith(process.cwd()+p.sep))throw Error("Manifest missing/escapes repository")'
       - uses: actions/setup-node@v4
         with:
-          node-version: '22'
+          node-version: '26'
       - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Validate declarative iPadOS manifest before installing simulators
+        if: inputs.mode == 'ipados-appium'
+        env:
+          MANIFEST: ${{ inputs.manifest }}
+        run: node scripts/ipados-appium.cjs --config "$MANIFEST" --validate
+      - name: Install pinned Appium and select matching Xcode
+        if: inputs.mode == 'ipados-appium'
+        run: |
+          test "${{ inputs.runner }}" = macos-15
+          test -d /Applications/Xcode_26.3.app/Contents/Developer
+          echo "DEVELOPER_DIR=/Applications/Xcode_26.3.app/Contents/Developer" >> "$GITHUB_ENV"
+          npm install --prefix "$RUNNER_TEMP/ipados-appium" --no-audit --no-fund appium@4.1.0
+          "$RUNNER_TEMP/ipados-appium/node_modules/.bin/appium" driver install xcuitest@13.9.3
+          echo "APPIUM_BIN=$RUNNER_TEMP/ipados-appium/node_modules/.bin/appium" >> "$GITHUB_ENV"
       - run: sudo safaridriver --enable
-      - name: Test real desktop Safari
+        if: inputs.mode != 'ipados-appium'
+      - name: Test selected Safari environment
         env:
           MANIFEST: ${{ inputs.manifest }}
           MODE: ${{ inputs.mode }}
           PUBLIC_AUDIT_CONSENT: ${{ inputs.publish_consent }}
         run: |
-          node scripts/safari-batch.cjs --config "$MANIFEST" --run "results/run-$GITHUB_RUN_ID" --mode "$MODE"
+          if [ "$MODE" = ipados-appium ]; then
+            node scripts/ipados-appium.cjs --config "$MANIFEST" --run "results/run-$GITHUB_RUN_ID"
+          else
+            node scripts/safari-batch.cjs --config "$MANIFEST" --run "results/run-$GITHUB_RUN_ID" --mode "$MODE"
+          fi
       - name: Save approved public results (no cache or artifact storage)
         if: always()
         run: |

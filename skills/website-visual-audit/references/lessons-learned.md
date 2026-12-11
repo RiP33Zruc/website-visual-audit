@@ -7,7 +7,7 @@
 - naturalWidth/complete can describe a lazy placeholder. Check currentSrc, actual image, opacity ancestors, loading and intentional display:none. scrollWidth can belong to an inactive slide or nonclipped inline box. Use range rects and actual clipping.
 - Large photographs occurred without Retina. Investigate viewport width/height, max dimensions, ratio, cover and viewport units before attributing a problem to DPR.
 - Do not generalize a browser version's CSS support to all engine builds. A mandatory bevel and an intentional edge fade require different findings; designer/user intent matters.
-- ARM and Intel simulator attempts timed out before verified web capture. Installed Xcode, booted device or WebDriver status is not mobile web coverage. Keep bounded diagnostics; stop automatic retry loops.
+- Historical ARM/Intel simulator attempts failed before verified web capture. A later pinned ARM Appium/XCUITest workflow verified native input, then web interactions. Installed Xcode, booted device or WebDriver status alone is not coverage; keep separate gates and bounded diagnostics. Safari may show its Start Page while the inspector already exposes a different DOM, so the fixed smoke must prove native input before client scenarios.
 - Tiny or oversized review boards made detail assessment unreliable. Dynamic readable batches plus native detail rechecks worked. Keep distinct wide edges visible.
 - Two deduplication pipelines and old manifests caused conflicting counts. Maintain one current ledger; preserve but label historic output.
 - Slider movement during autoplay does not prove a button effect. CAPTCHA verification failures under automation/blocked requests do not establish a visitor bug or successful form delivery.

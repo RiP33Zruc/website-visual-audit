@@ -181,6 +181,30 @@
       "items": {
         "type": "string"
       }
+    },
+    "ipados": {
+      "$ref": "ipados.schema.json"
     }
-  }
+  },
+  "allOf": [
+    {
+      "if": {
+        "required": [
+          "ipados"
+        ]
+      },
+      "then": {
+        "properties": {
+          "scenarios": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 20,
+            "items": {
+              "$ref": "ipados.schema.json#/$defs/scenario"
+            }
+          }
+        }
+      }
+    }
+  ]
 }

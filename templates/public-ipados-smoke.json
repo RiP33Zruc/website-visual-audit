@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "project": "neutral-ipados-interactions",
+  "baseUrl": "https://example.com",
+  "scope": {
+    "pages": [
+      {
+        "key": "dialog",
+        "path": "/dialog",
+        "components": [
+          "dialog"
+        ]
+      },
+      {
+        "key": "accordion",
+        "path": "/accordion",
+        "components": [
+          "accordion"
+        ]
+      }
+    ]
+  },
+  "matrix": {
+    "profiles": [
+      {
+        "engine": "webkit",
+        "width": 834,
+        "height": 1124,
+        "dpr": 2,
+        "touch": true
+      }
+    ]
+  },
+  "selectors": {
+    "regions": [
+      "dialog",
+      "#panel",
+      "#toggle"
+    ]
+  },
+  "ipados": {
+    "device": "iPad Pro 11-inch (M4)",
+    "runtime": "26.2",
+    "orientations": [
+      "PORTRAIT",
+      "LANDSCAPE"
+    ],
+    "fixture": true
+  },
+  "scenarios": [
+    {
+      "key": "opened",
+      "pages": [
+        "dialog"
+      ],
+      "actions": [
+        {
+          "action": "click",
+          "selector": "#launch",
+          "intent": "non-mutating"
+        },
+        {
+          "action": "capture",
+          "key": "early"
+        },
+        {
+          "action": "visible",
+          "selector": "dialog",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "key": "closed",
+      "pages": [
+        "dialog"
+      ],
+      "actions": [
+        {
+          "action": "click",
+          "selector": "#dismiss",
+          "intent": "non-mutating"
+        },
+        {
+          "action": "visible",
+          "selector": "dialog",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "key": "reopened",
+      "pages": [
+        "dialog"
+      ],
+      "actions": [
+        {
+          "action": "click",
+          "selector": "#launch",
+          "intent": "non-mutating"
+        },
+        {
+          "action": "visible",
+          "selector": "dialog",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "key": "expanded",
+      "pages": [
+        "accordion"
+      ],
+      "actions": [
+        {
+          "action": "click",
+          "selector": "#toggle",
+          "intent": "non-mutating"
+        },
+        {
+          "action": "visible",
+          "selector": "#panel",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "key": "collapsed",
+      "pages": [
+        "accordion"
+      ],
+      "actions": [
+        {
+          "action": "click",
+          "selector": "#toggle",
+          "intent": "non-mutating"
+        },
+        {
+          "action": "visible",
+          "selector": "#panel",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "key": "expanded-again",
+      "pages": [
+        "accordion"
+      ],
+      "actions": [
+        {
+          "action": "click",
+          "selector": "#toggle",
+          "intent": "non-mutating"
+        },
+        {
+          "action": "visible",
+          "selector": "#panel",
+          "expected": true
+        }
+      ]
+    }
+  ],
+  "design": {
+    "contextFiles": []
+  },
+  "output": {
+    "publish": "approved-public"
+  },
+  "remoteSafari": {
+    "enabled": true,
+    "publicationConsent": true,
+    "reason": "Neutral fixed localhost infrastructure fixtures only; no client pages or private data."
+  },
+  "limitations": [
+    "Simulator hardware; no physical-device claim.",
+    "Native tap, visibility and screenshots; not playback/audio/fullscreen certification."
+  ]
+}

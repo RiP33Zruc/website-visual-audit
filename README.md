@@ -19,6 +19,10 @@ CI results are ordinary files under explicitly named `results/run-<id>` with a s
 
 ## Honest coverage
 
-Capturing is not reviewing, and reviewing is not passing. Codex must actually open images and record judgments before qualified comparisons count as covered. Browser emulation is not actual Safari/hardware. iOS/iPadOS simulator attempts remain unverified and disabled in supported workflows; diagnostics/experimental code are retained.
+Capturing is not reviewing, and reviewing is not passing. Codex must actually open images and record judgments before qualified comparisons count as covered. Browser emulation is not actual Safari/hardware. The pinned iPadOS interaction workflow is supported; historical failed experiments remain preserved as diagnostics.
 
 Earlier already-public client evidence remains in `results/`; historical manifests are in `legacy/viva/`. They are not defaults or generic design rules. No client source/design/export files are needed to run a new project.
+
+## Interakce v iPadOS Safari
+
+Režim `ipados-appium` ověřuje deklarativní interakce nativními tapy v iPadOS simulátoru. [Konfigurace, příklady, limity a CI postup](docs/ipados-interactions.cs.md). Globální skill obsahuje odpovídající reference; produkční web se nemění.

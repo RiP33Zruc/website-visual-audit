@@ -1,6 +1,6 @@
 {
   "name": "website-visual-audit",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "description": "Reusable read-only technical and Codex multimodal website audits",
   "engines": {
@@ -11,7 +11,9 @@
     "capture": "node scripts/capture.cjs",
     "report": "node scripts/report.cjs",
     "safari": "node scripts/safari-batch.cjs",
-    "verify-cache": "node scripts/verify-cache.cjs"
+    "verify-cache": "node scripts/verify-cache.cjs",
+    "test:ipados": "node tests/ipados.cjs",
+    "ipados": "node scripts/ipados-appium.cjs"
   },
   "dependencies": {
     "playwright": "1.64.1",

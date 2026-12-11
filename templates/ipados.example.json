@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "project": "your-project-ipados",
+  "baseUrl": "https://example.com",
+  "scope": {
+    "pages": [
+      {
+        "key": "home",
+        "path": "/",
+        "components": [
+          "dialog"
+        ]
+      }
+    ]
+  },
+  "matrix": {
+    "profiles": [
+      {
+        "engine": "webkit",
+        "width": 834,
+        "height": 1124,
+        "dpr": 2,
+        "touch": true
+      }
+    ]
+  },
+  "selectors": {
+    "regions": [
+      "dialog",
+      "#panel",
+      "#toggle"
+    ]
+  },
+  "ipados": {
+    "device": "iPad Pro 11-inch (M4)",
+    "runtime": "26.2",
+    "orientations": [
+      "PORTRAIT",
+      "LANDSCAPE"
+    ]
+  },
+  "scenarios": [
+    {
+      "key": "opened",
+      "pages": [
+        "home"
+      ],
+      "actions": [
+        {
+          "action": "click",
+          "selector": "#launch",
+          "intent": "non-mutating"
+        },
+        {
+          "action": "capture",
+          "key": "early"
+        },
+        {
+          "action": "visible",
+          "selector": "dialog",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "key": "closed",
+      "pages": [
+        "home"
+      ],
+      "actions": [
+        {
+          "action": "click",
+          "selector": "#dismiss",
+          "intent": "non-mutating"
+        },
+        {
+          "action": "visible",
+          "selector": "dialog",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "key": "reopened",
+      "pages": [
+        "home"
+      ],
+      "actions": [
+        {
+          "action": "click",
+          "selector": "#launch",
+          "intent": "non-mutating"
+        },
+        {
+          "action": "visible",
+          "selector": "dialog",
+          "expected": true
+        }
+      ]
+    }
+  ],
+  "design": {
+    "contextFiles": []
+  },
+  "output": {
+    "publish": "never"
+  },
+  "remoteSafari": {
+    "enabled": false,
+    "publicationConsent": false
+  },
+  "limitations": [
+    "Simulator hardware; no physical-device claim.",
+    "Native tap, visibility and screenshots; not playback/audio/fullscreen certification."
+  ]
+}

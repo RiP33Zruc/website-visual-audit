@@ -1,6 +1,6 @@
 ---
 name: website-visual-audit
-description: Perform read-only responsive, cross-browser and multimodal visual website audits, design-consistency reviews and evidence-based regression checks. Use for auditing an existing website; does not itself authorize website fixes or publication of client data.
+description: Perform read-only responsive, cross-browser and multimodal visual website audits, design-consistency reviews and evidence-based regression checks. Use for auditing an existing website or verifying scoped user interactions in Safari/iPadOS; does not itself authorize website fixes or publication of client data.
 ---
 
 # Website visual audit
@@ -28,6 +28,10 @@ Use the project's approved matrix. Separate viewport, DPR/touch emulation, brows
 5. Generate `report.cjs` and `verify-final-report.cjs`; disclose pending reviews, technical-only boundaries, failed/incomplete captures and hardware/browser limitations. A report without findings is not a successful audit. Do not call an audit complete while required, available visual work remains.
 
 Read [safari.md](references/safari.md) before native Safari/CI. Public CI requires project-specific approval of public manifests, URLs/logs and screenshots/metrics. Default is local-only. Do not dispatch a private-repository workflow or enable paid/larger runners. Never publish credentials, sessions, private source/design/MCP exports or authenticated pages.
+
+## Scoped interactions
+
+For a dialog, menu or other specific interaction, keep only the requested pages and states. Read [interactions.md](references/interactions.md) before iPadOS Simulator/Appium testing; it supports reusable declarative, vetted non-mutating scenarios. Use the template and validator rather than project-specific scripts. Record actual system/version, native input proof, technical checks and direct screenshot review separately.
 
 ## Regression and boundaries
 
