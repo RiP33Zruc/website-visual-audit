@@ -1,0 +1,21 @@
+{
+  "platformName": "iOS",
+  "browserName": "Safari",
+  "appium:automationName": "XCUITest",
+  "appium:deviceName": "iPad Pro 11-inch (M4)",
+  "appium:platformVersion": "26.2",
+  "appium:udid": "A1CB220E-59BD-46E8-8DCE-A64C44400868",
+  "appium:isHeadless": true,
+  "appium:simulatorStartupTimeout": 240000,
+  "appium:usePrebuiltWDA": true,
+  "appium:derivedDataPath": "/Users/runner/work/_temp/audit-wda-derived",
+  "appium:wdaStartupRetries": 1,
+  "appium:wdaLaunchTimeout": 240000,
+  "appium:wdaConnectionTimeout": 60000,
+  "appium:newCommandTimeout": 120,
+  "appium:showXcodeLog": true,
+  "appium:nativeWebTap": false,
+  "appium:initialDeeplinkUrl": "http://127.0.0.1:8765/",
+  "appium:safariInitialUrl": "",
+  "appium:webviewConnectTimeout": 60000
+}

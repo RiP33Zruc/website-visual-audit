@@ -1,0 +1,4 @@
+{
+  "error": "POST /session: Unable to start WebDriverAgent session. Original error: A new session could not be created. Details: Cannot launch com.apple.mobilesafari application. Make sure the correct bundle identifier has been provided in capabilities and check the device log for possible crash report occurrences",
+  "stack": "Error: POST /session: Unable to start WebDriverAgent session. Original error: A new session could not be created. Details: Cannot launch com.apple.mobilesafari application. Make sure the correct bundle identifier has been provided in capabilities and check the device log for possible crash report occurrences\n    at IncomingMessage.<anonymous> (/Users/runner/work/website-visual-audit/website-visual-audit/scripts/ipados-appium.cjs:17:151)\n    at IncomingMessage.emit (node:events:526:24)\n    at endReadableNT (node:internal/streams/readable:2147:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)"
+}

@@ -1,0 +1,143 @@
+2026-12-11 10:43:15:682 - [Appium] Welcome to Appium v4.1.0
+2026-12-11 10:43:15:684 - [Appium] Non-default server args:
+2026-12-11 10:43:15:684 - [Appium] { address: '127.0.0.1', logNoColors: true, logTimestamp: true }
+2026-12-11 10:43:15:684 - [Appium] Attempting to load driver xcuitest...
+2026-12-11 10:43:16:667 - [HTTP] Appium REST http interface listener started on http://127.0.0.1:4723
+2026-12-11 10:43:16:667 - [Appium] Available drivers:
+2026-12-11 10:43:16:668 - [Appium]   - xcuitest@13.9.3 (automationName 'XCUITest')
+2026-12-11 10:43:16:668 - [Appium] No plugins have been installed. Use the "appium plugin" command to install the one(s) you want to use.
+2026-12-11 10:43:17:153 - [HTTP] --> GET /status 
+2026-12-11 10:43:17:158 - [HTTP] <-- GET /status 200 5 ms - 110
+2026-12-11 10:43:17:175 - [HTTP] --> POST /session {"capabilities":{"alwaysMatch":{"platformName":"iOS","browserName":"Safari","appium:automationName":"XCUITest","appium:deviceName":"iPad Pro 11-inch (M4)","appium:platformVersion":"26.2","appium:udid":"A1CB220E-59BD-46E8-8DCE-A64C44400868","appium:isHeadless":true,"appium:simulatorStartupTimeout":240000,"appium:usePrebuiltWDA":true,"appium:derivedDataPath":"/Users/runner/work/_temp/audit-wda-derived","appium:wdaStartupRetries":1,"appium:wdaLaunchTimeout":240000,"appium:wdaConnectionTimeout":60000,"appium:newCommandTimeout":120,"appium:showXcodeLog":true,"appium:nativeWebTap":false,"appium:initialDeeplinkUrl":"http://127.0.0.1:8765/","appium:safariInitialUrl":"","appium:webviewConnectTimeout":60000},"firstMatch":[{}]}}
+2026-12-11 10:43:17:177 - [Appium] Attempting to find matching driver for automationName 'XCUITest' and platformName 'iOS'
+2026-12-11 10:43:17:178 - [Appium] The 'xcuitest' driver was installed and matched caps.
+2026-12-11 10:43:17:178 - [Appium] Will require it at /Users/runner/.appium/node_modules/appium-xcuitest-driver
+2026-12-11 10:43:17:178 - [AppiumDriver@cdd6] Appium v4.1.0 creating new XCUITestDriver (v13.9.3) session
+2026-12-11 10:43:17:178 - [AppiumDriver@cdd6] Checking BaseDriver versions for Appium and XCUITestDriver
+2026-12-11 10:43:17:178 - [AppiumDriver@cdd6] Appium's BaseDriver version is 11.0.3
+2026-12-11 10:43:17:179 - [AppiumDriver@cdd6] XCUITestDriver's BaseDriver version is 11.0.3
+2026-12-11 10:43:17:185 - [29049673][XCUITestDriver@b629] Session created with session id: 29049673-002c-4aed-89a2-0443790f78ea
+2026-12-11 10:43:18:685 - [29049673][XCUITestDriver@b629] Constructing iOS simulator for Xcode version 26.3 with udid 'A1CB220E-59BD-46E8-8DCE-A64C44400868'
+2026-12-11 10:43:18:686 - [29049673][XCUITestDriver@b629] Determining device to run tests on: udid: 'A1CB220E-59BD-46E8-8DCE-A64C44400868', real device: false
+2026-12-11 10:43:18:687 - [29049673][BaseDriver] Subscribing b629b6dc-8295-4985-8ac0-6bb7cb33abaa to topic 'xcuitest:sessionUdidClaimed'
+2026-12-11 10:43:18:687 - [29049673][BaseDriver] Subscribing b629b6dc-8295-4985-8ac0-6bb7cb33abaa to topic 'xcuitest:sessionUdidContended'
+2026-12-11 10:43:18:687 - [29049673][BaseDriver] Subscribing b629b6dc-8295-4985-8ac0-6bb7cb33abaa to topic 'xcuitest:sessionUdidReleased'
+2026-12-11 10:43:18:700 - [29049673][BaseDriver] Unsubscribing b629b6dc-8295-4985-8ac0-6bb7cb33abaa from topic 'xcuitest:sessionUdidContended'
+2026-12-11 10:43:18:701 - [29049673][BaseDriver] Unsubscribing b629b6dc-8295-4985-8ac0-6bb7cb33abaa from topic 'xcuitest:sessionUdidReleased'
+2026-12-11 10:43:18:701 - [29049673][XCUITestDriver@b629] Safari test requested
+2026-12-11 10:43:18:737 - [29049673][XCUITestDriver@b629] Reset: failed to terminate Simulator application with id "com.apple.mobilesafari"
+2026-12-11 10:43:18:750 - [29049673][XCUITestDriver@b629] Unable to lookup in current state: Shutdown.
+2026-12-11 10:43:18:750 - [29049673][XCUITestDriver@b629] Reset: could not scrub Safari browser. Leaving as is.
+2026-12-11 10:43:18:751 - [29049673][XCUITestDriver@b629] Using WDA path: '/Users/runner/.appium/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent'
+2026-12-11 10:43:18:751 - [29049673][XCUITestDriver@b629] Using WDA agent: '/Users/runner/.appium/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent/WebDriverAgent.xcodeproj'
+2026-12-11 10:43:18:772 - [29049673][XCUITestDriver@b629] Continuing without capturing device logs: iOS Simulator with udid 'A1CB220E-59BD-46E8-8DCE-A64C44400868' is not running
+2026-12-11 10:43:18:796 - [29049673][XCUITestDriver@b629] Setting up simulator
+2026-12-11 10:43:19:092 - [29049673][XCUITestDriver@b629] Booting Simulator with UDID 'A1CB220E-59BD-46E8-8DCE-A64C44400868' in headless mode. All UI-related capabilities are going to be ignored
+2026-12-11 10:45:17:742 - [29049673][XCUITestDriver@b629] Simulator with UDID A1CB220E-59BD-46E8-8DCE-A64C44400868 booted in 117.194s
+2026-12-11 10:46:13:946 - [29049673][XCUITestDriver@b629] Requesting connection for device A1CB220E-59BD-46E8-8DCE-A64C44400868 on local port 8100
+2026-12-11 10:46:14:780 - [29049673][XCUITestDriver@b629] Successfully requested the connection for A1CB220E-59BD-46E8-8DCE-A64C44400868:8100
+2026-12-11 10:46:22:108 - [29049673][WD Proxy] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:46:23:496 - [29049673][XCUITestDriver@b629] Selected 'simulator' WebDriverAgent startup strategy
+2026-12-11 10:46:23:496 - [29049673][XCUITestDriver@b629] Launching WebDriverAgent on the device
+2026-12-11 10:46:23:749 - [29049673][XCUITestDriver@b629] Skipped WDA project cleanup according to the provided capabilities
+2026-12-11 10:47:26:147 - [29049673][Xcode] Command line invocation:
+2026-12-11 10:47:26:350 - [29049673][Xcode]     /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project /Users/runner/.appium/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent/WebDriverAgent.xcodeproj -scheme WebDriverAgentRunner -derivedDataPath /Users/runner/work/_temp/audit-wda-derived -destination id=A1CB220E-59BD-46E8-8DCE-A64C44400868 IPHONEOS_DEPLOYMENT_TARGET=26.2 GCC_TREAT_WARNINGS_AS_ERRORS=0 COMPILER_INDEX_STORE_ENABLE=NO APPIUM_XCODEBUILD_WDA_MARKER=1
+2026-12-11 10:47:26:350 - [29049673][Xcode] 
+2026-12-11 10:47:26:350 - [29049673][Xcode] Build settings from command line:
+2026-12-11 10:47:26:350 - [29049673][Xcode]     APPIUM_XCODEBUILD_WDA_MARKER = 1
+2026-12-11 10:47:26:350 - [29049673][Xcode]     COMPILER_INDEX_STORE_ENABLE = NO
+2026-12-11 10:47:26:350 - [29049673][Xcode]     GCC_TREAT_WARNINGS_AS_ERRORS = 0
+2026-12-11 10:47:26:350 - [29049673][Xcode]     IPHONEOS_DEPLOYMENT_TARGET = 26.2
+2026-12-11 10:47:26:350 - [29049673][Xcode] 
+2026-12-11 10:47:26:378 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:27:386 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:28:490 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:29:594 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:30:616 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:31:675 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:32:270 - [29049673][Xcode] --- xcodebuild: WARNING: Using the first of multiple matching destinations:
+2026-12-11 10:47:32:271 - [29049673][Xcode] { platform:iOS Simulator, arch:arm64, id:A1CB220E-59BD-46E8-8DCE-A64C44400868, OS:26.2, name:Audit-iPad-48765293504 }
+2026-12-11 10:47:32:271 - [29049673][Xcode] { platform:iOS Simulator, arch:x86_64, id:A1CB220E-59BD-46E8-8DCE-A64C44400868, OS:26.2, name:Audit-iPad-48765293504 }
+2026-12-11 10:47:32:686 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:33:692 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:34:741 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:35:760 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:36:908 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:37:915 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:38:920 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:39:926 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:40:994 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:42:159 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:43:169 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:44:197 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:45:249 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:46:289 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:47:402 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:48:575 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:49:589 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:50:603 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:51:609 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:52:613 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:53:637 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:54:672 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:55:719 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:56:906 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:57:909 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:58:915 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:47:59:988 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:48:00:996 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:48:02:002 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:48:04:309 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:48:08:108 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:48:13:423 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:48:14:815 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:48:16:018 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:48:17:027 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:48:18:041 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:48:19:536 - [29049673][Xcode] 2026-12-11 10:48:19.256542+0000 WebDriverAgentRunner-Runner[7368:26468] [Default] Running tests...
+2026-12-11 10:48:19:537 - [29049673][Xcode] 2026-12-11 10:48:19.363138+0000 WebDriverAgentRunner-Runner[7368:26468] [UIKit App Config] Update the Info.plist: Launch screens will soon be required.
+2026-12-11 10:48:19:539 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:48:21:120 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:48:23:994 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:48:24:999 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:48:26:016 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:48:27:702 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:48:28:877 - [29049673][XCUITestDriver@b629] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:48:32:857 - [29049673][Xcode]     t =      nans Interface orientation changed to Portrait
+2026-12-11 10:48:32:859 - [29049673][Xcode] Test Suite 'All tests' started at 2026-12-11 10:48:28.859.
+2026-12-11 10:48:32:860 - [29049673][Xcode] Test Suite 'WebDriverAgentRunner.xctest' started at 2026-12-11 10:48:28.859.
+2026-12-11 10:48:32:860 - [29049673][Xcode] Test Suite 'UITestingUITests' started at 2026-12-11 10:48:28.860.
+2026-12-11 10:48:32:861 - [29049673][Xcode]     t =      nans Suite Set Up
+2026-12-11 10:48:32:861 - [29049673][Xcode] Test Case '-[UITestingUITests testRunner]' started.
+2026-12-11 10:48:32:861 - [29049673][Xcode]     t =     0.00s Start Test at 2026-12-11 10:48:30.542
+2026-12-11 10:48:32:862 - [29049673][Xcode]     t =     0.01s Set Up
+2026-12-11 10:48:32:862 - [29049673][Xcode] 2026-12-11 10:48:30.553157+0000 WebDriverAgentRunner-Runner[7368:26468] Built at Dec 11 2026 10:43:07
+2026-12-11 10:48:32:862 - [29049673][Xcode] 2026-12-11 10:48:30.885360+0000 WebDriverAgentRunner-Runner[7368:26915] [] nw_listener_socket_inbox_create_socket setsockopt SO_NECP_LISTENUUID failed [2: No such file or directory]
+2026-12-11 10:48:32:862 - [29049673][Xcode] 2026-12-11 10:48:30.887961+0000 WebDriverAgentRunner-Runner[7368:26468] ServerURLHere->http://192.168.64.7:8100<-ServerURLHere
+2026-12-11 10:48:32:862 - [29049673][Xcode] 2026-12-11 10:48:30.890291+0000 WebDriverAgentRunner-Runner[7368:26915] [] nw_listener_socket_inbox_create_socket setsockopt SO_NECP_LISTENUUID failed [2: No such file or directory]
+2026-12-11 10:48:32:899 - [29049673][XCUITestDriver@b629] timeout of 1000ms exceeded
+2026-12-11 10:48:32:910 - [29049673][Xcode] 2026-12-11 10:48:32.892696+0000 WebDriverAgentRunner-Runner[7368:26917] Using singleton test manager
+2026-12-11 10:48:32:911 - [29049673][Xcode] 2026-12-11 10:48:32.897771+0000 WebDriverAgentRunner-Runner[7368:26917] [connection] nw_socket_handle_socket_event [C1:1] Socket SO_ERROR [54: Connection reset by peer]
+2026-12-11 10:48:32:923 - [29049673][Xcode] 2026-12-11 10:48:32.898099+0000 WebDriverAgentRunner-Runner[7368:26917] [connection] nw_read_request_report [C1] Receive failed with error "Connection reset by peer"
+2026-12-11 10:48:32:924 - [29049673][Xcode] 2026-12-11 10:48:32.901408+0000 WebDriverAgentRunner-Runner[7368:26917] [connection] [C1 127.0.0.1:50297 tcp, local: 127.0.0.1:8100, definite, attribution: developer, server, prohibit joining protocols] is already cancelled, ignoring cancel
+2026-12-11 10:48:32:924 - [29049673][Xcode] 2026-12-11 10:48:32.902270+0000 WebDriverAgentRunner-Runner[7368:26909] [connection] [C1 127.0.0.1:50297 tcp, local: 127.0.0.1:8100, definite, attribution: developer, server, prohibit joining protocols] is already cancelled, ignoring cancel
+2026-12-11 10:48:33:998 - [29049673][XCUITestDriver@b629] The deeplink URL will be set to http://127.0.0.1:8765/
+2026-12-11 10:48:42:042 - [29049673][XCUITestDriver@b629] Got response with status 500: {"value":{"error":"session not created","message":"Cannot launch com.apple.mobilesafari application. Make sure the correct bundle identifier has been provided in capabilities and check the device log for possible crash report occurrences","traceback":""},"sessionId":null}
+2026-12-11 10:48:50:048 - [29049673][XCUITestDriver@b629] Error: Unable to start WebDriverAgent session. Original error: A new session could not be created. Details: Cannot launch com.apple.mobilesafari application. Make sure the correct bundle identifier has been provided in capabilities and check the device log for possible crash report occurrences
+    at establishProxySession (file:///Users/runner/.appium/node_modules/appium-xcuitest-driver/build/lib/commands/wda/startup.js:254:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///Users/runner/.appium/node_modules/appium-xcuitest-driver/build/lib/commands/wda/startup.js:189:29
+    at async wrapped (file:///Users/runner/.appium/node_modules/appium-xcuitest-driver/node_modules/asyncbox/build/lib/time/retry.js:40:19)
+    at async retry (file:///Users/runner/.appium/node_modules/appium-xcuitest-driver/node_modules/asyncbox/build/lib/time/retry.js:15:19)
+    at async retryInterval (file:///Users/runner/.appium/node_modules/appium-xcuitest-driver/node_modules/asyncbox/build/lib/time/retry.js:51:12)
+    at async runStartupWithRetries (file:///Users/runner/.appium/node_modules/appium-xcuitest-driver/build/lib/commands/wda/startup.js:177:5)
+    at async startUnderSynchronizationLock (file:///Users/runner/.appium/node_modules/appium-xcuitest-driver/build/lib/commands/wda/startup.js:128:5)
+    at async Acquisition.<anonymous> (file:///Users/runner/.appium/node_modules/appium-xcuitest-driver/build/lib/commands/wda/startup.js:22:9)
+    at async Acquisition.runTask (file:///Users/runner/.appium/node_modules/appium-xcuitest-driver/node_modules/asyncbox/build/lib/lock/lock.js:230:32)
+2026-12-11 10:48:50:299 - [29049673][BaseDriver] Unsubscribing b629b6dc-8295-4985-8ac0-6bb7cb33abaa from topic 'xcuitest:sessionUdidClaimed'
+2026-12-11 10:48:50:325 - [29049673][XCUITestDriver@b629] Releasing connections for A1CB220E-59BD-46E8-8DCE-A64C44400868 device on any port number
+2026-12-11 10:48:50:328 - [29049673][XCUITestDriver@b629] Found cached connections to release: ["A1CB220E-59BD-46E8-8DCE-A64C44400868:8100"]
+2026-12-11 10:48:51:239 - [HTTP] <-- POST /session 500 334051 ms - 2938
+2026-12-11 10:49:11:377 - [Appium] Received SIGTERM - shutting down
+2026-12-11 10:49:11:424 - [HTTP] Closing Appium HTTP server
+2026-12-11 10:49:11:552 - [HTTP] Appium HTTP server has been successfully closed after 109ms
