@@ -1,0 +1,19 @@
+{"stage":"command","bin":"xcrun","args":["simctl","list","--json"],"at":"2026-12-11T10:05:24.675Z"}
+{"stage":"command","bin":"xcodebuild","args":["-version"],"at":"2026-12-11T10:05:54.854Z"}
+{"stage":"command","bin":"sw_vers","args":[],"at":"2026-12-11T10:05:55.592Z"}
+{"stage":"command","bin":"uname","args":["-m"],"at":"2026-12-11T10:05:55.615Z"}
+{"stage":"command","bin":"xcrun","args":["simctl","create","Audit-iPad-48760193017","com.apple.CoreSimulator.SimDeviceType.iPad-Pro-11-inch-M4-8GB","com.apple.CoreSimulator.SimRuntime.iOS-26-2"],"at":"2026-12-11T10:05:55.626Z"}
+{"stage":"webdriver-command","method":"GET","route":"/status","elapsedMs":70,"at":"2026-12-11T10:05:56.521Z"}
+{"stage":"webdriver-command","method":"GET","route":"/status","elapsedMs":3,"at":"2026-12-11T10:05:57.026Z"}
+{"stage":"webdriver-command","method":"GET","route":"/status","elapsedMs":4,"at":"2026-12-11T10:05:57.530Z"}
+{"stage":"webdriver-command","method":"GET","route":"/status","elapsedMs":1,"at":"2026-12-11T10:05:58.032Z"}
+{"stage":"webdriver-command","method":"GET","route":"/status","elapsedMs":2,"at":"2026-12-11T10:05:58.536Z"}
+{"stage":"webdriver-command","method":"GET","route":"/status","elapsedMs":2,"at":"2026-12-11T10:05:59.040Z"}
+{"stage":"webdriver-command","method":"GET","route":"/status","elapsedMs":20,"at":"2026-12-11T10:05:59.562Z"}
+{"stage":"webdriver-command","method":"GET","route":"/status","elapsedMs":13,"at":"2026-12-11T10:06:00.079Z"}
+{"stage":"webdriver-command","method":"GET","route":"/status","elapsedMs":42,"at":"2026-12-11T10:06:00.622Z"}
+{"stage":"session-create-start","at":"2026-12-11T10:06:00.622Z"}
+{"stage":"webdriver-command","method":"POST","route":"/session","elapsedMs":383340,"at":"2026-12-11T10:12:23.964Z"}
+{"stage":"failure","error":"fetch failed","at":"2026-12-11T10:12:23.971Z"}
+{"stage":"command","bin":"xcrun","args":["simctl","list","devices","--json"],"at":"2026-12-11T10:12:23.975Z"}
+{"stage":"command","bin":"ps","args":["-axo","pid,ppid,%cpu,%mem,etime,command"],"at":"2026-12-11T10:12:36.460Z"}
