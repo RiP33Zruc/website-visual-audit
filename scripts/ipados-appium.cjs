@@ -8,7 +8,18 @@ const write=(name,data)=>P.write(path.join(root,name),data);
 const event=data=>{P.append(path.join(root,'stages.jsonl'),data);if(!['webdriver-command','command'].includes(data.stage))console.log(JSON.stringify(data));};
 function command(bin,args,timeout=30000){event({stage:'command',bin,args});return cp.execFileSync(bin,args,{encoding:'utf8',timeout,maxBuffer:10*1024*1024});}
 let appium,session,smokeServer;
-async function request(method,route,body,timeout=45000){const t=Date.now();try{const r=await fetch('http://127.0.0.1:4723'+route,{method,headers:{'Content-Type':'application/json'},body:body===undefined?undefined:JSON.stringify(body),signal:AbortSignal.timeout(timeout)});const json=await r.json();if(!r.ok||json.value?.error)throw Error(`${method} ${route}: ${json.value?.message||r.status}`);return json.value;}finally{event({stage:'webdriver-command',method,route,elapsedMs:Date.now()-t});}}
+async function request(method,route,body,timeout=45000){
+ const started=Date.now();
+ try{return await new Promise((resolve,reject)=>{
+  const data=body===undefined?null:JSON.stringify(body);
+  const req=http.request({hostname:'127.0.0.1',port:4723,path:route,method,headers:{'Content-Type':'application/json',...(data?{'Content-Length':Buffer.byteLength(data)}:{})}},res=>{
+   const chunks=[];let size=0;res.on('data',chunk=>{size+=chunk.length;if(size>50*1024*1024){req.destroy(Error('WebDriver response exceeds limit'));return;}chunks.push(chunk);});
+   res.on('end',()=>{clearTimeout(timer);try{const json=JSON.parse(Buffer.concat(chunks).toString());if(res.statusCode>=400||json.value?.error)reject(Error(method+' '+route+': '+(json.value?.message||res.statusCode)));else resolve(json.value);}catch(e){reject(e);}});
+  });
+  const timer=setTimeout(()=>req.destroy(Error('Explicit WebDriver deadline exceeded: '+method+' '+route+' ('+timeout+'ms)')),timeout);
+  req.on('error',e=>{clearTimeout(timer);reject(e);});if(data)req.write(data);req.end();
+ });}finally{event({stage:'webdriver-command',method,route,elapsedMs:Date.now()-started});}
+}
 const wd=(method,route,body,timeout)=>request(method,'/session/'+session+route,body,timeout);
 const js=(script,args=[])=>wd('POST','/execute/sync',{script,args});
 const id=e=>e['element-6066-11e4-a52e-4f735466cecf']||e.ELEMENT;
@@ -43,12 +54,17 @@ async function main(){
  const type=inventory.devicetypes.find(t=>t.name==='iPad Pro 11-inch (M4)');if(!type)throw Error('iPad device type unavailable');
  // Create an independent simulator. Appium owns boot and Safari launch; no legacy simctl launch/openurl sequence.
  const udid=command('xcrun',['simctl','create','Audit-iPad-'+runId,type.identifier,runtime.identifier],60000).trim();manifest.device={name:type.name,udid,runtime:runtime.identifier,version:runtime.version};write('manifest.json',manifest);
+ const wdaPackage=require.resolve('appium-webdriveragent/package.json',{paths:[path.join(process.env.HOME,'.appium/node_modules/appium-xcuitest-driver')]});
+ const derived=path.join(process.env.RUNNER_TEMP,'audit-wda-derived');const buildLog=fs.openSync(path.join(root,'wda-build.txt'),'a');
+ event({stage:'wda-prebuild-start'});
+ cp.execFileSync('xcodebuild',['build-for-testing','-project',path.join(path.dirname(wdaPackage),'WebDriverAgent.xcodeproj'),'-scheme','WebDriverAgentRunner','-sdk','iphonesimulator','-destination','generic/platform=iOS Simulator','-derivedDataPath',derived,'CODE_SIGNING_ALLOWED=NO','RUN_CLANG_STATIC_ANALYZER=NO','COMPILER_INDEX_STORE_ENABLE=NO','IPHONEOS_DEPLOYMENT_TARGET=26.2'],{timeout:300000,stdio:['ignore',buildLog,buildLog]});
+ manifest.stages.agentBuild='passed';write('manifest.json',manifest);event({stage:'wda-prebuild-passed'});
  smokeServer=http.createServer((req,res)=>{res.setHeader('Content-Type','text/html');res.end('<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1"><title>iPad Safari automation smoke</title><button id="open" style="font-size:28px;margin:80px" onclick="document.querySelector(\'#modal\').hidden=false">Open test dialog</button><div id="modal" hidden>SMOKE_DIALOG_VISIBLE</div>');});await new Promise(r=>smokeServer.listen(8765,'127.0.0.1',r));
  const log=fs.openSync(path.join(root,'appium.txt'),'a');appium=cp.spawn(process.env.APPIUM_BIN||'appium',['--address','127.0.0.1','--port','4723','--log-timestamp','--log-no-colors'],{stdio:['ignore',log,log],env:process.env});
  appium.on('error',e=>event({stage:'appium-spawn-error',error:e.message}));
  for(let i=0;i<60;i++){try{await request('GET','/status',undefined,1000);break;}catch{if(i===59)throw Error('Appium server not ready');await sleep(500);}}
- const caps={platformName:'iOS',browserName:'Safari','appium:automationName':'XCUITest','appium:deviceName':type.name,'appium:platformVersion':runtime.version,'appium:udid':udid,'appium:isHeadless':true,'appium:simulatorStartupTimeout':240000,'appium:wdaLaunchTimeout':180000,'appium:wdaConnectionTimeout':60000,'appium:newCommandTimeout':120,'appium:showXcodeLog':true,'appium:nativeWebTap':false,'appium:safariInitialUrl':'http://127.0.0.1:8765/','appium:webviewConnectTimeout':60000};write('requested-capabilities.json',caps);
- event({stage:'session-create-start'});const created=await request('POST','/session',{capabilities:{alwaysMatch:caps,firstMatch:[{}]}},480000);session=created.sessionId;if(!session)throw Error('No Appium session id');write('capabilities.json',created.capabilities);manifest.stages.infrastructure='session-created';write('manifest.json',manifest);event({stage:'session-created'});
+ const caps={platformName:'iOS',browserName:'Safari','appium:automationName':'XCUITest','appium:deviceName':type.name,'appium:platformVersion':runtime.version,'appium:udid':udid,'appium:isHeadless':true,'appium:simulatorStartupTimeout':240000,'appium:usePrebuiltWDA':true,'appium:derivedDataPath':derived,'appium:wdaStartupRetries':1,'appium:wdaLaunchTimeout':240000,'appium:wdaConnectionTimeout':60000,'appium:newCommandTimeout':120,'appium:showXcodeLog':true,'appium:nativeWebTap':false,'appium:safariInitialUrl':'http://127.0.0.1:8765/','appium:webviewConnectTimeout':60000};write('requested-capabilities.json',caps);
+ event({stage:'session-create-start'});const created=await request('POST','/session',{capabilities:{alwaysMatch:caps,firstMatch:[{}]}},720000);session=created.sessionId;if(!session)throw Error('No Appium session id');write('capabilities.json',created.capabilities);manifest.stages.infrastructure='session-created';write('manifest.json',manifest);event({stage:'session-created'});
  await wd('POST','/timeouts',{pageLoad:60000,script:15000,implicit:0});await wd('POST','/url',{url:'http://127.0.0.1:8765/'},90000);await ready('#open');await screenshot('web-smoke-before');write('web-smoke-contexts.json',{contexts:await wd('GET','/contexts'),context:await wd('GET','/context'),windows:await wd('GET','/window/handles')});await activateNativeUrl('http://127.0.0.1:8765/');await ready('#open');await click('#open');const smoke=await js('return {title:document.title,url:location.href,visible:!document.querySelector("#modal").hidden,ua:navigator.userAgent,viewport:{width:innerWidth,height:innerHeight,dpr:devicePixelRatio}}');write('web-smoke.json',smoke);await screenshot('web-smoke');if(!smoke.visible)throw Error('Native accessibility tap smoke failed');manifest.stages.webSmoke='passed';write('manifest.json',manifest);event({stage:'web-smoke-passed'});
  const results=[];
  for(const orientation of ['PORTRAIT','LANDSCAPE']){
