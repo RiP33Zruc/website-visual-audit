@@ -1,0 +1,4 @@
+{
+  "error": "Expected one native Safari address field, found 0",
+  "stack": "Error: Expected one native Safari address field, found 0\n    at activateNativeUrl (/Users/runner/work/website-visual-audit/website-visual-audit/scripts/ipados-appium.cjs:42:162)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async main (/Users/runner/work/website-visual-audit/website-visual-audit/scripts/ipados-appium.cjs:68:340)"
+}

@@ -1,0 +1,10 @@
+{
+  "contexts": [
+    "NATIVE_APP",
+    "WEBVIEW_8601.1"
+  ],
+  "context": "WEBVIEW_8601.1",
+  "windows": [
+    "8601.1"
+  ]
+}

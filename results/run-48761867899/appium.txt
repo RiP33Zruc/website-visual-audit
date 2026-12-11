@@ -1,0 +1,186 @@
+2026-12-11 10:17:08:846 - [Appium] Welcome to Appium v4.1.0
+2026-12-11 10:17:08:849 - [Appium] Non-default server args:
+2026-12-11 10:17:08:849 - [Appium] { address: '127.0.0.1', logNoColors: true, logTimestamp: true }
+2026-12-11 10:17:08:849 - [Appium] Attempting to load driver xcuitest...
+2026-12-11 10:17:09:866 - [HTTP] Appium REST http interface listener started on http://127.0.0.1:4723
+2026-12-11 10:17:09:867 - [Appium] Available drivers:
+2026-12-11 10:17:09:868 - [Appium]   - xcuitest@13.9.3 (automationName 'XCUITest')
+2026-12-11 10:17:09:868 - [Appium] No plugins have been installed. Use the "appium plugin" command to install the one(s) you want to use.
+2026-12-11 10:17:10:293 - [HTTP] --> GET /status 
+2026-12-11 10:17:10:298 - [HTTP] <-- GET /status 200 4 ms - 110
+2026-12-11 10:17:10:322 - [HTTP] --> POST /session {"capabilities":{"alwaysMatch":{"platformName":"iOS","browserName":"Safari","appium:automationName":"XCUITest","appium:deviceName":"iPad Pro 11-inch (M4)","appium:platformVersion":"26.2","appium:udid":"D7F9E7B3-D632-4C56-989D-D81DAEB75A05","appium:isHeadless":true,"appium:simulatorStartupTimeout":240000,"appium:usePrebuiltWDA":true,"appium:derivedDataPath":"/Users/runner/work/_temp/audit-wda-derived","appium:wdaStartupRetries":1,"appium:wdaLaunchTimeout":240000,"appium:wdaConnectionTimeout":60000,"appium:newCommandTimeout":120,"appium:showXcodeLog":true,"appium:nativeWebTap":false,"appium:safariInitialUrl":"http://127.0.0.1:8765/","appium:webviewConnectTimeout":60000},"firstMatch":[{}]}}
+2026-12-11 10:17:10:324 - [Appium] Attempting to find matching driver for automationName 'XCUITest' and platformName 'iOS'
+2026-12-11 10:17:10:324 - [Appium] The 'xcuitest' driver was installed and matched caps.
+2026-12-11 10:17:10:324 - [Appium] Will require it at /Users/runner/.appium/node_modules/appium-xcuitest-driver
+2026-12-11 10:17:10:325 - [AppiumDriver@14c2] Appium v4.1.0 creating new XCUITestDriver (v13.9.3) session
+2026-12-11 10:17:10:325 - [AppiumDriver@14c2] Checking BaseDriver versions for Appium and XCUITestDriver
+2026-12-11 10:17:10:325 - [AppiumDriver@14c2] Appium's BaseDriver version is 11.0.3
+2026-12-11 10:17:10:326 - [AppiumDriver@14c2] XCUITestDriver's BaseDriver version is 11.0.3
+2026-12-11 10:17:10:333 - [7874463f][XCUITestDriver@a854] Session created with session id: 7874463f-6d48-4ff3-955d-7937ef348596
+2026-12-11 10:17:11:613 - [7874463f][XCUITestDriver@a854] Constructing iOS simulator for Xcode version 26.3 with udid 'D7F9E7B3-D632-4C56-989D-D81DAEB75A05'
+2026-12-11 10:17:11:614 - [7874463f][XCUITestDriver@a854] Determining device to run tests on: udid: 'D7F9E7B3-D632-4C56-989D-D81DAEB75A05', real device: false
+2026-12-11 10:17:11:614 - [7874463f][BaseDriver] Subscribing a854cc84-ec9d-4df1-b743-1155b9640639 to topic 'xcuitest:sessionUdidClaimed'
+2026-12-11 10:17:11:614 - [7874463f][BaseDriver] Subscribing a854cc84-ec9d-4df1-b743-1155b9640639 to topic 'xcuitest:sessionUdidContended'
+2026-12-11 10:17:11:614 - [7874463f][BaseDriver] Subscribing a854cc84-ec9d-4df1-b743-1155b9640639 to topic 'xcuitest:sessionUdidReleased'
+2026-12-11 10:17:11:628 - [7874463f][BaseDriver] Unsubscribing a854cc84-ec9d-4df1-b743-1155b9640639 from topic 'xcuitest:sessionUdidContended'
+2026-12-11 10:17:11:628 - [7874463f][BaseDriver] Unsubscribing a854cc84-ec9d-4df1-b743-1155b9640639 from topic 'xcuitest:sessionUdidReleased'
+2026-12-11 10:17:11:628 - [7874463f][XCUITestDriver@a854] Safari test requested
+2026-12-11 10:17:11:658 - [7874463f][XCUITestDriver@a854] Reset: failed to terminate Simulator application with id "com.apple.mobilesafari"
+2026-12-11 10:17:11:669 - [7874463f][XCUITestDriver@a854] Unable to lookup in current state: Shutdown.
+2026-12-11 10:17:11:670 - [7874463f][XCUITestDriver@a854] Reset: could not scrub Safari browser. Leaving as is.
+2026-12-11 10:17:11:670 - [7874463f][XCUITestDriver@a854] Using WDA path: '/Users/runner/.appium/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent'
+2026-12-11 10:17:11:670 - [7874463f][XCUITestDriver@a854] Using WDA agent: '/Users/runner/.appium/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent/WebDriverAgent.xcodeproj'
+2026-12-11 10:17:11:680 - [7874463f][XCUITestDriver@a854] Continuing without capturing device logs: iOS Simulator with udid 'D7F9E7B3-D632-4C56-989D-D81DAEB75A05' is not running
+2026-12-11 10:17:11:690 - [7874463f][XCUITestDriver@a854] Setting up simulator
+2026-12-11 10:17:11:891 - [7874463f][XCUITestDriver@a854] Booting Simulator with UDID 'D7F9E7B3-D632-4C56-989D-D81DAEB75A05' in headless mode. All UI-related capabilities are going to be ignored
+2026-12-11 10:19:08:099 - [7874463f][XCUITestDriver@a854] Simulator with UDID D7F9E7B3-D632-4C56-989D-D81DAEB75A05 booted in 111.506s
+2026-12-11 10:20:33:868 - [7874463f][XCUITestDriver@a854] Requesting connection for device D7F9E7B3-D632-4C56-989D-D81DAEB75A05 on local port 8100
+2026-12-11 10:20:33:874 - [7874463f][XCUITestDriver@a854] Successfully requested the connection for D7F9E7B3-D632-4C56-989D-D81DAEB75A05:8100
+2026-12-11 10:20:34:392 - [7874463f][WD Proxy] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:20:35:412 - [7874463f][XCUITestDriver@a854] Selected 'simulator' WebDriverAgent startup strategy
+2026-12-11 10:20:35:413 - [7874463f][XCUITestDriver@a854] Launching WebDriverAgent on the device
+2026-12-11 10:20:35:856 - [7874463f][XCUITestDriver@a854] Skipped WDA project cleanup according to the provided capabilities
+2026-12-11 10:21:27:284 - [7874463f][Xcode] Command line invocation:
+2026-12-11 10:21:27:346 - [7874463f][Xcode]     /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project /Users/runner/.appium/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent/WebDriverAgent.xcodeproj -scheme WebDriverAgentRunner -derivedDataPath /Users/runner/work/_temp/audit-wda-derived -destination id=D7F9E7B3-D632-4C56-989D-D81DAEB75A05 IPHONEOS_DEPLOYMENT_TARGET=26.2 GCC_TREAT_WARNINGS_AS_ERRORS=0 COMPILER_INDEX_STORE_ENABLE=NO APPIUM_XCODEBUILD_WDA_MARKER=1
+2026-12-11 10:21:27:347 - [7874463f][Xcode] 
+2026-12-11 10:21:27:347 - [7874463f][Xcode] Build settings from command line:
+2026-12-11 10:21:27:347 - [7874463f][Xcode]     APPIUM_XCODEBUILD_WDA_MARKER = 1
+2026-12-11 10:21:27:347 - [7874463f][Xcode]     COMPILER_INDEX_STORE_ENABLE = NO
+2026-12-11 10:21:27:438 - [7874463f][Xcode]     GCC_TREAT_WARNINGS_AS_ERRORS = 0
+2026-12-11 10:21:27:438 - [7874463f][Xcode]     IPHONEOS_DEPLOYMENT_TARGET = 26.2
+2026-12-11 10:21:27:438 - [7874463f][Xcode] 
+2026-12-11 10:21:27:476 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:28:482 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:29:505 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:30:554 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:31:569 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:32:596 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:33:622 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:34:789 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:35:595 - [7874463f][Xcode] --- xcodebuild: WARNING: Using the first of multiple matching destinations:
+2026-12-11 10:21:35:595 - [7874463f][Xcode] { platform:iOS Simulator, arch:arm64, id:D7F9E7B3-D632-4C56-989D-D81DAEB75A05, OS:26.2, name:Audit-iPad-48761867899 }
+2026-12-11 10:21:35:595 - [7874463f][Xcode] { platform:iOS Simulator, arch:x86_64, id:D7F9E7B3-D632-4C56-989D-D81DAEB75A05, OS:26.2, name:Audit-iPad-48761867899 }
+2026-12-11 10:21:35:895 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:36:902 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:37:939 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:38:947 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:39:965 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:40:974 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:41:980 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:43:042 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:44:078 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:45:090 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:46:118 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:47:126 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:48:146 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:49:157 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:50:167 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:51:226 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:52:243 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:53:267 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:54:279 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:55:292 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:56:374 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:57:585 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:58:597 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:21:59:733 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:01:121 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:02:325 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:03:332 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:04:343 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:05:352 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:06:357 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:07:363 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:08:373 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:09:377 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:10:723 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:11:819 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:12:866 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:14:624 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:16:054 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:17:982 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:19:500 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:21:336 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:22:559 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:23:702 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:24:706 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:25:711 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:26:831 - [7874463f][Xcode] 2026-12-11 10:22:26.514259+0000 WebDriverAgentRunner-Runner[8057:28431] [Default] Running tests...
+2026-12-11 10:22:26:839 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:26:868 - [7874463f][Xcode] 2026-12-11 10:22:26.751508+0000 WebDriverAgentRunner-Runner[8057:28431] [UIKit App Config] Update the Info.plist: Launch screens will soon be required.
+2026-12-11 10:22:28:918 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:30:810 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:32:016 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:33:386 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:34:444 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:35:244 - [7874463f][Xcode]     t =      nans Interface orientation changed to Portrait
+2026-12-11 10:22:35:456 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:36:470 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:37:487 - [7874463f][XCUITestDriver@a854] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:22:38:004 - [7874463f][Xcode] Test Suite 'All tests' started at 2026-12-11 10:22:37.925.
+2026-12-11 10:22:38:004 - [7874463f][Xcode] Test Suite 'WebDriverAgentRunner.xctest' started at 2026-12-11 10:22:37.927.
+2026-12-11 10:22:38:010 - [7874463f][Xcode] Test Suite 'UITestingUITests' started at 2026-12-11 10:22:37.927.
+2026-12-11 10:22:38:011 - [7874463f][Xcode]     t =      nans Suite Set Up
+2026-12-11 10:22:40:896 - [7874463f][Xcode] Test Case '-[UITestingUITests testRunner]' started.
+2026-12-11 10:22:40:897 - [7874463f][Xcode]     t =     0.01s Start Test at 2026-12-11 10:22:39.416
+2026-12-11 10:22:40:898 - [7874463f][Xcode]     t =     0.01s Set Up
+2026-12-11 10:22:40:900 - [7874463f][Xcode] 2026-12-11 10:22:39.425369+0000 WebDriverAgentRunner-Runner[8057:28431] Built at Dec 11 2026 10:17:03
+2026-12-11 10:22:41:113 - [7874463f][Xcode] 2026-12-11 10:22:39.927421+0000 WebDriverAgentRunner-Runner[8057:29064] [] nw_listener_socket_inbox_create_socket setsockopt SO_NECP_LISTENUUID failed [2: No such file or directory]
+2026-12-11 10:22:41:115 - [7874463f][Xcode] 2026-12-11 10:22:39.937921+0000 WebDriverAgentRunner-Runner[8057:28431] ServerURLHere->http://192.168.64.3:8100<-ServerURLHere
+2026-12-11 10:22:41:117 - [7874463f][Xcode] 2026-12-11 10:22:39.939998+0000 WebDriverAgentRunner-Runner[8057:29062] [] nw_listener_socket_inbox_create_socket setsockopt SO_NECP_LISTENUUID failed [2: No such file or directory]
+2026-12-11 10:22:41:119 - [7874463f][Xcode] 2026-12-11 10:22:40.678034+0000 WebDriverAgentRunner-Runner[8057:29059] Using singleton test manager
+2026-12-11 10:22:41:227 - [7874463f][Xcode]     t =     1.64s Open com.apple.mobilesafari
+2026-12-11 10:22:41:227 - [7874463f][Xcode]     t =     1.67s     Launch com.apple.mobilesafari
+2026-12-11 10:23:00:778 - [7874463f][Xcode]     t =     3.42s         Setting up automation session
+2026-12-11 10:23:00:914 - [7874463f][Xcode] 2026-12-11 10:22:43.865541+0000 WebDriverAgentRunner-Runner[8057:28431] Waiting up to 10s until com.apple.mobilesafari is in idle state (including animations)
+2026-12-11 10:23:00:915 - [7874463f][Xcode]     t =     4.46s         Wait for com.apple.mobilesafari to idle
+2026-12-11 10:23:01:168 - [7874463f][XCUITestDriver@a854] WDA session startup took 20359ms
+2026-12-11 10:23:01:178 - [7874463f][XCUITestDriver@a854] WebDriverAgent version: '17.2.3'
+2026-12-11 10:23:01:908 - [7874463f][RemoteDebugger] Remote Debugger version 19.1.44
+2026-12-11 10:23:06:163 - [7874463f][XCUITestDriver@a854] Picking webview 'WEBVIEW_8601.1' after 4952ms
+2026-12-11 10:23:07:038 - [7874463f][RemoteDebugger] Skipping 'Target.targetCreated' event with type 'frame' for app 'PID:8601': {"targetId":"frame-8589934593","type":"frame"}
+2026-12-11 10:23:08:619 - [7874463f][RemoteDebugger] Page '1' for app 'PID:8601' is ready after 32.853125ms
+2026-12-11 10:23:08:621 - [7874463f][XCUITestDriver@a854] About to set the initial Safari URL to 'http://127.0.0.1:8765/'
+2026-12-11 10:23:11:881 - [7874463f][XCUITestDriver@a854] Requesting connection for device D7F9E7B3-D632-4C56-989D-D81DAEB75A05 on local port 9100, device port 9100
+2026-12-11 10:23:11:904 - [7874463f][XCUITestDriver@a854] Successfully requested the connection for D7F9E7B3-D632-4C56-989D-D81DAEB75A05:9100
+2026-12-11 10:23:11:958 - [7874463f][BaseDriver] Unsubscribing a854cc84-ec9d-4df1-b743-1155b9640639 from topic 'xcuitest:sessionUdidClaimed'
+2026-12-11 10:23:11:961 - [7874463f][BaseDriver] Subscribing a854cc84-ec9d-4df1-b743-1155b9640639 to topic 'xcuitest:sessionUdidClaimed'
+2026-12-11 10:23:11:965 - [7874463f][AppiumDriver@14c2] New XCUITestDriver session created successfully, session 7874463f-6d48-4ff3-955d-7937ef348596 added to master session list
+2026-12-11 10:23:12:006 - [HTTP] <-- POST /session 200 361675 ms - 790
+2026-12-11 10:23:12:400 - [7874463f][HTTP] --> POST /session/7874463f-6d48-4ff3-955d-7937ef348596/timeouts {"pageLoad":60000,"script":15000,"implicit":0}
+2026-12-11 10:23:12:419 - [HTTP] <-- POST /session/7874463f-6d48-4ff3-955d-7937ef348596/timeouts 200 19 ms - 14
+2026-12-11 10:23:12:473 - [7874463f][HTTP] --> POST /session/7874463f-6d48-4ff3-955d-7937ef348596/url {"url":"http://127.0.0.1:8765/"}
+2026-12-11 10:23:12:896 - [HTTP] <-- POST /session/7874463f-6d48-4ff3-955d-7937ef348596/url 200 421 ms - 14
+2026-12-11 10:23:12:898 - [7874463f][HTTP] --> POST /session/7874463f-6d48-4ff3-955d-7937ef348596/elements {"using":"css selector","value":"#open"}
+2026-12-11 10:23:13:211 - [HTTP] <-- POST /session/7874463f-6d48-4ff3-955d-7937ef348596/elements 200 311 ms - 103
+2026-12-11 10:23:13:212 - [7874463f][HTTP] --> GET /session/7874463f-6d48-4ff3-955d-7937ef348596/screenshot 
+2026-12-11 10:23:13:317 - [7874463f][Xcode] 2026-12-11 10:23:13.269572+0000 WebDriverAgentRunner-Runner[8057:29064] The device under test does not support HEIC image encoding. Falling back to PNG
+2026-12-11 10:23:13:895 - [HTTP] <-- GET /session/7874463f-6d48-4ff3-955d-7937ef348596/screenshot 200 682 ms - 400216
+2026-12-11 10:23:13:901 - [7874463f][HTTP] --> GET /session/7874463f-6d48-4ff3-955d-7937ef348596/contexts 
+2026-12-11 10:23:13:911 - [HTTP] <-- GET /session/7874463f-6d48-4ff3-955d-7937ef348596/contexts 200 9 ms - 41
+2026-12-11 10:23:13:914 - [7874463f][HTTP] --> GET /session/7874463f-6d48-4ff3-955d-7937ef348596/context 
+2026-12-11 10:23:13:919 - [HTTP] <-- GET /session/7874463f-6d48-4ff3-955d-7937ef348596/context 200 5 ms - 26
+2026-12-11 10:23:13:922 - [7874463f][HTTP] --> GET /session/7874463f-6d48-4ff3-955d-7937ef348596/window/handles 
+2026-12-11 10:23:13:936 - [HTTP] <-- GET /session/7874463f-6d48-4ff3-955d-7937ef348596/window/handles 200 12 ms - 20
+2026-12-11 10:23:13:941 - [7874463f][HTTP] --> GET /session/7874463f-6d48-4ff3-955d-7937ef348596/context 
+2026-12-11 10:23:13:945 - [HTTP] <-- GET /session/7874463f-6d48-4ff3-955d-7937ef348596/context 200 4 ms - 26
+2026-12-11 10:23:13:950 - [7874463f][HTTP] --> POST /session/7874463f-6d48-4ff3-955d-7937ef348596/context {"name":"NATIVE_APP"}
+2026-12-11 10:23:13:954 - [HTTP] <-- POST /session/7874463f-6d48-4ff3-955d-7937ef348596/context 200 4 ms - 14
+2026-12-11 10:23:13:956 - [7874463f][HTTP] --> POST /session/7874463f-6d48-4ff3-955d-7937ef348596/elements {"using":"accessibility id","value":"URL"}
+2026-12-11 10:23:14:056 - [7874463f][Xcode]     t =    34.57s Get all elements bound by accessibility element for: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "URL") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "URL")'
+2026-12-11 10:23:14:056 - [7874463f][Xcode]     t =    34.58s     Requesting snapshot of accessibility hierarchy for app with pid 8601
+2026-12-11 10:23:14:383 - [7874463f][Xcode]     t =    34.96s     Find: Descendants matching type Any
+2026-12-11 10:23:14:383 - [7874463f][Xcode]     t =    34.97s     Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "URL") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "URL")'
+2026-12-11 10:23:14:402 - [HTTP] <-- POST /session/7874463f-6d48-4ff3-955d-7937ef348596/elements 200 446 ms - 12
+2026-12-11 10:23:14:407 - [7874463f][HTTP] --> POST /session/7874463f-6d48-4ff3-955d-7937ef348596/context {"name":"WEBVIEW_8601.1"}
+2026-12-11 10:23:14:413 - [HTTP] <-- POST /session/7874463f-6d48-4ff3-955d-7937ef348596/context 200 4 ms - 14
+2026-12-11 10:23:14:421 - [7874463f][HTTP] --> DELETE /session/7874463f-6d48-4ff3-955d-7937ef348596 
+2026-12-11 10:23:14:422 - [7874463f][BaseDriver] Unsubscribing a854cc84-ec9d-4df1-b743-1155b9640639 from topic 'xcuitest:sessionUdidClaimed'
+2026-12-11 10:23:15:274 - [7874463f][Xcode]     t =    35.35s Terminate com.apple.mobilesafari:8601
+2026-12-11 10:23:15:778 - [7874463f][XCUITestDriver@a854] Releasing connections for D7F9E7B3-D632-4C56-989D-D81DAEB75A05 device on any port number
+2026-12-11 10:23:15:782 - [7874463f][XCUITestDriver@a854] Found cached connections to release: ["D7F9E7B3-D632-4C56-989D-D81DAEB75A05:8100","D7F9E7B3-D632-4C56-989D-D81DAEB75A05:9100"]
+2026-12-11 10:23:15:864 - [7874463f][AppiumDriver@14c2] Removing session 7874463f-6d48-4ff3-955d-7937ef348596 from our master session list
+2026-12-11 10:23:15:867 - [HTTP] <-- DELETE /session/7874463f-6d48-4ff3-955d-7937ef348596 200 1445 ms - 14
+2026-12-11 10:23:33:780 - [Appium] Received SIGTERM - shutting down
+2026-12-11 10:23:33:809 - [HTTP] Closing Appium HTTP server
+2026-12-11 10:23:33:816 - [HTTP] Appium HTTP server has been successfully closed after 6ms
