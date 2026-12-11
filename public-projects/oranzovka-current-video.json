@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "project": "oranzovka-current-video",
+  "baseUrl": "https://oranzovka.cz",
+  "scope": {
+    "pages": [
+      {
+        "key": "home",
+        "path": "/",
+        "components": [
+          "video-lightbox"
+        ]
+      }
+    ]
+  },
+  "matrix": {
+    "profiles": [
+      {
+        "engine": "webkit",
+        "width": 834,
+        "height": 1124,
+        "dpr": 2,
+        "touch": true
+      }
+    ]
+  },
+  "selectors": {
+    "regions": [
+      "#elementor-lightbox",
+      "#elementor-lightbox .dialog-message",
+      "#elementor-lightbox .elementor-video-wrapper",
+      "#elementor-lightbox iframe"
+    ],
+    "cookieNecessary": "#cookiescript_reject"
+  },
+  "ipados": {
+    "device": "iPad Pro 11-inch (M4)",
+    "runtime": "26.2",
+    "orientations": [
+      "PORTRAIT",
+      "LANDSCAPE"
+    ]
+  },
+  "scenarios": [
+    {
+      "key": "opened",
+      "pages": [
+        "home"
+      ],
+      "actions": [
+        {
+          "action": "click",
+          "selector": ".mobil-video a, .desktop-video a",
+          "intent": "non-mutating"
+        },
+        {
+          "action": "wait",
+          "ms": 2000
+        },
+        {
+          "action": "visible",
+          "selector": "#elementor-lightbox iframe",
+          "expected": true
+        },
+        {
+          "action": "capture",
+          "key": "early"
+        },
+        {
+          "action": "wait",
+          "ms": 8000
+        }
+      ]
+    },
+    {
+      "key": "closed",
+      "pages": [
+        "home"
+      ],
+      "actions": [
+        {
+          "action": "click",
+          "selector": "#elementor-lightbox .dialog-close-button",
+          "intent": "non-mutating"
+        },
+        {
+          "action": "visible",
+          "selector": "#elementor-lightbox",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "key": "reopened",
+      "pages": [
+        "home"
+      ],
+      "actions": [
+        {
+          "action": "click",
+          "selector": ".mobil-video a, .desktop-video a",
+          "intent": "non-mutating"
+        },
+        {
+          "action": "visible",
+          "selector": "#elementor-lightbox iframe",
+          "expected": true
+        },
+        {
+          "action": "wait",
+          "ms": 5000
+        }
+      ]
+    }
+  ],
+  "design": {
+    "contextFiles": []
+  },
+  "output": {
+    "publish": "approved-public"
+  },
+  "remoteSafari": {
+    "enabled": true,
+    "publicationConsent": true,
+    "reason": "Existing project-specific public consent; repeat only approved homepage video open/close/reopen. No site changes."
+  },
+  "limitations": [
+    "Simulator hardware; no physical-device claim.",
+    "Native tap, visibility and screenshots; not playback/audio/fullscreen certification."
+  ]
+}
