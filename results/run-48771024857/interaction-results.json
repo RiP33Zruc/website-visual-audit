@@ -1,0 +1,12 @@
+[
+  {
+    "orientation": "PORTRAIT",
+    "status": "failed",
+    "error": "Exactly one active Safari address editor required; found 0"
+  },
+  {
+    "orientation": "LANDSCAPE",
+    "status": "failed",
+    "error": "Exactly one active Safari address editor required; found 0"
+  }
+]
