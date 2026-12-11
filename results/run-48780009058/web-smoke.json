@@ -1,0 +1,11 @@
+{
+  "title": "iPad Safari automation smoke",
+  "url": "http://127.0.0.1:8765/",
+  "visible": true,
+  "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.2 Safari/605.1.15",
+  "viewport": {
+    "width": 834,
+    "height": 1124,
+    "dpr": 2
+  }
+}

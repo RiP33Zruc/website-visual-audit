@@ -1,0 +1,421 @@
+{
+  "planned": 18,
+  "captured": 18,
+  "failed": 0,
+  "pending": 0,
+  "entries": [
+    {
+      "page": "dialog",
+      "url": "https://example.com/dialog",
+      "profile": "ipados-26_2-portrait",
+      "orientation": "PORTRAIT",
+      "state": "default",
+      "kind": "interaction",
+      "status": "captured",
+      "metric": "captures/dialog/ipados-26_2-portrait/default.json",
+      "screenshot": "captures/dialog/ipados-26_2-portrait/default.png"
+    },
+    {
+      "page": "dialog",
+      "url": "https://example.com/dialog",
+      "profile": "ipados-26_2-portrait",
+      "orientation": "PORTRAIT",
+      "state": "opened--early",
+      "kind": "interaction",
+      "status": "captured",
+      "metric": "captures/dialog/ipados-26_2-portrait/opened--early.json",
+      "screenshot": "captures/dialog/ipados-26_2-portrait/opened--early.png"
+    },
+    {
+      "page": "dialog",
+      "url": "https://example.com/dialog",
+      "profile": "ipados-26_2-portrait",
+      "orientation": "PORTRAIT",
+      "state": "opened",
+      "kind": "interaction",
+      "status": "captured",
+      "metric": "captures/dialog/ipados-26_2-portrait/opened.json",
+      "screenshot": "captures/dialog/ipados-26_2-portrait/opened.png"
+    },
+    {
+      "page": "dialog",
+      "url": "https://example.com/dialog",
+      "profile": "ipados-26_2-portrait",
+      "orientation": "PORTRAIT",
+      "state": "closed",
+      "kind": "interaction",
+      "status": "captured",
+      "metric": "captures/dialog/ipados-26_2-portrait/closed.json",
+      "screenshot": "captures/dialog/ipados-26_2-portrait/closed.png"
+    },
+    {
+      "page": "dialog",
+      "url": "https://example.com/dialog",
+      "profile": "ipados-26_2-portrait",
+      "orientation": "PORTRAIT",
+      "state": "reopened",
+      "kind": "interaction",
+      "status": "captured",
+      "metric": "captures/dialog/ipados-26_2-portrait/reopened.json",
+      "screenshot": "captures/dialog/ipados-26_2-portrait/reopened.png"
+    },
+    {
+      "page": "dialog",
+      "url": "https://example.com/dialog",
+      "profile": "ipados-26_2-landscape",
+      "orientation": "LANDSCAPE",
+      "state": "default",
+      "kind": "interaction",
+      "status": "captured",
+      "metric": "captures/dialog/ipados-26_2-landscape/default.json",
+      "screenshot": "captures/dialog/ipados-26_2-landscape/default.png"
+    },
+    {
+      "page": "dialog",
+      "url": "https://example.com/dialog",
+      "profile": "ipados-26_2-landscape",
+      "orientation": "LANDSCAPE",
+      "state": "opened--early",
+      "kind": "interaction",
+      "status": "captured",
+      "metric": "captures/dialog/ipados-26_2-landscape/opened--early.json",
+      "screenshot": "captures/dialog/ipados-26_2-landscape/opened--early.png"
+    },
+    {
+      "page": "dialog",
+      "url": "https://example.com/dialog",
+      "profile": "ipados-26_2-landscape",
+      "orientation": "LANDSCAPE",
+      "state": "opened",
+      "kind": "interaction",
+      "status": "captured",
+      "metric": "captures/dialog/ipados-26_2-landscape/opened.json",
+      "screenshot": "captures/dialog/ipados-26_2-landscape/opened.png"
+    },
+    {
+      "page": "dialog",
+      "url": "https://example.com/dialog",
+      "profile": "ipados-26_2-landscape",
+      "orientation": "LANDSCAPE",
+      "state": "closed",
+      "kind": "interaction",
+      "status": "captured",
+      "metric": "captures/dialog/ipados-26_2-landscape/closed.json",
+      "screenshot": "captures/dialog/ipados-26_2-landscape/closed.png"
+    },
+    {
+      "page": "dialog",
+      "url": "https://example.com/dialog",
+      "profile": "ipados-26_2-landscape",
+      "orientation": "LANDSCAPE",
+      "state": "reopened",
+      "kind": "interaction",
+      "status": "captured",
+      "metric": "captures/dialog/ipados-26_2-landscape/reopened.json",
+      "screenshot": "captures/dialog/ipados-26_2-landscape/reopened.png"
+    },
+    {
+      "page": "accordion",
+      "url": "https://example.com/accordion",
+      "profile": "ipados-26_2-portrait",
+      "orientation": "PORTRAIT",
+      "state": "default",
+      "kind": "interaction",
+      "status": "captured",
+      "metric": "captures/accordion/ipados-26_2-portrait/default.json",
+      "screenshot": "captures/accordion/ipados-26_2-portrait/default.png"
+    },
+    {
+      "page": "accordion",
+      "url": "https://example.com/accordion",
+      "profile": "ipados-26_2-portrait",
+      "orientation": "PORTRAIT",
+      "state": "expanded",
+      "kind": "interaction",
+      "status": "captured",
+      "metric": "captures/accordion/ipados-26_2-portrait/expanded.json",
+      "screenshot": "captures/accordion/ipados-26_2-portrait/expanded.png"
+    },
+    {
+      "page": "accordion",
+      "url": "https://example.com/accordion",
+      "profile": "ipados-26_2-portrait",
+      "orientation": "PORTRAIT",
+      "state": "collapsed",
+      "kind": "interaction",
+      "status": "captured",
+      "metric": "captures/accordion/ipados-26_2-portrait/collapsed.json",
+      "screenshot": "captures/accordion/ipados-26_2-portrait/collapsed.png"
+    },
+    {
+      "page": "accordion",
+      "url": "https://example.com/accordion",
+      "profile": "ipados-26_2-portrait",
+      "orientation": "PORTRAIT",
+      "state": "expanded-again",
+      "kind": "interaction",
+      "status": "captured",
+      "metric": "captures/accordion/ipados-26_2-portrait/expanded-again.json",
+      "screenshot": "captures/accordion/ipados-26_2-portrait/expanded-again.png"
+    },
+    {
+      "page": "accordion",
+      "url": "https://example.com/accordion",
+      "profile": "ipados-26_2-landscape",
+      "orientation": "LANDSCAPE",
+      "state": "default",
+      "kind": "interaction",
+      "status": "captured",
+      "metric": "captures/accordion/ipados-26_2-landscape/default.json",
+      "screenshot": "captures/accordion/ipados-26_2-landscape/default.png"
+    },
+    {
+      "page": "accordion",
+      "url": "https://example.com/accordion",
+      "profile": "ipados-26_2-landscape",
+      "orientation": "LANDSCAPE",
+      "state": "expanded",
+      "kind": "interaction",
+      "status": "captured",
+      "metric": "captures/accordion/ipados-26_2-landscape/expanded.json",
+      "screenshot": "captures/accordion/ipados-26_2-landscape/expanded.png"
+    },
+    {
+      "page": "accordion",
+      "url": "https://example.com/accordion",
+      "profile": "ipados-26_2-landscape",
+      "orientation": "LANDSCAPE",
+      "state": "collapsed",
+      "kind": "interaction",
+      "status": "captured",
+      "metric": "captures/accordion/ipados-26_2-landscape/collapsed.json",
+      "screenshot": "captures/accordion/ipados-26_2-landscape/collapsed.png"
+    },
+    {
+      "page": "accordion",
+      "url": "https://example.com/accordion",
+      "profile": "ipados-26_2-landscape",
+      "orientation": "LANDSCAPE",
+      "state": "expanded-again",
+      "kind": "interaction",
+      "status": "captured",
+      "metric": "captures/accordion/ipados-26_2-landscape/expanded-again.json",
+      "screenshot": "captures/accordion/ipados-26_2-landscape/expanded-again.png"
+    }
+  ],
+  "states": [
+    {
+      "page": "dialog",
+      "profile": "ipados-26_2-portrait",
+      "state": "opened--early",
+      "status": "captured",
+      "checks": [],
+      "metric": "captures/dialog/ipados-26_2-portrait/opened--early.json",
+      "screenshot": "captures/dialog/ipados-26_2-portrait/opened--early.png",
+      "at": "2026-12-11T12:20:03.105Z"
+    },
+    {
+      "page": "dialog",
+      "profile": "ipados-26_2-portrait",
+      "state": "opened",
+      "status": "captured",
+      "checks": [
+        {
+          "selector": "dialog",
+          "expected": true,
+          "actual": true
+        }
+      ],
+      "metric": "captures/dialog/ipados-26_2-portrait/opened.json",
+      "screenshot": "captures/dialog/ipados-26_2-portrait/opened.png",
+      "at": "2026-12-11T12:20:03.656Z"
+    },
+    {
+      "page": "dialog",
+      "profile": "ipados-26_2-portrait",
+      "state": "closed",
+      "status": "captured",
+      "checks": [
+        {
+          "selector": "dialog",
+          "expected": false,
+          "actual": false
+        }
+      ],
+      "metric": "captures/dialog/ipados-26_2-portrait/closed.json",
+      "screenshot": "captures/dialog/ipados-26_2-portrait/closed.png",
+      "at": "2026-12-11T12:20:05.791Z"
+    },
+    {
+      "page": "dialog",
+      "profile": "ipados-26_2-portrait",
+      "state": "reopened",
+      "status": "captured",
+      "checks": [
+        {
+          "selector": "dialog",
+          "expected": true,
+          "actual": true
+        }
+      ],
+      "metric": "captures/dialog/ipados-26_2-portrait/reopened.json",
+      "screenshot": "captures/dialog/ipados-26_2-portrait/reopened.png",
+      "at": "2026-12-11T12:20:07.922Z"
+    },
+    {
+      "page": "dialog",
+      "profile": "ipados-26_2-landscape",
+      "state": "opened--early",
+      "status": "captured",
+      "checks": [],
+      "metric": "captures/dialog/ipados-26_2-landscape/opened--early.json",
+      "screenshot": "captures/dialog/ipados-26_2-landscape/opened--early.png",
+      "at": "2026-12-11T12:20:16.123Z"
+    },
+    {
+      "page": "dialog",
+      "profile": "ipados-26_2-landscape",
+      "state": "opened",
+      "status": "captured",
+      "checks": [
+        {
+          "selector": "dialog",
+          "expected": true,
+          "actual": true
+        }
+      ],
+      "metric": "captures/dialog/ipados-26_2-landscape/opened.json",
+      "screenshot": "captures/dialog/ipados-26_2-landscape/opened.png",
+      "at": "2026-12-11T12:20:16.529Z"
+    },
+    {
+      "page": "dialog",
+      "profile": "ipados-26_2-landscape",
+      "state": "closed",
+      "status": "captured",
+      "checks": [
+        {
+          "selector": "dialog",
+          "expected": false,
+          "actual": false
+        }
+      ],
+      "metric": "captures/dialog/ipados-26_2-landscape/closed.json",
+      "screenshot": "captures/dialog/ipados-26_2-landscape/closed.png",
+      "at": "2026-12-11T12:20:18.757Z"
+    },
+    {
+      "page": "dialog",
+      "profile": "ipados-26_2-landscape",
+      "state": "reopened",
+      "status": "captured",
+      "checks": [
+        {
+          "selector": "dialog",
+          "expected": true,
+          "actual": true
+        }
+      ],
+      "metric": "captures/dialog/ipados-26_2-landscape/reopened.json",
+      "screenshot": "captures/dialog/ipados-26_2-landscape/reopened.png",
+      "at": "2026-12-11T12:20:21.027Z"
+    },
+    {
+      "page": "accordion",
+      "profile": "ipados-26_2-portrait",
+      "state": "expanded",
+      "status": "captured",
+      "checks": [
+        {
+          "selector": "#panel",
+          "expected": true,
+          "actual": true
+        }
+      ],
+      "metric": "captures/accordion/ipados-26_2-portrait/expanded.json",
+      "screenshot": "captures/accordion/ipados-26_2-portrait/expanded.png",
+      "at": "2026-12-11T12:20:27.889Z"
+    },
+    {
+      "page": "accordion",
+      "profile": "ipados-26_2-portrait",
+      "state": "collapsed",
+      "status": "captured",
+      "checks": [
+        {
+          "selector": "#panel",
+          "expected": false,
+          "actual": false
+        }
+      ],
+      "metric": "captures/accordion/ipados-26_2-portrait/collapsed.json",
+      "screenshot": "captures/accordion/ipados-26_2-portrait/collapsed.png",
+      "at": "2026-12-11T12:20:30.020Z"
+    },
+    {
+      "page": "accordion",
+      "profile": "ipados-26_2-portrait",
+      "state": "expanded-again",
+      "status": "captured",
+      "checks": [
+        {
+          "selector": "#panel",
+          "expected": true,
+          "actual": true
+        }
+      ],
+      "metric": "captures/accordion/ipados-26_2-portrait/expanded-again.json",
+      "screenshot": "captures/accordion/ipados-26_2-portrait/expanded-again.png",
+      "at": "2026-12-11T12:20:32.096Z"
+    },
+    {
+      "page": "accordion",
+      "profile": "ipados-26_2-landscape",
+      "state": "expanded",
+      "status": "captured",
+      "checks": [
+        {
+          "selector": "#panel",
+          "expected": true,
+          "actual": true
+        }
+      ],
+      "metric": "captures/accordion/ipados-26_2-landscape/expanded.json",
+      "screenshot": "captures/accordion/ipados-26_2-landscape/expanded.png",
+      "at": "2026-12-11T12:20:38.901Z"
+    },
+    {
+      "page": "accordion",
+      "profile": "ipados-26_2-landscape",
+      "state": "collapsed",
+      "status": "captured",
+      "checks": [
+        {
+          "selector": "#panel",
+          "expected": false,
+          "actual": false
+        }
+      ],
+      "metric": "captures/accordion/ipados-26_2-landscape/collapsed.json",
+      "screenshot": "captures/accordion/ipados-26_2-landscape/collapsed.png",
+      "at": "2026-12-11T12:20:41.070Z"
+    },
+    {
+      "page": "accordion",
+      "profile": "ipados-26_2-landscape",
+      "state": "expanded-again",
+      "status": "captured",
+      "checks": [
+        {
+          "selector": "#panel",
+          "expected": true,
+          "actual": true
+        }
+      ],
+      "metric": "captures/accordion/ipados-26_2-landscape/expanded-again.json",
+      "screenshot": "captures/accordion/ipados-26_2-landscape/expanded-again.png",
+      "at": "2026-12-11T12:20:43.308Z"
+    }
+  ],
+  "interpretation": "Captured/executed is not a visual pass."
+}

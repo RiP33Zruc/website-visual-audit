@@ -1,0 +1,26 @@
+[
+  {
+    "page": "dialog",
+    "profile": "ipados-26_2-portrait",
+    "orientation": "PORTRAIT",
+    "status": "captured-needs-visual-review"
+  },
+  {
+    "page": "dialog",
+    "profile": "ipados-26_2-landscape",
+    "orientation": "LANDSCAPE",
+    "status": "captured-needs-visual-review"
+  },
+  {
+    "page": "accordion",
+    "profile": "ipados-26_2-portrait",
+    "orientation": "PORTRAIT",
+    "status": "captured-needs-visual-review"
+  },
+  {
+    "page": "accordion",
+    "profile": "ipados-26_2-landscape",
+    "orientation": "LANDSCAPE",
+    "status": "captured-needs-visual-review"
+  }
+]

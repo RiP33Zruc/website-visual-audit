@@ -1,0 +1,1368 @@
+{
+  "devices": {
+    "com.apple.CoreSimulator.SimRuntime.xrOS-2-3": [
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/B7DA0021-9CF6-4FB7-9E80-B8F2E3052B59/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/B7DA0021-9CF6-4FB7-9E80-B8F2E3052B59",
+        "udid": "B7DA0021-9CF6-4FB7-9E80-B8F2E3052B59",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-Vision-Pro",
+        "state": "Shutdown",
+        "name": "Apple Vision Pro"
+      }
+    ],
+    "com.apple.CoreSimulator.SimRuntime.iOS-18-5": [
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/159E10C2-4335-4C2A-8EC6-2F0DE672A59D/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/159E10C2-4335-4C2A-8EC6-2F0DE672A59D",
+        "udid": "159E10C2-4335-4C2A-8EC6-2F0DE672A59D",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-16-Pro",
+        "state": "Shutdown",
+        "name": "iPhone 16 Pro"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/D422A976-CF58-4921-8A62-A1215DEF4057/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/D422A976-CF58-4921-8A62-A1215DEF4057",
+        "udid": "D422A976-CF58-4921-8A62-A1215DEF4057",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-16-Pro-Max",
+        "state": "Shutdown",
+        "name": "iPhone 16 Pro Max"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/474B4E9D-B825-4F2A-8EAA-E6C228085F54/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/474B4E9D-B825-4F2A-8EAA-E6C228085F54",
+        "udid": "474B4E9D-B825-4F2A-8EAA-E6C228085F54",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-16e",
+        "state": "Shutdown",
+        "name": "iPhone 16e"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/C3E4CD78-C7F2-4735-B598-5748956C1BC7/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/C3E4CD78-C7F2-4735-B598-5748956C1BC7",
+        "udid": "C3E4CD78-C7F2-4735-B598-5748956C1BC7",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-16",
+        "state": "Shutdown",
+        "name": "iPhone 16"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/54FB06C3-35ED-492D-9577-9A599FAB122C/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/54FB06C3-35ED-492D-9577-9A599FAB122C",
+        "udid": "54FB06C3-35ED-492D-9577-9A599FAB122C",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-16-Plus",
+        "state": "Shutdown",
+        "name": "iPhone 16 Plus"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/D6091ECB-FA9B-4802-BF7C-2DC63444B35C/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/D6091ECB-FA9B-4802-BF7C-2DC63444B35C",
+        "udid": "D6091ECB-FA9B-4802-BF7C-2DC63444B35C",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-SE-3rd-generation",
+        "state": "Shutdown",
+        "name": "iPhone SE (3rd generation)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/26FEA5E7-1CC2-476A-B21B-25EA77888A99/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/26FEA5E7-1CC2-476A-B21B-25EA77888A99",
+        "udid": "26FEA5E7-1CC2-476A-B21B-25EA77888A99",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Pro-11-inch-M4-8GB",
+        "state": "Shutdown",
+        "name": "iPad Pro 11-inch (M4)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/8C41B5D6-9C62-4D10-9936-82428A4C4416/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/8C41B5D6-9C62-4D10-9936-82428A4C4416",
+        "udid": "8C41B5D6-9C62-4D10-9936-82428A4C4416",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Pro-13-inch-M4-8GB",
+        "state": "Shutdown",
+        "name": "iPad Pro 13-inch (M4)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/4097ABDF-FB01-4990-AC56-FC9749B8E892/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/4097ABDF-FB01-4990-AC56-FC9749B8E892",
+        "udid": "4097ABDF-FB01-4990-AC56-FC9749B8E892",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-A16",
+        "state": "Shutdown",
+        "name": "iPad (A16)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/08748C3F-91FD-4C04-9343-BACA735C2F9C/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/08748C3F-91FD-4C04-9343-BACA735C2F9C",
+        "udid": "08748C3F-91FD-4C04-9343-BACA735C2F9C",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Air-11-inch-M3",
+        "state": "Shutdown",
+        "name": "iPad Air 11-inch (M3)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/253AB357-845E-448D-B2DE-6CCC28375013/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/253AB357-845E-448D-B2DE-6CCC28375013",
+        "udid": "253AB357-845E-448D-B2DE-6CCC28375013",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Air-11-inch-M2",
+        "state": "Shutdown",
+        "name": "iPad Air 11-inch (M2)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/627207BE-9E13-4EB9-8ADC-275743804EDD/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/627207BE-9E13-4EB9-8ADC-275743804EDD",
+        "udid": "627207BE-9E13-4EB9-8ADC-275743804EDD",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Air-13-inch-M2",
+        "state": "Shutdown",
+        "name": "iPad Air 13-inch (M2)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/4F271752-F9CC-4644-BF19-A6128B5A31E8/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/4F271752-F9CC-4644-BF19-A6128B5A31E8",
+        "udid": "4F271752-F9CC-4644-BF19-A6128B5A31E8",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-mini-A17-Pro",
+        "state": "Shutdown",
+        "name": "iPad mini (A17 Pro)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/373E1C1C-8B7E-4BD7-97F5-EA0A7B9048EC/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/373E1C1C-8B7E-4BD7-97F5-EA0A7B9048EC",
+        "udid": "373E1C1C-8B7E-4BD7-97F5-EA0A7B9048EC",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Air-13-inch-M3",
+        "state": "Shutdown",
+        "name": "iPad Air 13-inch (M3)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/7A43189F-9123-472A-A015-003696E216B7/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/7A43189F-9123-472A-A015-003696E216B7",
+        "udid": "7A43189F-9123-472A-A015-003696E216B7",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-10th-generation",
+        "state": "Shutdown",
+        "name": "iPad (10th generation)"
+      }
+    ],
+    "com.apple.CoreSimulator.SimRuntime.watchOS-11-5": [
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/E28C21B7-057E-4A15-AE6A-1FED5DE9F643/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/E28C21B7-057E-4A15-AE6A-1FED5DE9F643",
+        "udid": "E28C21B7-057E-4A15-AE6A-1FED5DE9F643",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Series-10-46mm",
+        "state": "Shutdown",
+        "name": "Apple Watch Series 10 (46mm)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/882D2156-BD9D-43BD-96FD-686C639F4701/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/882D2156-BD9D-43BD-96FD-686C639F4701",
+        "udid": "882D2156-BD9D-43BD-96FD-686C639F4701",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Series-10-42mm",
+        "state": "Shutdown",
+        "name": "Apple Watch Series 10 (42mm)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/0F9B484A-7861-46F6-B71E-0FEC6191B63D/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/0F9B484A-7861-46F6-B71E-0FEC6191B63D",
+        "udid": "0F9B484A-7861-46F6-B71E-0FEC6191B63D",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Ultra-2-49mm",
+        "state": "Shutdown",
+        "name": "Apple Watch Ultra 2 (49mm)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/DFB7A690-AE4E-4F6B-A9FE-40D4AE7E042C/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/DFB7A690-AE4E-4F6B-A9FE-40D4AE7E042C",
+        "udid": "DFB7A690-AE4E-4F6B-A9FE-40D4AE7E042C",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-Watch-SE-44mm-2nd-generation",
+        "state": "Shutdown",
+        "name": "Apple Watch SE (44mm) (2nd generation)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/3E472FA7-EC43-471E-BBB6-68D079B024D7/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/3E472FA7-EC43-471E-BBB6-68D079B024D7",
+        "udid": "3E472FA7-EC43-471E-BBB6-68D079B024D7",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-Watch-SE-40mm-2nd-generation",
+        "state": "Shutdown",
+        "name": "Apple Watch SE (40mm) (2nd generation)"
+      }
+    ],
+    "com.apple.CoreSimulator.SimRuntime.iOS-18-6": [
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/F8FF81EE-FF5B-4F64-8A35-22F7F7C31D53/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/F8FF81EE-FF5B-4F64-8A35-22F7F7C31D53",
+        "udid": "F8FF81EE-FF5B-4F64-8A35-22F7F7C31D53",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-16-Pro",
+        "state": "Shutdown",
+        "name": "iPhone 16 Pro"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/A7AB4409-55CB-4E9B-BC45-6AB02E5A03B6/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/A7AB4409-55CB-4E9B-BC45-6AB02E5A03B6",
+        "udid": "A7AB4409-55CB-4E9B-BC45-6AB02E5A03B6",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-16-Pro-Max",
+        "state": "Shutdown",
+        "name": "iPhone 16 Pro Max"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/246A9380-E96B-4C8F-94EC-119AAD1AD9AC/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/246A9380-E96B-4C8F-94EC-119AAD1AD9AC",
+        "udid": "246A9380-E96B-4C8F-94EC-119AAD1AD9AC",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-16e",
+        "state": "Shutdown",
+        "name": "iPhone 16e"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/C6BE2003-0977-40FD-B43D-2AACC568C81D/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/C6BE2003-0977-40FD-B43D-2AACC568C81D",
+        "udid": "C6BE2003-0977-40FD-B43D-2AACC568C81D",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-16",
+        "state": "Shutdown",
+        "name": "iPhone 16"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/F3485C1D-4D1A-4AAE-915B-3E6580E49CF7/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/F3485C1D-4D1A-4AAE-915B-3E6580E49CF7",
+        "udid": "F3485C1D-4D1A-4AAE-915B-3E6580E49CF7",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-16-Plus",
+        "state": "Shutdown",
+        "name": "iPhone 16 Plus"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/0EE69771-FF5C-48E7-AD44-E7E0B090FEA3/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/0EE69771-FF5C-48E7-AD44-E7E0B090FEA3",
+        "udid": "0EE69771-FF5C-48E7-AD44-E7E0B090FEA3",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-SE-3rd-generation",
+        "state": "Shutdown",
+        "name": "iPhone SE (3rd generation)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/4A495EA6-7857-4843-81EE-9B53F0B1FE8F/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/4A495EA6-7857-4843-81EE-9B53F0B1FE8F",
+        "udid": "4A495EA6-7857-4843-81EE-9B53F0B1FE8F",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Pro-11-inch-M4-8GB",
+        "state": "Shutdown",
+        "name": "iPad Pro 11-inch (M4)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/DE640464-F692-473C-BD73-E100734F437E/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/DE640464-F692-473C-BD73-E100734F437E",
+        "udid": "DE640464-F692-473C-BD73-E100734F437E",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Pro-13-inch-M4-8GB",
+        "state": "Shutdown",
+        "name": "iPad Pro 13-inch (M4)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/E56D0A35-64E0-45F9-AFC4-FBA9839BB557/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/E56D0A35-64E0-45F9-AFC4-FBA9839BB557",
+        "udid": "E56D0A35-64E0-45F9-AFC4-FBA9839BB557",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-A16",
+        "state": "Shutdown",
+        "name": "iPad (A16)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/6D834380-6CB9-4F3B-B539-D3D83CB313E1/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/6D834380-6CB9-4F3B-B539-D3D83CB313E1",
+        "udid": "6D834380-6CB9-4F3B-B539-D3D83CB313E1",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Air-13-inch-M3",
+        "state": "Shutdown",
+        "name": "iPad Air 13-inch (M3)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/2DD8132A-E671-4767-B2FB-C2AD799B2523/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/2DD8132A-E671-4767-B2FB-C2AD799B2523",
+        "udid": "2DD8132A-E671-4767-B2FB-C2AD799B2523",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Air-11-inch-M3",
+        "state": "Shutdown",
+        "name": "iPad Air 11-inch (M3)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/BF8D8902-791C-46D2-B5F1-A22C79C6D35F/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/BF8D8902-791C-46D2-B5F1-A22C79C6D35F",
+        "udid": "BF8D8902-791C-46D2-B5F1-A22C79C6D35F",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Air-11-inch-M2",
+        "state": "Shutdown",
+        "name": "iPad Air 11-inch (M2)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/B9FB92CC-B713-404C-A459-C3C0D2FB4F5F/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/B9FB92CC-B713-404C-A459-C3C0D2FB4F5F",
+        "udid": "B9FB92CC-B713-404C-A459-C3C0D2FB4F5F",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Air-13-inch-M2",
+        "state": "Shutdown",
+        "name": "iPad Air 13-inch (M2)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/56CD8F79-965C-48AB-8CF4-4F8975181CC1/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/56CD8F79-965C-48AB-8CF4-4F8975181CC1",
+        "udid": "56CD8F79-965C-48AB-8CF4-4F8975181CC1",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-mini-A17-Pro",
+        "state": "Shutdown",
+        "name": "iPad mini (A17 Pro)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/6821F048-A2CE-4BBB-9435-38DC99AF009D/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/6821F048-A2CE-4BBB-9435-38DC99AF009D",
+        "udid": "6821F048-A2CE-4BBB-9435-38DC99AF009D",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-10th-generation",
+        "state": "Shutdown",
+        "name": "iPad (10th generation)"
+      }
+    ],
+    "com.apple.CoreSimulator.SimRuntime.xrOS-2-4": [
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/BDE33064-A24E-4158-98DA-46C89740141A/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/BDE33064-A24E-4158-98DA-46C89740141A",
+        "udid": "BDE33064-A24E-4158-98DA-46C89740141A",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-Vision-Pro",
+        "state": "Shutdown",
+        "name": "Apple Vision Pro"
+      }
+    ],
+    "com.apple.CoreSimulator.SimRuntime.tvOS-26-1": [
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/7C62AC08-FBB1-4C19-A848-A27AB688F4D1/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/7C62AC08-FBB1-4C19-A848-A27AB688F4D1",
+        "udid": "7C62AC08-FBB1-4C19-A848-A27AB688F4D1",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-TV-4K-3rd-generation-4K",
+        "state": "Shutdown",
+        "name": "Apple TV 4K (3rd generation)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/802FFB67-2B26-443D-A29D-EE41BB989478/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/802FFB67-2B26-443D-A29D-EE41BB989478",
+        "udid": "802FFB67-2B26-443D-A29D-EE41BB989478",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-TV-4K-3rd-generation-1080p",
+        "state": "Shutdown",
+        "name": "Apple TV 4K (3rd generation) (at 1080p)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/12261D31-8172-49F4-9C91-398297B79365/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/12261D31-8172-49F4-9C91-398297B79365",
+        "udid": "12261D31-8172-49F4-9C91-398297B79365",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-TV-1080p",
+        "state": "Shutdown",
+        "name": "Apple TV"
+      }
+    ],
+    "com.apple.CoreSimulator.SimRuntime.watchOS-26-2": [
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/00E601A2-DEE6-43B1-A20F-B94670F3B116/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/00E601A2-DEE6-43B1-A20F-B94670F3B116",
+        "udid": "00E601A2-DEE6-43B1-A20F-B94670F3B116",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Series-11-46mm",
+        "state": "Shutdown",
+        "name": "Apple Watch Series 11 (46mm)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/1B3CDDB0-3846-4485-A8CE-7A1BD4C87E4B/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/1B3CDDB0-3846-4485-A8CE-7A1BD4C87E4B",
+        "udid": "1B3CDDB0-3846-4485-A8CE-7A1BD4C87E4B",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Series-11-42mm",
+        "state": "Shutdown",
+        "name": "Apple Watch Series 11 (42mm)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/9E1E4EDA-0BC7-4729-93A6-0D5262939B54/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/9E1E4EDA-0BC7-4729-93A6-0D5262939B54",
+        "udid": "9E1E4EDA-0BC7-4729-93A6-0D5262939B54",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Series-10-46mm",
+        "state": "Shutdown",
+        "name": "Apple Watch Series 10 (46mm)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/790A4094-5897-4455-AB7B-3A4B437DC5C4/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/790A4094-5897-4455-AB7B-3A4B437DC5C4",
+        "udid": "790A4094-5897-4455-AB7B-3A4B437DC5C4",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Series-10-42mm",
+        "state": "Shutdown",
+        "name": "Apple Watch Series 10 (42mm)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/3CAD6D31-075F-41BB-841D-6C410958F02B/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/3CAD6D31-075F-41BB-841D-6C410958F02B",
+        "udid": "3CAD6D31-075F-41BB-841D-6C410958F02B",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Ultra-3-49mm",
+        "state": "Shutdown",
+        "name": "Apple Watch Ultra 3 (49mm)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/EE5A9734-EA8C-449E-B8A4-AE98C5056118/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/EE5A9734-EA8C-449E-B8A4-AE98C5056118",
+        "udid": "EE5A9734-EA8C-449E-B8A4-AE98C5056118",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Ultra-2-49mm",
+        "state": "Shutdown",
+        "name": "Apple Watch Ultra 2 (49mm)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/7CF51E24-2969-4EEB-83F6-513521B70322/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/7CF51E24-2969-4EEB-83F6-513521B70322",
+        "udid": "7CF51E24-2969-4EEB-83F6-513521B70322",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-Watch-SE-3-44mm",
+        "state": "Shutdown",
+        "name": "Apple Watch SE 3 (44mm)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/B58D8BCB-B0FB-4017-BF86-D5D225F1AA29/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/B58D8BCB-B0FB-4017-BF86-D5D225F1AA29",
+        "udid": "B58D8BCB-B0FB-4017-BF86-D5D225F1AA29",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-Watch-SE-3-40mm",
+        "state": "Shutdown",
+        "name": "Apple Watch SE 3 (40mm)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/84E735FE-062F-4133-802B-2C0FAE316DD5/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/84E735FE-062F-4133-802B-2C0FAE316DD5",
+        "udid": "84E735FE-062F-4133-802B-2C0FAE316DD5",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-Watch-SE-44mm-2nd-generation",
+        "state": "Shutdown",
+        "name": "Apple Watch SE (44mm) (2nd generation)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/2BD7B13E-3225-4ADD-9810-D3FA555B8978/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/2BD7B13E-3225-4ADD-9810-D3FA555B8978",
+        "udid": "2BD7B13E-3225-4ADD-9810-D3FA555B8978",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-Watch-SE-40mm-2nd-generation",
+        "state": "Shutdown",
+        "name": "Apple Watch SE (40mm) (2nd generation)"
+      }
+    ],
+    "com.apple.CoreSimulator.SimRuntime.xrOS-2-5": [
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/2114E2A8-8D21-4816-B6B6-24E43860C553/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/2114E2A8-8D21-4816-B6B6-24E43860C553",
+        "udid": "2114E2A8-8D21-4816-B6B6-24E43860C553",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-Vision-Pro",
+        "state": "Shutdown",
+        "name": "Apple Vision Pro"
+      }
+    ],
+    "com.apple.CoreSimulator.SimRuntime.tvOS-26-2": [
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/9B860B66-CA07-4B6F-B5EF-36BB37BCBA69/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/9B860B66-CA07-4B6F-B5EF-36BB37BCBA69",
+        "udid": "9B860B66-CA07-4B6F-B5EF-36BB37BCBA69",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-TV-4K-3rd-generation-4K",
+        "state": "Shutdown",
+        "name": "Apple TV 4K (3rd generation)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/5DB17DEA-26C9-4759-9225-3931E9626E5C/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/5DB17DEA-26C9-4759-9225-3931E9626E5C",
+        "udid": "5DB17DEA-26C9-4759-9225-3931E9626E5C",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-TV-4K-3rd-generation-1080p",
+        "state": "Shutdown",
+        "name": "Apple TV 4K (3rd generation) (at 1080p)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/0BCA2641-158B-4A3E-9C08-F620582F24C5/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/0BCA2641-158B-4A3E-9C08-F620582F24C5",
+        "udid": "0BCA2641-158B-4A3E-9C08-F620582F24C5",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-TV-1080p",
+        "state": "Shutdown",
+        "name": "Apple TV"
+      }
+    ],
+    "com.apple.CoreSimulator.SimRuntime.iOS-26-0": [
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/EB7C7654-52AA-4EC6-81C8-88AC08DCBAE4/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/EB7C7654-52AA-4EC6-81C8-88AC08DCBAE4",
+        "udid": "EB7C7654-52AA-4EC6-81C8-88AC08DCBAE4",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-17-Pro",
+        "state": "Shutdown",
+        "name": "iPhone 17 Pro"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/CFC6003B-660D-45EA-A3FB-C3E1E838CA6E/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/CFC6003B-660D-45EA-A3FB-C3E1E838CA6E",
+        "udid": "CFC6003B-660D-45EA-A3FB-C3E1E838CA6E",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-17-Pro-Max",
+        "state": "Shutdown",
+        "name": "iPhone 17 Pro Max"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/71456C14-28F7-4839-BBC9-C703F7CAD37A/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/71456C14-28F7-4839-BBC9-C703F7CAD37A",
+        "udid": "71456C14-28F7-4839-BBC9-C703F7CAD37A",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-Air",
+        "state": "Shutdown",
+        "name": "iPhone Air"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/3929D903-E233-4986-BF2D-00B6E6B9D73E/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/3929D903-E233-4986-BF2D-00B6E6B9D73E",
+        "udid": "3929D903-E233-4986-BF2D-00B6E6B9D73E",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-17",
+        "state": "Shutdown",
+        "name": "iPhone 17"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/44C42AE9-39DF-470C-A68C-D703EB2DD185/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/44C42AE9-39DF-470C-A68C-D703EB2DD185",
+        "udid": "44C42AE9-39DF-470C-A68C-D703EB2DD185",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-16-Pro",
+        "state": "Shutdown",
+        "name": "iPhone 16 Pro"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/C66C8CCD-2B95-44DC-B727-8AD5EADA699A/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/C66C8CCD-2B95-44DC-B727-8AD5EADA699A",
+        "udid": "C66C8CCD-2B95-44DC-B727-8AD5EADA699A",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-16-Pro-Max",
+        "state": "Shutdown",
+        "name": "iPhone 16 Pro Max"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/AE7D8A06-E1D8-4DA5-AF49-EE625A4A7FBB/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/AE7D8A06-E1D8-4DA5-AF49-EE625A4A7FBB",
+        "udid": "AE7D8A06-E1D8-4DA5-AF49-EE625A4A7FBB",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-16e",
+        "state": "Shutdown",
+        "name": "iPhone 16e"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/F9CB56FF-A46D-49C3-ACFF-B2B163E04D1E/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/F9CB56FF-A46D-49C3-ACFF-B2B163E04D1E",
+        "udid": "F9CB56FF-A46D-49C3-ACFF-B2B163E04D1E",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-16",
+        "state": "Shutdown",
+        "name": "iPhone 16"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/2C82DAD9-30CE-44C6-B5FF-4235D6CF6BF3/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/2C82DAD9-30CE-44C6-B5FF-4235D6CF6BF3",
+        "udid": "2C82DAD9-30CE-44C6-B5FF-4235D6CF6BF3",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-16-Plus",
+        "state": "Shutdown",
+        "name": "iPhone 16 Plus"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/D5154480-A1CA-4A24-A9F7-71172F292EED/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/D5154480-A1CA-4A24-A9F7-71172F292EED",
+        "udid": "D5154480-A1CA-4A24-A9F7-71172F292EED",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-SE-3rd-generation",
+        "state": "Shutdown",
+        "name": "iPhone SE (3rd generation)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/9B9C5F51-C586-4292-83B5-812A83290765/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/9B9C5F51-C586-4292-83B5-812A83290765",
+        "udid": "9B9C5F51-C586-4292-83B5-812A83290765",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Pro-13-inch-M5-12GB",
+        "state": "Shutdown",
+        "name": "iPad Pro 13-inch (M5)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/9E64FD51-32C3-4A18-AEF7-911E04674B84/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/9E64FD51-32C3-4A18-AEF7-911E04674B84",
+        "udid": "9E64FD51-32C3-4A18-AEF7-911E04674B84",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Pro-11-inch-M5-12GB",
+        "state": "Shutdown",
+        "name": "iPad Pro 11-inch (M5)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/FA95DE3B-DE4A-46B9-BC19-A01EE39DF34F/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/FA95DE3B-DE4A-46B9-BC19-A01EE39DF34F",
+        "udid": "FA95DE3B-DE4A-46B9-BC19-A01EE39DF34F",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Pro-11-inch-M4-8GB",
+        "state": "Shutdown",
+        "name": "iPad Pro 11-inch (M4)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/28411734-5B85-486A-8F0A-069C6F3B5653/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/28411734-5B85-486A-8F0A-069C6F3B5653",
+        "udid": "28411734-5B85-486A-8F0A-069C6F3B5653",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Pro-13-inch-M4-8GB",
+        "state": "Shutdown",
+        "name": "iPad Pro 13-inch (M4)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/95A7C3DC-35DD-4611-9C9B-96C1FF5425B7/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/95A7C3DC-35DD-4611-9C9B-96C1FF5425B7",
+        "udid": "95A7C3DC-35DD-4611-9C9B-96C1FF5425B7",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-mini-A17-Pro",
+        "state": "Shutdown",
+        "name": "iPad mini (A17 Pro)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/0917BAA8-93C8-40BA-98A4-D19C74F5072A/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/0917BAA8-93C8-40BA-98A4-D19C74F5072A",
+        "udid": "0917BAA8-93C8-40BA-98A4-D19C74F5072A",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-A16",
+        "state": "Shutdown",
+        "name": "iPad (A16)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/BAA8CCC1-1312-4B88-925C-7876C272E18E/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/BAA8CCC1-1312-4B88-925C-7876C272E18E",
+        "udid": "BAA8CCC1-1312-4B88-925C-7876C272E18E",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Air-13-inch-M3",
+        "state": "Shutdown",
+        "name": "iPad Air 13-inch (M3)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/F407D60D-55E0-467C-B44E-DF2837BC395B/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/F407D60D-55E0-467C-B44E-DF2837BC395B",
+        "udid": "F407D60D-55E0-467C-B44E-DF2837BC395B",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Air-11-inch-M3",
+        "state": "Shutdown",
+        "name": "iPad Air 11-inch (M3)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/D2222564-9245-4729-B0B4-357F03E0F709/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/D2222564-9245-4729-B0B4-357F03E0F709",
+        "udid": "D2222564-9245-4729-B0B4-357F03E0F709",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Air-11-inch-M2",
+        "state": "Shutdown",
+        "name": "iPad Air 11-inch (M2)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/2872F176-15FD-41A3-A1E9-F3F84BDBA0BE/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/2872F176-15FD-41A3-A1E9-F3F84BDBA0BE",
+        "udid": "2872F176-15FD-41A3-A1E9-F3F84BDBA0BE",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Air-13-inch-M2",
+        "state": "Shutdown",
+        "name": "iPad Air 13-inch (M2)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/5BFE1AFF-75BB-4914-BD3F-0C24BE9C7FC0/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/5BFE1AFF-75BB-4914-BD3F-0C24BE9C7FC0",
+        "udid": "5BFE1AFF-75BB-4914-BD3F-0C24BE9C7FC0",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-10th-generation",
+        "state": "Shutdown",
+        "name": "iPad (10th generation)"
+      }
+    ],
+    "com.apple.CoreSimulator.SimRuntime.xrOS-26-1": [
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/B3C83FA9-D625-474D-9AB1-72E15CF93BCC/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/B3C83FA9-D625-474D-9AB1-72E15CF93BCC",
+        "udid": "B3C83FA9-D625-474D-9AB1-72E15CF93BCC",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-Vision-Pro-4K",
+        "state": "Shutdown",
+        "name": "Apple Vision Pro"
+      }
+    ],
+    "com.apple.CoreSimulator.SimRuntime.iOS-26-1": [
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/AFAE2102-DE75-4937-A96E-1FA3FA34A454/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/AFAE2102-DE75-4937-A96E-1FA3FA34A454",
+        "udid": "AFAE2102-DE75-4937-A96E-1FA3FA34A454",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-17-Pro",
+        "state": "Shutdown",
+        "name": "iPhone 17 Pro"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/F3C03A9A-A64F-4918-A7AA-B589E5C481D8/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/F3C03A9A-A64F-4918-A7AA-B589E5C481D8",
+        "udid": "F3C03A9A-A64F-4918-A7AA-B589E5C481D8",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-17-Pro-Max",
+        "state": "Shutdown",
+        "name": "iPhone 17 Pro Max"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/E6AB0E55-C81B-44B8-95AB-4B3F38D6D39F/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/E6AB0E55-C81B-44B8-95AB-4B3F38D6D39F",
+        "udid": "E6AB0E55-C81B-44B8-95AB-4B3F38D6D39F",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-Air",
+        "state": "Shutdown",
+        "name": "iPhone Air"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/3B3D8E8C-F28D-4B34-A94D-9294AB890383/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/3B3D8E8C-F28D-4B34-A94D-9294AB890383",
+        "udid": "3B3D8E8C-F28D-4B34-A94D-9294AB890383",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-17",
+        "state": "Shutdown",
+        "name": "iPhone 17"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/2913B69C-877A-4599-AABB-C66AB0F3A878/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/2913B69C-877A-4599-AABB-C66AB0F3A878",
+        "udid": "2913B69C-877A-4599-AABB-C66AB0F3A878",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-16-Pro",
+        "state": "Shutdown",
+        "name": "iPhone 16 Pro"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/52E47D19-BC3A-4242-AF1E-B14379FE4BE6/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/52E47D19-BC3A-4242-AF1E-B14379FE4BE6",
+        "udid": "52E47D19-BC3A-4242-AF1E-B14379FE4BE6",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-16-Pro-Max",
+        "state": "Shutdown",
+        "name": "iPhone 16 Pro Max"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/1FF439EF-CB35-43F4-A4AE-95A67335FD79/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/1FF439EF-CB35-43F4-A4AE-95A67335FD79",
+        "udid": "1FF439EF-CB35-43F4-A4AE-95A67335FD79",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-16e",
+        "state": "Shutdown",
+        "name": "iPhone 16e"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/71D5F11A-E661-4FC3-9B27-500DBA659164/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/71D5F11A-E661-4FC3-9B27-500DBA659164",
+        "udid": "71D5F11A-E661-4FC3-9B27-500DBA659164",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-16",
+        "state": "Shutdown",
+        "name": "iPhone 16"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/AB863537-221D-4FF9-ACD4-A5EC579124BE/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/AB863537-221D-4FF9-ACD4-A5EC579124BE",
+        "udid": "AB863537-221D-4FF9-ACD4-A5EC579124BE",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-16-Plus",
+        "state": "Shutdown",
+        "name": "iPhone 16 Plus"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/E6A2D873-8092-4322-9791-6E3BCA8D5145/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/E6A2D873-8092-4322-9791-6E3BCA8D5145",
+        "udid": "E6A2D873-8092-4322-9791-6E3BCA8D5145",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-SE-3rd-generation",
+        "state": "Shutdown",
+        "name": "iPhone SE (3rd generation)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/BA599E31-4864-4094-B327-B67BC1AC9E68/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/BA599E31-4864-4094-B327-B67BC1AC9E68",
+        "udid": "BA599E31-4864-4094-B327-B67BC1AC9E68",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Pro-13-inch-M5-12GB",
+        "state": "Shutdown",
+        "name": "iPad Pro 13-inch (M5)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/80F88EF4-2A1E-4D7F-9FD4-B181A88C8D66/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/80F88EF4-2A1E-4D7F-9FD4-B181A88C8D66",
+        "udid": "80F88EF4-2A1E-4D7F-9FD4-B181A88C8D66",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Pro-11-inch-M5-12GB",
+        "state": "Shutdown",
+        "name": "iPad Pro 11-inch (M5)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/6771E30C-06C0-4FF9-A9CD-AAE16DB4117D/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/6771E30C-06C0-4FF9-A9CD-AAE16DB4117D",
+        "udid": "6771E30C-06C0-4FF9-A9CD-AAE16DB4117D",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Pro-11-inch-M4-8GB",
+        "state": "Shutdown",
+        "name": "iPad Pro 11-inch (M4)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/7DAED41B-8A48-4FBB-BBAA-157FF0A2CD09/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/7DAED41B-8A48-4FBB-BBAA-157FF0A2CD09",
+        "udid": "7DAED41B-8A48-4FBB-BBAA-157FF0A2CD09",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Pro-13-inch-M4-8GB",
+        "state": "Shutdown",
+        "name": "iPad Pro 13-inch (M4)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/8FE277A5-0501-4854-909F-88BAD8E4C253/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/8FE277A5-0501-4854-909F-88BAD8E4C253",
+        "udid": "8FE277A5-0501-4854-909F-88BAD8E4C253",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-mini-A17-Pro",
+        "state": "Shutdown",
+        "name": "iPad mini (A17 Pro)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/8F7D5A62-337B-4BA2-9D5D-0229507BC78D/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/8F7D5A62-337B-4BA2-9D5D-0229507BC78D",
+        "udid": "8F7D5A62-337B-4BA2-9D5D-0229507BC78D",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-A16",
+        "state": "Shutdown",
+        "name": "iPad (A16)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/EFFABC36-9C56-42E7-8A83-728896E61EA7/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/EFFABC36-9C56-42E7-8A83-728896E61EA7",
+        "udid": "EFFABC36-9C56-42E7-8A83-728896E61EA7",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Air-13-inch-M3",
+        "state": "Shutdown",
+        "name": "iPad Air 13-inch (M3)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/C4AC0F1E-93DD-445B-8550-3A00EC95CB58/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/C4AC0F1E-93DD-445B-8550-3A00EC95CB58",
+        "udid": "C4AC0F1E-93DD-445B-8550-3A00EC95CB58",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Air-11-inch-M3",
+        "state": "Shutdown",
+        "name": "iPad Air 11-inch (M3)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/C84A1EF1-6518-4F45-ACDD-CF0ACBE1450C/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/C84A1EF1-6518-4F45-ACDD-CF0ACBE1450C",
+        "udid": "C84A1EF1-6518-4F45-ACDD-CF0ACBE1450C",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Air-11-inch-M2",
+        "state": "Shutdown",
+        "name": "iPad Air 11-inch (M2)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/0A56CEA0-F2AA-44AA-89A1-32F6F7A91D82/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/0A56CEA0-F2AA-44AA-89A1-32F6F7A91D82",
+        "udid": "0A56CEA0-F2AA-44AA-89A1-32F6F7A91D82",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Air-13-inch-M2",
+        "state": "Shutdown",
+        "name": "iPad Air 13-inch (M2)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/D2EDA8E6-3240-42F4-856F-35805117D2E5/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/D2EDA8E6-3240-42F4-856F-35805117D2E5",
+        "udid": "D2EDA8E6-3240-42F4-856F-35805117D2E5",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-10th-generation",
+        "state": "Shutdown",
+        "name": "iPad (10th generation)"
+      }
+    ],
+    "com.apple.CoreSimulator.SimRuntime.watchOS-26-1": [
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/085B4DC2-86FB-4986-990E-0C0826BE726D/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/085B4DC2-86FB-4986-990E-0C0826BE726D",
+        "udid": "085B4DC2-86FB-4986-990E-0C0826BE726D",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Series-11-46mm",
+        "state": "Shutdown",
+        "name": "Apple Watch Series 11 (46mm)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/0A199A5A-48A2-445E-B499-E22C0FB043CA/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/0A199A5A-48A2-445E-B499-E22C0FB043CA",
+        "udid": "0A199A5A-48A2-445E-B499-E22C0FB043CA",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Series-11-42mm",
+        "state": "Shutdown",
+        "name": "Apple Watch Series 11 (42mm)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/2FC29C9C-0C3E-409A-85FF-F011F8B5054C/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/2FC29C9C-0C3E-409A-85FF-F011F8B5054C",
+        "udid": "2FC29C9C-0C3E-409A-85FF-F011F8B5054C",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Series-10-46mm",
+        "state": "Shutdown",
+        "name": "Apple Watch Series 10 (46mm)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/7756D10F-6ED2-4D05-B5C7-A28B9E71909B/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/7756D10F-6ED2-4D05-B5C7-A28B9E71909B",
+        "udid": "7756D10F-6ED2-4D05-B5C7-A28B9E71909B",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Series-10-42mm",
+        "state": "Shutdown",
+        "name": "Apple Watch Series 10 (42mm)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/64651E3E-B63A-4610-9130-AAA87B02AFEE/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/64651E3E-B63A-4610-9130-AAA87B02AFEE",
+        "udid": "64651E3E-B63A-4610-9130-AAA87B02AFEE",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Ultra-3-49mm",
+        "state": "Shutdown",
+        "name": "Apple Watch Ultra 3 (49mm)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/66944CE7-84AA-49E1-98DE-14706E4C71CD/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/66944CE7-84AA-49E1-98DE-14706E4C71CD",
+        "udid": "66944CE7-84AA-49E1-98DE-14706E4C71CD",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-Watch-Ultra-2-49mm",
+        "state": "Shutdown",
+        "name": "Apple Watch Ultra 2 (49mm)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/4494252F-0022-4B5D-B245-333A2B79564B/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/4494252F-0022-4B5D-B245-333A2B79564B",
+        "udid": "4494252F-0022-4B5D-B245-333A2B79564B",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-Watch-SE-3-44mm",
+        "state": "Shutdown",
+        "name": "Apple Watch SE 3 (44mm)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/E12D4F78-AA95-4B5F-919C-3D44CF2A47B0/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/E12D4F78-AA95-4B5F-919C-3D44CF2A47B0",
+        "udid": "E12D4F78-AA95-4B5F-919C-3D44CF2A47B0",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-Watch-SE-3-40mm",
+        "state": "Shutdown",
+        "name": "Apple Watch SE 3 (40mm)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/7B1DE8B3-DBCD-4619-9C70-6DBBE3D8EAAD/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/7B1DE8B3-DBCD-4619-9C70-6DBBE3D8EAAD",
+        "udid": "7B1DE8B3-DBCD-4619-9C70-6DBBE3D8EAAD",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-Watch-SE-44mm-2nd-generation",
+        "state": "Shutdown",
+        "name": "Apple Watch SE (44mm) (2nd generation)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/FD66177D-FAC2-4793-8B6B-020FB00CE4B1/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/FD66177D-FAC2-4793-8B6B-020FB00CE4B1",
+        "udid": "FD66177D-FAC2-4793-8B6B-020FB00CE4B1",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-Watch-SE-40mm-2nd-generation",
+        "state": "Shutdown",
+        "name": "Apple Watch SE (40mm) (2nd generation)"
+      }
+    ],
+    "com.apple.CoreSimulator.SimRuntime.tvOS-18-5": [
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/A862C86B-4429-47DF-AAAD-CBD4D0B290B3/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/A862C86B-4429-47DF-AAAD-CBD4D0B290B3",
+        "udid": "A862C86B-4429-47DF-AAAD-CBD4D0B290B3",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-TV-4K-3rd-generation-4K",
+        "state": "Shutdown",
+        "name": "Apple TV 4K (3rd generation)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/885ABE85-BF97-4803-ABE0-7AF31FA99E8A/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/885ABE85-BF97-4803-ABE0-7AF31FA99E8A",
+        "udid": "885ABE85-BF97-4803-ABE0-7AF31FA99E8A",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-TV-4K-3rd-generation-1080p",
+        "state": "Shutdown",
+        "name": "Apple TV 4K (3rd generation) (at 1080p)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/6CB74346-E9EA-4FD3-858D-CBF50D59E9E2/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/6CB74346-E9EA-4FD3-858D-CBF50D59E9E2",
+        "udid": "6CB74346-E9EA-4FD3-858D-CBF50D59E9E2",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-TV-1080p",
+        "state": "Shutdown",
+        "name": "Apple TV"
+      }
+    ],
+    "com.apple.CoreSimulator.SimRuntime.iOS-26-2": [
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/AD54B4A4-1DA5-4A6E-9046-C4506DFA7559/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/AD54B4A4-1DA5-4A6E-9046-C4506DFA7559",
+        "udid": "AD54B4A4-1DA5-4A6E-9046-C4506DFA7559",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-17-Pro",
+        "state": "Shutdown",
+        "name": "iPhone 17 Pro"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/6FD57681-7F37-4D5C-A775-3586DD2CBB88/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/6FD57681-7F37-4D5C-A775-3586DD2CBB88",
+        "udid": "6FD57681-7F37-4D5C-A775-3586DD2CBB88",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-17-Pro-Max",
+        "state": "Shutdown",
+        "name": "iPhone 17 Pro Max"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/8F2F5EEE-C549-47EC-9B47-E0BA40E1F6F8/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/8F2F5EEE-C549-47EC-9B47-E0BA40E1F6F8",
+        "udid": "8F2F5EEE-C549-47EC-9B47-E0BA40E1F6F8",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-Air",
+        "state": "Shutdown",
+        "name": "iPhone Air"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/2B2AB0C6-4DFA-4D1B-B93A-4C922F24AB2E/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/2B2AB0C6-4DFA-4D1B-B93A-4C922F24AB2E",
+        "udid": "2B2AB0C6-4DFA-4D1B-B93A-4C922F24AB2E",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-17",
+        "state": "Shutdown",
+        "name": "iPhone 17"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/4E659F3F-EEF9-4988-9BD5-ED9A1E34CEF5/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/4E659F3F-EEF9-4988-9BD5-ED9A1E34CEF5",
+        "udid": "4E659F3F-EEF9-4988-9BD5-ED9A1E34CEF5",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-16-Pro",
+        "state": "Shutdown",
+        "name": "iPhone 16 Pro"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/99B8FA4D-1C76-40D7-89AA-3B8097F281DE/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/99B8FA4D-1C76-40D7-89AA-3B8097F281DE",
+        "udid": "99B8FA4D-1C76-40D7-89AA-3B8097F281DE",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-16-Pro-Max",
+        "state": "Shutdown",
+        "name": "iPhone 16 Pro Max"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/ADADC7EF-CFC9-4333-8B2C-C71956DD34D7/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/ADADC7EF-CFC9-4333-8B2C-C71956DD34D7",
+        "udid": "ADADC7EF-CFC9-4333-8B2C-C71956DD34D7",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-16e",
+        "state": "Shutdown",
+        "name": "iPhone 16e"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/A69C04C1-0818-4121-A3FF-2C65BC099412/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/A69C04C1-0818-4121-A3FF-2C65BC099412",
+        "udid": "A69C04C1-0818-4121-A3FF-2C65BC099412",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-16",
+        "state": "Shutdown",
+        "name": "iPhone 16"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/7AABE748-0FE7-4B97-8E98-A3D1267E8075/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/7AABE748-0FE7-4B97-8E98-A3D1267E8075",
+        "udid": "7AABE748-0FE7-4B97-8E98-A3D1267E8075",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-16-Plus",
+        "state": "Shutdown",
+        "name": "iPhone 16 Plus"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/9D39DA08-3FFF-4766-BBDA-E978A907991C/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/9D39DA08-3FFF-4766-BBDA-E978A907991C",
+        "udid": "9D39DA08-3FFF-4766-BBDA-E978A907991C",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-SE-3rd-generation",
+        "state": "Shutdown",
+        "name": "iPhone SE (3rd generation)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/5E16571E-2A89-4AE3-B9BE-177879F4FA77/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/5E16571E-2A89-4AE3-B9BE-177879F4FA77",
+        "udid": "5E16571E-2A89-4AE3-B9BE-177879F4FA77",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Pro-13-inch-M5-12GB",
+        "state": "Shutdown",
+        "name": "iPad Pro 13-inch (M5)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/8A5E93B8-6F63-4BF3-9830-0AE3647E87D4/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/8A5E93B8-6F63-4BF3-9830-0AE3647E87D4",
+        "udid": "8A5E93B8-6F63-4BF3-9830-0AE3647E87D4",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Pro-11-inch-M5-12GB",
+        "state": "Shutdown",
+        "name": "iPad Pro 11-inch (M5)"
+      },
+      {
+        "lastBootedAt": "2026-12-11T12:12:16Z",
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/AF75C1E5-4725-4D76-B373-2DD54554D4D4/data",
+        "dataPathSize": 977825792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/AF75C1E5-4725-4D76-B373-2DD54554D4D4",
+        "udid": "AF75C1E5-4725-4D76-B373-2DD54554D4D4",
+        "isAvailable": true,
+        "logPathSize": 172032,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Pro-11-inch-M4-8GB",
+        "state": "Booted",
+        "name": "Audit-iPad-48780009058"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/0616536C-AD3B-4F8A-BC33-653D4AE148A1/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/0616536C-AD3B-4F8A-BC33-653D4AE148A1",
+        "udid": "0616536C-AD3B-4F8A-BC33-653D4AE148A1",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Pro-11-inch-M4-8GB",
+        "state": "Shutdown",
+        "name": "iPad Pro 11-inch (M4)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/9D391801-41F5-45F2-A4F4-61F445309470/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/9D391801-41F5-45F2-A4F4-61F445309470",
+        "udid": "9D391801-41F5-45F2-A4F4-61F445309470",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Pro-13-inch-M4-8GB",
+        "state": "Shutdown",
+        "name": "iPad Pro 13-inch (M4)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/9E0FDA0B-111E-4416-B7D5-56C7C221A81A/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/9E0FDA0B-111E-4416-B7D5-56C7C221A81A",
+        "udid": "9E0FDA0B-111E-4416-B7D5-56C7C221A81A",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-mini-A17-Pro",
+        "state": "Shutdown",
+        "name": "iPad mini (A17 Pro)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/5CD95C9E-8859-4059-8E4B-BB69D57F1E1A/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/5CD95C9E-8859-4059-8E4B-BB69D57F1E1A",
+        "udid": "5CD95C9E-8859-4059-8E4B-BB69D57F1E1A",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-A16",
+        "state": "Shutdown",
+        "name": "iPad (A16)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/DAE206A0-DA16-490C-9CC1-86C0D8D88DB9/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/DAE206A0-DA16-490C-9CC1-86C0D8D88DB9",
+        "udid": "DAE206A0-DA16-490C-9CC1-86C0D8D88DB9",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Air-13-inch-M3",
+        "state": "Shutdown",
+        "name": "iPad Air 13-inch (M3)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/4BF79C31-0AE0-4F76-B4EB-B72F4476BB54/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/4BF79C31-0AE0-4F76-B4EB-B72F4476BB54",
+        "udid": "4BF79C31-0AE0-4F76-B4EB-B72F4476BB54",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Air-11-inch-M3",
+        "state": "Shutdown",
+        "name": "iPad Air 11-inch (M3)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/FC337F07-A00E-4473-9D0F-7E577BFE369C/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/FC337F07-A00E-4473-9D0F-7E577BFE369C",
+        "udid": "FC337F07-A00E-4473-9D0F-7E577BFE369C",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Air-11-inch-M2",
+        "state": "Shutdown",
+        "name": "iPad Air 11-inch (M2)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/E9FCC9C0-E8AA-4F94-AD79-E4A69699B123/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/E9FCC9C0-E8AA-4F94-AD79-E4A69699B123",
+        "udid": "E9FCC9C0-E8AA-4F94-AD79-E4A69699B123",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-Air-13-inch-M2",
+        "state": "Shutdown",
+        "name": "iPad Air 13-inch (M2)"
+      },
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/FF3BA9F2-3C38-4A7C-B42B-FD5F348C0A2B/data",
+        "dataPathSize": 18337792,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/FF3BA9F2-3C38-4A7C-B42B-FD5F348C0A2B",
+        "udid": "FF3BA9F2-3C38-4A7C-B42B-FD5F348C0A2B",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPad-10th-generation",
+        "state": "Shutdown",
+        "name": "iPad (10th generation)"
+      }
+    ],
+    "com.apple.CoreSimulator.SimRuntime.xrOS-26-2": [
+      {
+        "dataPath": "/Users/runner/Library/Developer/CoreSimulator/Devices/9C2D0340-B071-457C-BC49-93FDF0E5E7B4/data",
+        "dataPathSize": 4096,
+        "logPath": "/Users/runner/Library/Logs/CoreSimulator/9C2D0340-B071-457C-BC49-93FDF0E5E7B4",
+        "udid": "9C2D0340-B071-457C-BC49-93FDF0E5E7B4",
+        "isAvailable": true,
+        "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.Apple-Vision-Pro-4K",
+        "state": "Shutdown",
+        "name": "Apple Vision Pro"
+      }
+    ]
+  }
+}
