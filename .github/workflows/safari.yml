@@ -8,7 +8,7 @@ on:
         default: templates/public-smoke.json
       mode:
         type: choice
-        options: [batch, focused, interaction]
+        options: [batch, focused, interaction, ipados-appium]
         default: batch
       publish_consent:
         description: Manifest, target URL, logs, screenshots and metrics may be PUBLIC
@@ -28,7 +28,7 @@ jobs:
   safari:
     if: github.event.repository.private == false && inputs.publish_consent == true
     runs-on: ${{ inputs.runner }}
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - name: Verify approved public repository and manifest path
@@ -41,16 +41,27 @@ jobs:
           node -e 'const p=require("path"),f=require("fs");const x=process.env.MANIFEST;if(!/^(templates|public-projects)\/[a-zA-Z0-9_-]+\.json$/.test(x))throw Error("Unapproved manifest path");if(!f.existsSync(x)||!f.realpathSync(x).startsWith(process.cwd()+p.sep))throw Error("Manifest missing/escapes repository")'
       - uses: actions/setup-node@v4
         with:
-          node-version: '22'
+          node-version: '26'
       - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Install pinned Appium and select matching Xcode
+        if: inputs.mode == 'ipados-appium'
+        run: |
+          test -d /Applications/Xcode_26.3.app/Contents/Developer
+          echo "DEVELOPER_DIR=/Applications/Xcode_26.3.app/Contents/Developer" >> "$GITHUB_ENV"
+          npm install --prefix "$RUNNER_TEMP/ipados-appium" --no-audit --no-fund appium@4.1.0
+          "$RUNNER_TEMP/ipados-appium/node_modules/.bin/appium" driver install xcuitest@13.9.3
+          echo "APPIUM_BIN=$RUNNER_TEMP/ipados-appium/node_modules/.bin/appium" >> "$GITHUB_ENV"
       - run: sudo safaridriver --enable
-      - name: Test real desktop Safari
+        if: inputs.mode != 'ipados-appium'
+      - name: Test selected Safari environment
         env:
           MANIFEST: ${{ inputs.manifest }}
           MODE: ${{ inputs.mode }}
           PUBLIC_AUDIT_CONSENT: ${{ inputs.publish_consent }}
         run: |
-          if [ "$MODE" = interaction ]; then
+          if [ "$MODE" = ipados-appium ]; then
+            node scripts/ipados-appium.cjs --config "$MANIFEST" --run "results/run-$GITHUB_RUN_ID"
+          elif [ "$MODE" = interaction ]; then
             node scripts/safari-interactions.cjs --config "$MANIFEST" --run "results/run-$GITHUB_RUN_ID" --mode interaction
           else
             node scripts/safari-batch.cjs --config "$MANIFEST" --run "results/run-$GITHUB_RUN_ID" --mode "$MODE"
@@ -59,7 +70,9 @@ jobs:
         if: always()
         run: |
           if [ -f "results/run-$GITHUB_RUN_ID/manifest.json" ]; then
-            node scripts/scope-coverage.cjs --run "results/run-$GITHUB_RUN_ID"
+            if [ "${{ inputs.mode }}" != ipados-appium ]; then
+              node scripts/scope-coverage.cjs --run "results/run-$GITHUB_RUN_ID"
+            fi
             node -e 'const f=require("fs"),p=require("path");let n=0,s=0;function w(d){for(const x of f.readdirSync(d,{withFileTypes:true})){const q=p.join(d,x.name);if(x.isDirectory())w(q);else{n++;s+=f.statSync(q).size}}}w("results/run-"+process.env.GITHUB_RUN_ID);if(n>800||s>100*1024*1024)throw Error("Public result budget exceeded; not publishing")'
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
