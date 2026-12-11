@@ -1,0 +1,20 @@
+{"stage":"command","bin":"xcrun","args":["simctl","list","--json"],"at":"2026-12-11T10:55:16.492Z"}
+{"stage":"command","bin":"xcodebuild","args":["-version"],"at":"2026-12-11T10:55:32.761Z"}
+{"stage":"command","bin":"sw_vers","args":[],"at":"2026-12-11T10:55:32.969Z"}
+{"stage":"command","bin":"uname","args":["-m"],"at":"2026-12-11T10:55:33.006Z"}
+{"stage":"command","bin":"xcrun","args":["simctl","create","Audit-iPad-48767707677","com.apple.CoreSimulator.SimDeviceType.iPad-Pro-11-inch-M4-8GB","com.apple.CoreSimulator.SimRuntime.iOS-26-2"],"at":"2026-12-11T10:55:33.013Z"}
+{"stage":"wda-prebuild-start","at":"2026-12-11T10:55:33.571Z"}
+{"stage":"wda-prebuild-passed","at":"2026-12-11T10:56:50.622Z"}
+{"stage":"webdriver-command","method":"GET","route":"/status","elapsedMs":11,"at":"2026-12-11T10:56:50.654Z"}
+{"stage":"webdriver-command","method":"GET","route":"/status","elapsedMs":1,"at":"2026-12-11T10:56:51.157Z"}
+{"stage":"webdriver-command","method":"GET","route":"/status","elapsedMs":1,"at":"2026-12-11T10:56:51.659Z"}
+{"stage":"webdriver-command","method":"GET","route":"/status","elapsedMs":9,"at":"2026-12-11T10:56:52.171Z"}
+{"stage":"webdriver-command","method":"GET","route":"/status","elapsedMs":2,"at":"2026-12-11T10:56:52.677Z"}
+{"stage":"webdriver-command","method":"GET","route":"/status","elapsedMs":1,"at":"2026-12-11T10:56:53.178Z"}
+{"stage":"webdriver-command","method":"GET","route":"/status","elapsedMs":15,"at":"2026-12-11T10:56:53.694Z"}
+{"stage":"session-create-start","at":"2026-12-11T10:56:53.695Z"}
+{"stage":"webdriver-command","method":"POST","route":"/session","elapsedMs":461345,"at":"2026-12-11T11:04:35.041Z"}
+{"stage":"failure","error":"POST /session: Unable to launch WebDriverAgent. Original error: xcodebuild failed with code 70. This usually indicates an issue with the local Xcode setup or WebDriverAgent project configuration or the driver-to-platform version mismatch.","at":"2026-12-11T11:04:35.198Z"}
+{"stage":"command","bin":"xcrun","args":["simctl","list","devices","--json"],"at":"2026-12-11T11:04:35.369Z"}
+{"stage":"final-inventory-error","error":"spawnSync xcrun ETIMEDOUT","at":"2026-12-11T11:05:00.469Z"}
+{"stage":"command","bin":"ps","args":["-axo","pid,ppid,%cpu,%mem,etime,command"],"at":"2026-12-11T11:05:00.477Z"}

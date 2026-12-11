@@ -1,0 +1,184 @@
+2026-12-11 10:56:52:266 - [Appium] Welcome to Appium v4.1.0
+2026-12-11 10:56:52:269 - [Appium] Non-default server args:
+2026-12-11 10:56:52:270 - [Appium] { address: '127.0.0.1', logNoColors: true, logTimestamp: true }
+2026-12-11 10:56:52:271 - [Appium] Attempting to load driver xcuitest...
+2026-12-11 10:56:53:238 - [HTTP] Appium REST http interface listener started on http://127.0.0.1:4723
+2026-12-11 10:56:53:239 - [Appium] Available drivers:
+2026-12-11 10:56:53:239 - [Appium]   - xcuitest@13.9.3 (automationName 'XCUITest')
+2026-12-11 10:56:53:240 - [Appium] No plugins have been installed. Use the "appium plugin" command to install the one(s) you want to use.
+2026-12-11 10:56:53:686 - [HTTP] --> GET /status 
+2026-12-11 10:56:53:693 - [HTTP] <-- GET /status 200 5 ms - 110
+2026-12-11 10:56:53:706 - [HTTP] --> POST /session {"capabilities":{"alwaysMatch":{"platformName":"iOS","browserName":"Safari","appium:automationName":"XCUITest","appium:deviceName":"iPad Pro 11-inch (M4)","appium:platformVersion":"26.2","appium:udid":"68A181C4-8880-488D-AC41-DAE4A142FE18","appium:isHeadless":true,"appium:simulatorStartupTimeout":240000,"appium:usePrebuiltWDA":true,"appium:derivedDataPath":"/Users/runner/work/_temp/audit-wda-derived","appium:wdaStartupRetries":1,"appium:wdaLaunchTimeout":240000,"appium:wdaConnectionTimeout":60000,"appium:newCommandTimeout":120,"appium:showXcodeLog":true,"appium:nativeWebTap":false,"appium:safariInitialUrl":"http://127.0.0.1:8765/","appium:webviewConnectTimeout":60000},"firstMatch":[{}]}}
+2026-12-11 10:56:53:710 - [Appium] Attempting to find matching driver for automationName 'XCUITest' and platformName 'iOS'
+2026-12-11 10:56:53:710 - [Appium] The 'xcuitest' driver was installed and matched caps.
+2026-12-11 10:56:53:710 - [Appium] Will require it at /Users/runner/.appium/node_modules/appium-xcuitest-driver
+2026-12-11 10:56:53:711 - [AppiumDriver@88b1] Appium v4.1.0 creating new XCUITestDriver (v13.9.3) session
+2026-12-11 10:56:53:711 - [AppiumDriver@88b1] Checking BaseDriver versions for Appium and XCUITestDriver
+2026-12-11 10:56:53:711 - [AppiumDriver@88b1] Appium's BaseDriver version is 11.0.3
+2026-12-11 10:56:53:711 - [AppiumDriver@88b1] XCUITestDriver's BaseDriver version is 11.0.3
+2026-12-11 10:56:53:717 - [c9d284af][XCUITestDriver@1d6b] Session created with session id: c9d284af-b32e-4268-9997-f28fef178941
+2026-12-11 10:56:54:202 - [c9d284af][XCUITestDriver@1d6b] Constructing iOS simulator for Xcode version 26.3 with udid '68A181C4-8880-488D-AC41-DAE4A142FE18'
+2026-12-11 10:56:54:202 - [c9d284af][XCUITestDriver@1d6b] Determining device to run tests on: udid: '68A181C4-8880-488D-AC41-DAE4A142FE18', real device: false
+2026-12-11 10:56:54:203 - [c9d284af][BaseDriver] Subscribing 1d6bd5ec-2db9-496f-8c3e-771385df657b to topic 'xcuitest:sessionUdidClaimed'
+2026-12-11 10:56:54:203 - [c9d284af][BaseDriver] Subscribing 1d6bd5ec-2db9-496f-8c3e-771385df657b to topic 'xcuitest:sessionUdidContended'
+2026-12-11 10:56:54:203 - [c9d284af][BaseDriver] Subscribing 1d6bd5ec-2db9-496f-8c3e-771385df657b to topic 'xcuitest:sessionUdidReleased'
+2026-12-11 10:56:54:216 - [c9d284af][BaseDriver] Unsubscribing 1d6bd5ec-2db9-496f-8c3e-771385df657b from topic 'xcuitest:sessionUdidContended'
+2026-12-11 10:56:54:216 - [c9d284af][BaseDriver] Unsubscribing 1d6bd5ec-2db9-496f-8c3e-771385df657b from topic 'xcuitest:sessionUdidReleased'
+2026-12-11 10:56:54:217 - [c9d284af][XCUITestDriver@1d6b] Safari test requested
+2026-12-11 10:56:54:254 - [c9d284af][XCUITestDriver@1d6b] Reset: failed to terminate Simulator application with id "com.apple.mobilesafari"
+2026-12-11 10:56:54:275 - [c9d284af][XCUITestDriver@1d6b] Unable to lookup in current state: Shutdown.
+2026-12-11 10:56:54:275 - [c9d284af][XCUITestDriver@1d6b] Reset: could not scrub Safari browser. Leaving as is.
+2026-12-11 10:56:54:275 - [c9d284af][XCUITestDriver@1d6b] Using WDA path: '/Users/runner/.appium/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent'
+2026-12-11 10:56:54:276 - [c9d284af][XCUITestDriver@1d6b] Using WDA agent: '/Users/runner/.appium/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent/WebDriverAgent.xcodeproj'
+2026-12-11 10:56:54:308 - [c9d284af][XCUITestDriver@1d6b] Continuing without capturing device logs: iOS Simulator with udid '68A181C4-8880-488D-AC41-DAE4A142FE18' is not running
+2026-12-11 10:56:54:322 - [c9d284af][XCUITestDriver@1d6b] Setting up simulator
+2026-12-11 10:56:54:772 - [c9d284af][XCUITestDriver@1d6b] Booting Simulator with UDID '68A181C4-8880-488D-AC41-DAE4A142FE18' in headless mode. All UI-related capabilities are going to be ignored
+2026-12-11 11:00:29:998 - [c9d284af][XCUITestDriver@1d6b] Simulator with UDID 68A181C4-8880-488D-AC41-DAE4A142FE18 booted in 215.376s
+2026-12-11 11:01:07:962 - [c9d284af][XCUITestDriver@1d6b] Requesting connection for device 68A181C4-8880-488D-AC41-DAE4A142FE18 on local port 8100
+2026-12-11 11:01:08:060 - [c9d284af][XCUITestDriver@1d6b] Successfully requested the connection for 68A181C4-8880-488D-AC41-DAE4A142FE18:8100
+2026-12-11 11:01:11:655 - [c9d284af][WD Proxy] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:01:12:452 - [c9d284af][XCUITestDriver@1d6b] Selected 'simulator' WebDriverAgent startup strategy
+2026-12-11 11:01:12:453 - [c9d284af][XCUITestDriver@1d6b] Launching WebDriverAgent on the device
+2026-12-11 11:01:13:290 - [c9d284af][XCUITestDriver@1d6b] Skipped WDA project cleanup according to the provided capabilities
+2026-12-11 11:02:38:066 - [c9d284af][Xcode] Command line invocation:
+2026-12-11 11:02:38:083 - [c9d284af][Xcode]     /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project /Users/runner/.appium/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent/WebDriverAgent.xcodeproj -scheme WebDriverAgentRunner -derivedDataPath /Users/runner/work/_temp/audit-wda-derived -destination id=68A181C4-8880-488D-AC41-DAE4A142FE18 IPHONEOS_DEPLOYMENT_TARGET=26.2 GCC_TREAT_WARNINGS_AS_ERRORS=0 COMPILER_INDEX_STORE_ENABLE=NO APPIUM_XCODEBUILD_WDA_MARKER=1
+2026-12-11 11:02:38:083 - [c9d284af][Xcode] 
+2026-12-11 11:02:38:083 - [c9d284af][Xcode] Build settings from command line:
+2026-12-11 11:02:38:083 - [c9d284af][Xcode]     APPIUM_XCODEBUILD_WDA_MARKER = 1
+2026-12-11 11:02:38:083 - [c9d284af][Xcode]     COMPILER_INDEX_STORE_ENABLE = NO
+2026-12-11 11:02:38:083 - [c9d284af][Xcode]     GCC_TREAT_WARNINGS_AS_ERRORS = 0
+2026-12-11 11:02:38:083 - [c9d284af][Xcode]     IPHONEOS_DEPLOYMENT_TARGET = 26.2
+2026-12-11 11:02:38:083 - [c9d284af][Xcode] 
+2026-12-11 11:02:38:085 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:02:39:913 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:02:41:518 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:02:42:911 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:02:44:094 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:02:45:495 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:02:47:058 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:02:48:279 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:02:49:401 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:02:50:528 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:02:51:750 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:02:52:908 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:02:53:930 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:02:54:939 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:02:55:948 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:02:57:302 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:02:58:547 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:02:59:991 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:01:504 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:02:512 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:04:179 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:05:242 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:06:320 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:07:457 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:09:037 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:10:044 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:11:114 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:12:922 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:14:078 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:15:383 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:18:052 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:19:266 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:20:326 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:21:547 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:22:649 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:23:681 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:24:707 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:25:833 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:26:903 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:27:959 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:29:063 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:30:286 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:31:297 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:32:332 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:33:364 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:34:436 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:36:702 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:37:752 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:39:169 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:40:184 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:41:193 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:42:233 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:43:280 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:44:285 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:45:858 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:46:916 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:47:920 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:48:961 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:49:964 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:51:010 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:52:020 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:53:141 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:54:183 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:55:191 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:56:218 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:57:325 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:58:366 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:03:59:379 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:00:383 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:01:389 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:02:410 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:03:414 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:04:417 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:05:427 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:06:499 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:07:537 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:08:594 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:09:625 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:10:840 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:11:860 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:12:871 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:14:243 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:15:246 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:16:281 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:17:299 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:18:304 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:19:362 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:20:388 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:21:708 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:22:712 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:23:721 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:24:725 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:25:732 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:26:734 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:27:748 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:28:317 - [c9d284af][Xcode] 2026-12-11 11:04:28.316 xcodebuild[13975:38981] Writing error result bundle to /var/folders/20/jp1_0n3n7kndh6rnbqb5344m0000gn/T/ResultBundle_2026-11-12_11-04-0028.xcresult
+2026-12-11 11:04:28:752 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:29:814 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:29:932 - [c9d284af][Xcode] xcodebuild: error: Unable to find a device matching the provided destination specifier:
+2026-12-11 11:04:29:934 - [c9d284af][Xcode] 		{ id:68A181C4-8880-488D-AC41-DAE4A142FE18 }
+2026-12-11 11:04:29:935 - [c9d284af][Xcode] 
+2026-12-11 11:04:29:938 - [c9d284af][Xcode] 	The requested device could not be found because no available devices matched the request.
+2026-12-11 11:04:29:940 - [c9d284af][Xcode] 
+2026-12-11 11:04:29:943 - [c9d284af][Xcode] 	Available destinations for the "WebDriverAgentRunner" scheme:
+2026-12-11 11:04:29:944 - [c9d284af][Xcode] 		{ platform:macOS, arch:x86_64, variant:Mac Catalyst, id:4203018E-580F-C1B5-9525-B745CECA79EB, name:My Mac }
+2026-12-11 11:04:29:945 - [c9d284af][Xcode] 		{ platform:iOS, id:dvtdevice-DVTiPhonePlaceholder-iphoneos:placeholder, name:Any iOS Device }
+2026-12-11 11:04:29:946 - [c9d284af][Xcode] 		{ platform:iOS Simulator, id:dvtdevice-DVTiOSDeviceSimulatorPlaceholder-iphonesimulator:placeholder, name:Any iOS Simulator Device }
+2026-12-11 11:04:29:952 - [c9d284af][Xcode] 		{ platform:macOS, variant:Mac Catalyst, name:Any Mac }
+2026-12-11 11:04:30:829 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:31:831 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:32:834 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:33:838 - [c9d284af][XCUITestDriver@1d6b] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:04:34:851 - [c9d284af][Xcode] xcodebuild exited with code '70' and signal 'null'
+2026-12-11 11:04:34:859 - [c9d284af][XCUITestDriver@1d6b] Quitting WebDriverAgent
+2026-12-11 11:04:34:860 - [c9d284af][XCUITestDriver@1d6b] Shutting down sub-processes
+2026-12-11 11:04:34:863 - [c9d284af][XCUITestDriver@1d6b] Error: Unable to launch WebDriverAgent. Original error: xcodebuild failed with code 70. This usually indicates an issue with the local Xcode setup or WebDriverAgent project configuration or the driver-to-platform version mismatch.
+    at quitAndThrow (file:///Users/runner/.appium/node_modules/appium-xcuitest-driver/build/lib/commands/wda/startup.js:345:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async handleLaunchFailure (file:///Users/runner/.appium/node_modules/appium-xcuitest-driver/build/lib/commands/wda/startup.js:229:5)
+    at async file:///Users/runner/.appium/node_modules/appium-xcuitest-driver/build/lib/commands/wda/startup.js:187:13
+    at async wrapped (file:///Users/runner/.appium/node_modules/appium-xcuitest-driver/node_modules/asyncbox/build/lib/time/retry.js:40:19)
+    at async retry (file:///Users/runner/.appium/node_modules/appium-xcuitest-driver/node_modules/asyncbox/build/lib/time/retry.js:15:19)
+    at async retryInterval (file:///Users/runner/.appium/node_modules/appium-xcuitest-driver/node_modules/asyncbox/build/lib/time/retry.js:51:12)
+    at async runStartupWithRetries (file:///Users/runner/.appium/node_modules/appium-xcuitest-driver/build/lib/commands/wda/startup.js:177:5)
+    at async startUnderSynchronizationLock (file:///Users/runner/.appium/node_modules/appium-xcuitest-driver/build/lib/commands/wda/startup.js:128:5)
+    at async Acquisition.<anonymous> (file:///Users/runner/.appium/node_modules/appium-xcuitest-driver/build/lib/commands/wda/startup.js:22:9)
+2026-12-11 11:04:34:864 - [c9d284af][BaseDriver] Unsubscribing 1d6bd5ec-2db9-496f-8c3e-771385df657b from topic 'xcuitest:sessionUdidClaimed'
+2026-12-11 11:04:34:888 - [c9d284af][XCUITestDriver@1d6b] Releasing connections for 68A181C4-8880-488D-AC41-DAE4A142FE18 device on any port number
+2026-12-11 11:04:34:893 - [c9d284af][XCUITestDriver@1d6b] Found cached connections to release: ["68A181C4-8880-488D-AC41-DAE4A142FE18:8100"]
+2026-12-11 11:04:35:018 - [HTTP] <-- POST /session 500 461051 ms - 2725
+2026-12-11 11:05:00:475 - [Appium] Received SIGTERM - shutting down
+2026-12-11 11:05:00:477 - [HTTP] Closing Appium HTTP server
+2026-12-11 11:05:00:480 - [HTTP] Appium HTTP server has been successfully closed after 2ms

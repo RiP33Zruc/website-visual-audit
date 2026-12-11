@@ -1,0 +1,9 @@
+{
+  "xcode": "Xcode 26.3\nBuild version 17C529\n",
+  "os": "ProductName:\t\tmacOS\nProductVersion:\t\t15.7.9\nBuildVersion:\t\t24G830\n",
+  "arch": "x86_64\n",
+  "developerDir": "/Applications/Xcode_26.3.app/Contents/Developer",
+  "appium": "4.1.0",
+  "xcuitest": "13.9.3",
+  "imageVersion": "20260824.0482.1"
+}
