@@ -1,0 +1,10 @@
+{
+  "filters": {
+    "pages": null,
+    "profiles": null,
+    "states": null
+  },
+  "totalCapturedStates": 18,
+  "selectedCapturedStates": 18,
+  "note": "Only the selected offline regions are assessed; omitted captures are not visual passes."
+}

@@ -53,4 +53,5 @@ function inspect(selectors){
 function targetInfo(e){const control=e.closest('button,input,select,textarea,a,[role=button]')||e;return {unsafe:control.matches('input,select,textarea,[download]')||(control.tagName==='BUTTON'&&control.form&&control.type==='submit')||control.matches('button[type=submit]'),label:control.getAttribute('aria-label')||control.innerText?.trim()||control.textContent?.trim()||'',rect:(()=>{const r=e.getBoundingClientRect();return{x:r.x,y:r.y,width:r.width,height:r.height};})()};}
 function isVisible(e){if(!e)return false;const r=e.getBoundingClientRect();if(r.width<=0||r.height<=0)return false;for(let n=e;n;n=n.parentElement){const s=getComputedStyle(n);if(s.display==='none'||s.visibility==='hidden'||s.visibility==='collapse'||Number(s.opacity)===0)return false;}return true;}
 function samePage(actual,expected){const a=new URL(actual),b=new URL(expected);return a.origin===b.origin&&a.pathname.replace(/\/$/,'')===b.pathname.replace(/\/$/,'')&&!a.search&&!a.username&&!a.password;}
-module.exports={validate,execute,inspect,targetInfo,isVisible,samePage};
+function safariVersion(capabilities,ua){return capabilities.browserVersion||ua?.match(/Version\/([0-9.]+)/)?.[1]||'unknown';}
+module.exports={validate,execute,inspect,targetInfo,isVisible,samePage,safariVersion};

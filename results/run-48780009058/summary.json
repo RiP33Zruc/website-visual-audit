@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-11T12:24:18.561Z",
+  "project": "neutral-ipados-interactions",
+  "captureMethodHash": "bb7da4da5f6ec81d065a9964c03a741052e4c026d8967740e34360af98923811",
+  "reportMethodHash": "55f844c664e69b0908bc456d56d10ad78b4614a6c32d3ae47030a1c65317551e",
+  "technical": {
+    "planned": 18,
+    "captured": 18,
+    "failed": 0,
+    "pending": 0
+  },
+  "visual": {
+    "pending-direct": 0,
+    "comparison-candidate": 0,
+    "directly-reviewed": 0,
+    "covered-by-comparison": 0,
+    "needs-readiness-recheck": 45
+  },
+  "findings": 0,
+  "criteriaRecorded": 4,
+  "missingEvidence": []
+}
