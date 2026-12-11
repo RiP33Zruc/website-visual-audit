@@ -1,0 +1,3 @@
+{
+  "error": "POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/frame: Cannot switch into this frame: it (or one of its ancestor frames) has a different origin than the top-level page. Safari's remote debugger can only execute JavaScript inside same-origin frames. Switch to a same-origin frame instead. Original error: SecurityError: Blocked a frame with origin \"https://oranzovka.cz\" from accessing a cross-origin frame. Protocols, domains, and ports must match."
+}

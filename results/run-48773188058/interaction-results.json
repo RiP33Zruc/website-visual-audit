@@ -1,0 +1,54 @@
+[
+  {
+    "orientation": "PORTRAIT",
+    "viewport": {
+      "width": 834,
+      "height": 1124,
+      "dpr": 2
+    },
+    "overlay": {
+      "x": 0,
+      "y": 0,
+      "width": 834,
+      "height": 1124
+    },
+    "iframe": {
+      "x": 20.84375,
+      "y": 40,
+      "width": 792.296875,
+      "height": 1037.6875
+    },
+    "src": "https://www.youtube.com/embed/rLLJh0fMqek?feature=oembed",
+    "hasFrame": true,
+    "closes": true,
+    "reopens": true,
+    "status": "geometry-and-lifecycle-passed",
+    "visualReview": "pending"
+  },
+  {
+    "orientation": "LANDSCAPE",
+    "viewport": {
+      "width": 1210,
+      "height": 748,
+      "dpr": 2
+    },
+    "overlay": {
+      "x": 0,
+      "y": 0,
+      "width": 1210,
+      "height": 748
+    },
+    "iframe": {
+      "x": 90.75,
+      "y": 43.75,
+      "width": 1028.5,
+      "height": 699.296875
+    },
+    "src": "https://www.youtube.com/embed/AIIhiK3Bu14?feature=oembed",
+    "hasFrame": true,
+    "closes": true,
+    "reopens": true,
+    "status": "geometry-and-lifecycle-passed",
+    "visualReview": "pending"
+  }
+]

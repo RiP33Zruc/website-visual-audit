@@ -1,0 +1,24 @@
+{
+  "url": "https://oranzovka.cz/",
+  "title": "Oranžovka - návrat k přirozenému světlu skrze zdravé osvětlení",
+  "viewport": {
+    "width": 834,
+    "height": 1124,
+    "dpr": 2
+  },
+  "scrollY": 0,
+  "fonts": "loaded",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.2 Safari/605.1.15",
+  "nodes": [],
+  "rules": [],
+  "errors": [],
+  "cookieBanner": {
+    "display": "block",
+    "text": "Můžeme si na vás posvítit?\nKliknutím na tlačítko „Svítíme dál“ nám udělíte souhlas s používáním všech cookies. Díky nim nám dovolíte zjistit vaše preference a umožníte nám tak neustále vylepšovat e-shop pro dokonalý uživatelský zážitek. Jestliže chcete používat jen některé cookies, klikněte na „Podrobné Nastavení“. Více informací\nSVÍTÍME DÁL\n PODROBNÉ NASTAVENÍ\n"
+  },
+  "testKind": "Safari-iPadOS-Simulator-Appium-XCUITest",
+  "physicalDevice": false,
+  "checkedAt": "2026-12-11T11:35:01.737Z",
+  "screenshot": "portrait-before.png",
+  "screenshotSha256": "84d617beaec8282db3eaf99a0fb5761db2dfe37c580c16658f3fe5ac46393516"
+}

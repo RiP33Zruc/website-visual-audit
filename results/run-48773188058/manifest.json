@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "project": "oranzovka-ipados-video-modal",
+  "testKind": "Safari-iPadOS-Simulator-Appium-XCUITest",
+  "physicalDevice": false,
+  "readOnly": true,
+  "publication": "approved-public",
+  "createdAt": "2026-12-11T11:27:56.470Z",
+  "configHash": "a72e71c219e2ae331d187bbb6cac54860e53d5d5f1552e99ab336b45171a251a",
+  "scriptHash": "cd35b4bd2fa9a1b02ed63ad6c41a5391675c9f0b220b238748150a76c3ecf292",
+  "stages": {
+    "infrastructure": "session-created",
+    "webSmoke": "passed",
+    "clientInteraction": "captured-needs-visual-review",
+    "agentBuild": "passed"
+  },
+  "limitations": [
+    "Simulator hardware, not physical iPad.",
+    "Vetted non-mutating controls; no network-wide POST guard.",
+    "No autoplay, fullscreen or audio certification."
+  ],
+  "device": {
+    "name": "iPad Pro 11-inch (M4)",
+    "udid": "B7DC7C35-41C0-4045-AFFF-88A32A05773D",
+    "runtime": "com.apple.CoreSimulator.SimRuntime.iOS-26-2",
+    "version": "26.2"
+  }
+}

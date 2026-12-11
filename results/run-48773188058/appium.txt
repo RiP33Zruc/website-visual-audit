@@ -1,0 +1,859 @@
+2026-12-11 11:28:46:565 - [Appium] Welcome to Appium v4.1.0
+2026-12-11 11:28:46:570 - [Appium] Non-default server args:
+2026-12-11 11:28:46:571 - [Appium] { address: '127.0.0.1', logNoColors: true, logTimestamp: true }
+2026-12-11 11:28:46:573 - [Appium] Attempting to load driver xcuitest...
+2026-12-11 11:28:47:767 - [HTTP] Appium REST http interface listener started on http://127.0.0.1:4723
+2026-12-11 11:28:47:767 - [Appium] Available drivers:
+2026-12-11 11:28:47:767 - [Appium]   - xcuitest@13.9.3 (automationName 'XCUITest')
+2026-12-11 11:28:47:768 - [Appium] No plugins have been installed. Use the "appium plugin" command to install the one(s) you want to use.
+2026-12-11 11:28:47:882 - [HTTP] --> GET /status 
+2026-12-11 11:28:47:886 - [HTTP] <-- GET /status 200 3 ms - 110
+2026-12-11 11:28:47:908 - [HTTP] --> POST /session {"capabilities":{"alwaysMatch":{"platformName":"iOS","browserName":"Safari","appium:automationName":"XCUITest","appium:deviceName":"iPad Pro 11-inch (M4)","appium:platformVersion":"26.2","appium:udid":"B7DC7C35-41C0-4045-AFFF-88A32A05773D","appium:isHeadless":true,"appium:simulatorStartupTimeout":240000,"appium:usePrebuiltWDA":true,"appium:derivedDataPath":"/Users/runner/work/_temp/audit-wda-derived","appium:wdaStartupRetries":1,"appium:wdaLaunchTimeout":240000,"appium:wdaConnectionTimeout":60000,"appium:newCommandTimeout":120,"appium:showXcodeLog":true,"appium:nativeWebTap":false,"appium:safariInitialUrl":"http://127.0.0.1:8765/","appium:webviewConnectTimeout":60000},"firstMatch":[{}]}}
+2026-12-11 11:28:47:911 - [Appium] Attempting to find matching driver for automationName 'XCUITest' and platformName 'iOS'
+2026-12-11 11:28:47:932 - [Appium] The 'xcuitest' driver was installed and matched caps.
+2026-12-11 11:28:47:932 - [Appium] Will require it at /Users/runner/.appium/node_modules/appium-xcuitest-driver
+2026-12-11 11:28:47:935 - [AppiumDriver@27d2] Appium v4.1.0 creating new XCUITestDriver (v13.9.3) session
+2026-12-11 11:28:47:935 - [AppiumDriver@27d2] Checking BaseDriver versions for Appium and XCUITestDriver
+2026-12-11 11:28:47:935 - [AppiumDriver@27d2] Appium's BaseDriver version is 11.0.3
+2026-12-11 11:28:47:936 - [AppiumDriver@27d2] XCUITestDriver's BaseDriver version is 11.0.3
+2026-12-11 11:28:47:949 - [8aede154][XCUITestDriver@6de0] Session created with session id: 8aede154-20a1-4648-9e6e-21fd525d0b62
+2026-12-11 11:28:49:062 - [8aede154][XCUITestDriver@6de0] Constructing iOS simulator for Xcode version 26.3 with udid 'B7DC7C35-41C0-4045-AFFF-88A32A05773D'
+2026-12-11 11:28:49:063 - [8aede154][XCUITestDriver@6de0] Determining device to run tests on: udid: 'B7DC7C35-41C0-4045-AFFF-88A32A05773D', real device: false
+2026-12-11 11:28:49:063 - [8aede154][BaseDriver] Subscribing 6de0d434-beff-414c-bbc3-ec0655fc103b to topic 'xcuitest:sessionUdidClaimed'
+2026-12-11 11:28:49:064 - [8aede154][BaseDriver] Subscribing 6de0d434-beff-414c-bbc3-ec0655fc103b to topic 'xcuitest:sessionUdidContended'
+2026-12-11 11:28:49:064 - [8aede154][BaseDriver] Subscribing 6de0d434-beff-414c-bbc3-ec0655fc103b to topic 'xcuitest:sessionUdidReleased'
+2026-12-11 11:28:49:077 - [8aede154][BaseDriver] Unsubscribing 6de0d434-beff-414c-bbc3-ec0655fc103b from topic 'xcuitest:sessionUdidContended'
+2026-12-11 11:28:49:077 - [8aede154][BaseDriver] Unsubscribing 6de0d434-beff-414c-bbc3-ec0655fc103b from topic 'xcuitest:sessionUdidReleased'
+2026-12-11 11:28:49:078 - [8aede154][XCUITestDriver@6de0] Safari test requested
+2026-12-11 11:28:49:101 - [8aede154][XCUITestDriver@6de0] Reset: failed to terminate Simulator application with id "com.apple.mobilesafari"
+2026-12-11 11:28:49:124 - [8aede154][XCUITestDriver@6de0] Unable to lookup in current state: Shutdown.
+2026-12-11 11:28:49:124 - [8aede154][XCUITestDriver@6de0] Reset: could not scrub Safari browser. Leaving as is.
+2026-12-11 11:28:49:125 - [8aede154][XCUITestDriver@6de0] Using WDA path: '/Users/runner/.appium/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent'
+2026-12-11 11:28:49:125 - [8aede154][XCUITestDriver@6de0] Using WDA agent: '/Users/runner/.appium/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent/WebDriverAgent.xcodeproj'
+2026-12-11 11:28:49:137 - [8aede154][XCUITestDriver@6de0] Continuing without capturing device logs: iOS Simulator with udid 'B7DC7C35-41C0-4045-AFFF-88A32A05773D' is not running
+2026-12-11 11:28:49:149 - [8aede154][XCUITestDriver@6de0] Setting up simulator
+2026-12-11 11:28:49:460 - [8aede154][XCUITestDriver@6de0] Booting Simulator with UDID 'B7DC7C35-41C0-4045-AFFF-88A32A05773D' in headless mode. All UI-related capabilities are going to be ignored
+2026-12-11 11:30:31:496 - [8aede154][XCUITestDriver@6de0] Simulator with UDID B7DC7C35-41C0-4045-AFFF-88A32A05773D booted in 100.564s
+2026-12-11 11:31:04:630 - [8aede154][XCUITestDriver@6de0] Requesting connection for device B7DC7C35-41C0-4045-AFFF-88A32A05773D on local port 8100
+2026-12-11 11:31:04:821 - [8aede154][XCUITestDriver@6de0] Successfully requested the connection for B7DC7C35-41C0-4045-AFFF-88A32A05773D:8100
+2026-12-11 11:32:53:693 - [8aede154][WD Proxy] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:32:53:750 - [8aede154][XCUITestDriver@6de0] Selected 'simulator' WebDriverAgent startup strategy
+2026-12-11 11:32:53:750 - [8aede154][XCUITestDriver@6de0] Launching WebDriverAgent on the device
+2026-12-11 11:32:53:754 - [8aede154][XCUITestDriver@6de0] Skipped WDA project cleanup according to the provided capabilities
+2026-12-11 11:33:07:162 - [8aede154][Xcode] Command line invocation:
+2026-12-11 11:33:07:173 - [8aede154][Xcode]     /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project /Users/runner/.appium/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent/WebDriverAgent.xcodeproj -scheme WebDriverAgentRunner -derivedDataPath /Users/runner/work/_temp/audit-wda-derived -destination id=B7DC7C35-41C0-4045-AFFF-88A32A05773D IPHONEOS_DEPLOYMENT_TARGET=26.2 GCC_TREAT_WARNINGS_AS_ERRORS=0 COMPILER_INDEX_STORE_ENABLE=NO APPIUM_XCODEBUILD_WDA_MARKER=1
+2026-12-11 11:33:07:173 - [8aede154][Xcode] 
+2026-12-11 11:33:07:173 - [8aede154][Xcode] Build settings from command line:
+2026-12-11 11:33:07:173 - [8aede154][Xcode]     APPIUM_XCODEBUILD_WDA_MARKER = 1
+2026-12-11 11:33:07:173 - [8aede154][Xcode]     COMPILER_INDEX_STORE_ENABLE = NO
+2026-12-11 11:33:07:173 - [8aede154][Xcode]     GCC_TREAT_WARNINGS_AS_ERRORS = 0
+2026-12-11 11:33:07:173 - [8aede154][Xcode]     IPHONEOS_DEPLOYMENT_TARGET = 26.2
+2026-12-11 11:33:07:173 - [8aede154][Xcode] 
+2026-12-11 11:33:07:181 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:08:193 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:09:322 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:10:347 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:11:374 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:12:425 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:13:516 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:14:297 - [8aede154][Xcode] --- xcodebuild: WARNING: Using the first of multiple matching destinations:
+2026-12-11 11:33:14:319 - [8aede154][Xcode] { platform:iOS Simulator, arch:arm64, id:B7DC7C35-41C0-4045-AFFF-88A32A05773D, OS:26.2, name:Audit-iPad-48773188058 }
+2026-12-11 11:33:14:319 - [8aede154][Xcode] { platform:iOS Simulator, arch:x86_64, id:B7DC7C35-41C0-4045-AFFF-88A32A05773D, OS:26.2, name:Audit-iPad-48773188058 }
+2026-12-11 11:33:14:948 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:15:965 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:16:968 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:17:974 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:18:978 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:19:992 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:20:999 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:22:014 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:23:134 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:24:136 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:25:140 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:26:141 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:27:142 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:28:154 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:29:169 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:30:381 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:31:542 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:32:573 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:33:839 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:35:654 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:36:961 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:37:965 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:38:967 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:40:078 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:41:148 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:42:152 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:43:157 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:44:272 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:45:676 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:46:713 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:48:090 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:49:316 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:50:518 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:51:646 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:52:723 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:53:725 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:54:618 - [8aede154][Xcode] 2026-12-11 11:33:54.418702+0000 WebDriverAgentRunner-Runner[6984:25436] [Default] Running tests...
+2026-12-11 11:33:54:618 - [8aede154][Xcode] 2026-12-11 11:33:54.518810+0000 WebDriverAgentRunner-Runner[6984:25436] [UIKit App Config] Update the Info.plist: Launch screens will soon be required.
+2026-12-11 11:33:54:760 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:55:773 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:57:963 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:33:59:002 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:34:00:018 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:34:00:275 - [8aede154][Xcode]     t =      nans Interface orientation changed to Portrait
+2026-12-11 11:34:01:022 - [8aede154][XCUITestDriver@6de0] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 11:34:01:796 - [8aede154][Xcode] Test Suite 'All tests' started at 2026-12-11 11:34:01.795.
+2026-12-11 11:34:01:799 - [8aede154][Xcode] Test Suite 'WebDriverAgentRunner.xctest' started at 2026-12-11 11:34:01.796.
+2026-12-11 11:34:01:801 - [8aede154][Xcode] Test Suite 'UITestingUITests' started at 2026-12-11 11:34:01.796.
+2026-12-11 11:34:03:341 - [8aede154][Xcode]     t =      nans Suite Set Up
+2026-12-11 11:34:03:343 - [8aede154][Xcode] Test Case '-[UITestingUITests testRunner]' started.
+2026-12-11 11:34:03:343 - [8aede154][Xcode]     t =     0.01s Start Test at 2026-12-11 11:34:03.047
+2026-12-11 11:34:03:344 - [8aede154][Xcode]     t =     0.01s Set Up
+2026-12-11 11:34:03:344 - [8aede154][Xcode] 2026-12-11 11:34:03.052121+0000 WebDriverAgentRunner-Runner[6984:25436] Built at Dec 11 2026 11:28:40
+2026-12-11 11:34:03:344 - [8aede154][Xcode] 2026-12-11 11:34:03.217622+0000 WebDriverAgentRunner-Runner[6984:25889] [] nw_listener_socket_inbox_create_socket setsockopt SO_NECP_LISTENUUID failed [2: No such file or directory]
+2026-12-11 11:34:03:344 - [8aede154][Xcode] 2026-12-11 11:34:03.219140+0000 WebDriverAgentRunner-Runner[6984:25436] ServerURLHere->http://192.168.64.3:8100<-ServerURLHere
+2026-12-11 11:34:03:344 - [8aede154][Xcode] 2026-12-11 11:34:03.220063+0000 WebDriverAgentRunner-Runner[6984:25894] [] nw_listener_socket_inbox_create_socket setsockopt SO_NECP_LISTENUUID failed [2: No such file or directory]
+2026-12-11 11:34:03:344 - [8aede154][Xcode] 2026-12-11 11:34:03.308868+0000 WebDriverAgentRunner-Runner[6984:25894] Using singleton test manager
+2026-12-11 11:34:07:362 - [8aede154][Xcode]     t =     0.53s Open com.apple.mobilesafari
+2026-12-11 11:34:07:367 - [8aede154][Xcode]     t =     0.54s     Launch com.apple.mobilesafari
+2026-12-11 11:34:07:718 - [8aede154][Xcode]     t =     2.44s         Setting up automation session
+2026-12-11 11:34:07:718 - [8aede154][Xcode] 2026-12-11 11:34:06.329338+0000 WebDriverAgentRunner-Runner[6984:25436] Waiting up to 10s until com.apple.mobilesafari is in idle state (including animations)
+2026-12-11 11:34:07:718 - [8aede154][Xcode]     t =     3.29s         Wait for com.apple.mobilesafari to idle
+2026-12-11 11:34:15:274 - [8aede154][XCUITestDriver@6de0] WDA session startup took 11790ms
+2026-12-11 11:34:15:356 - [8aede154][XCUITestDriver@6de0] WebDriverAgent version: '17.2.3'
+2026-12-11 11:34:16:757 - [8aede154][RemoteDebugger] Remote Debugger version 19.1.44
+2026-12-11 11:34:23:355 - [8aede154][XCUITestDriver@6de0] Picking webview 'WEBVIEW_7454.1' after 7597ms
+2026-12-11 11:34:23:531 - [8aede154][RemoteDebugger] Skipping 'Target.targetCreated' event with type 'frame' for app 'PID:7454': {"targetId":"frame-8589934593","type":"frame"}
+2026-12-11 11:34:23:663 - [8aede154][RemoteDebugger] Page '1' for app 'PID:7454' is ready after 8.755833ms
+2026-12-11 11:34:23:664 - [8aede154][XCUITestDriver@6de0] About to set the initial Safari URL to 'http://127.0.0.1:8765/'
+2026-12-11 11:34:25:919 - [8aede154][XCUITestDriver@6de0] Requesting connection for device B7DC7C35-41C0-4045-AFFF-88A32A05773D on local port 9100, device port 9100
+2026-12-11 11:34:28:208 - [8aede154][XCUITestDriver@6de0] Successfully requested the connection for B7DC7C35-41C0-4045-AFFF-88A32A05773D:9100
+2026-12-11 11:34:28:214 - [8aede154][BaseDriver] Unsubscribing 6de0d434-beff-414c-bbc3-ec0655fc103b from topic 'xcuitest:sessionUdidClaimed'
+2026-12-11 11:34:28:216 - [8aede154][BaseDriver] Subscribing 6de0d434-beff-414c-bbc3-ec0655fc103b to topic 'xcuitest:sessionUdidClaimed'
+2026-12-11 11:34:28:217 - [8aede154][AppiumDriver@27d2] New XCUITestDriver session created successfully, session 8aede154-20a1-4648-9e6e-21fd525d0b62 added to master session list
+2026-12-11 11:34:30:002 - [HTTP] <-- POST /session 200 341451 ms - 790
+2026-12-11 11:34:30:587 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/timeouts {"pageLoad":60000,"script":15000,"implicit":0}
+2026-12-11 11:34:30:943 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/timeouts 200 356 ms - 14
+2026-12-11 11:34:31:222 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/url {"url":"http://127.0.0.1:8765/"}
+2026-12-11 11:34:32:061 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/url 200 828 ms - 14
+2026-12-11 11:34:32:092 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements {"using":"css selector","value":"#open"}
+2026-12-11 11:34:32:643 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements 200 550 ms - 103
+2026-12-11 11:34:32:648 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/screenshot 
+2026-12-11 11:34:32:979 - [8aede154][Xcode] 2026-12-11 11:34:32.761041+0000 WebDriverAgentRunner-Runner[6984:26803] The device under test does not support HEIC image encoding. Falling back to PNG
+2026-12-11 11:34:33:157 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/screenshot 200 509 ms - 400024
+2026-12-11 11:34:33:171 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/contexts 
+2026-12-11 11:34:33:218 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/contexts 200 47 ms - 41
+2026-12-11 11:34:33:220 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 
+2026-12-11 11:34:33:221 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 200 1 ms - 26
+2026-12-11 11:34:33:224 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/window/handles 
+2026-12-11 11:34:33:241 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/window/handles 200 17 ms - 20
+2026-12-11 11:34:33:244 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 
+2026-12-11 11:34:33:245 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 200 1 ms - 26
+2026-12-11 11:34:33:247 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context {"name":"NATIVE_APP"}
+2026-12-11 11:34:33:248 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 200 1 ms - 14
+2026-12-11 11:34:33:250 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/appium/settings {"settings":{"defaultActiveApplication":"com.apple.mobilesafari"}}
+2026-12-11 11:34:33:258 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/appium/settings 200 8 ms - 14
+2026-12-11 11:34:33:287 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements {"using":"-ios predicate string","value":"type == \"XCUIElementTypeTextField\" OR type == \"XCUIElementTypeSearchField\""}
+2026-12-11 11:34:33:302 - [8aede154][Xcode]     t =    30.25s Get all elements bound by accessibility element for: Elements matching predicate 'BLOCKPREDICATE(0x600000c8e850)'
+2026-12-11 11:34:33:302 - [8aede154][Xcode]     t =    30.25s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:34:33:564 - [8aede154][Xcode]     t =    30.52s     Find: Descendants matching type Any
+2026-12-11 11:34:33:564 - [8aede154][Xcode]     t =    30.52s     Find: Elements matching predicate 'BLOCKPREDICATE(0x600000c8e850)'
+2026-12-11 11:34:33:574 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements 200 287 ms - 267
+2026-12-11 11:34:33:575 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/76000000-0000-0000-1E1D-000000000000/rect 
+2026-12-11 11:34:33:576 - [8aede154][XCUITestDriver@6de0] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 11:34:33:582 - [8aede154][Xcode]     t =    30.54s Find the "SearchFieldItemView?isActive=true&UUID=C55BF8FC-AE8D-46BF-84C5-B653504B44A0&isPinned=false&isDistractionControlOverlayUp=false" TextField
+2026-12-11 11:34:33:583 - [8aede154][Xcode]     t =    30.54s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:34:33:671 - [8aede154][Xcode]     t =    30.63s     Find: Descendants matching type Any
+2026-12-11 11:34:33:671 - [8aede154][Xcode]     t =    30.63s     Find: Elements matching predicate 'BLOCKPREDICATE(0x600000c8e850)'
+2026-12-11 11:34:33:675 - [8aede154][Xcode]     t =    30.63s     Find: Identity Binding
+2026-12-11 11:34:33:690 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/76000000-0000-0000-1E1D-000000000000/rect 200 114 ms - 50
+2026-12-11 11:34:33:691 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/76000000-0000-0000-1E1D-000000000000/displayed 
+2026-12-11 11:34:33:691 - [8aede154][XCUITestDriver@6de0] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 11:34:33:701 - [8aede154][Xcode]     t =    30.65s Find the "SearchFieldItemView?isActive=true&UUID=C55BF8FC-AE8D-46BF-84C5-B653504B44A0&isPinned=false&isDistractionControlOverlayUp=false" TextField
+2026-12-11 11:34:33:701 - [8aede154][Xcode]     t =    30.65s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:34:33:813 - [8aede154][Xcode]     t =    30.74s     Find: Descendants matching type Any
+2026-12-11 11:34:33:813 - [8aede154][Xcode]     t =    30.74s     Find: Elements matching predicate 'BLOCKPREDICATE(0x600000c8e850)'
+2026-12-11 11:34:33:813 - [8aede154][Xcode]     t =    30.75s     Find: Identity Binding
+2026-12-11 11:34:33:825 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/76000000-0000-0000-1E1D-000000000000/displayed 200 134 ms - 14
+2026-12-11 11:34:33:825 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/76000000-0000-0000-1E1D-000000000000/attribute/name 
+2026-12-11 11:34:33:832 - [8aede154][Xcode]     t =    30.79s Find the "SearchFieldItemView?isActive=true&UUID=C55BF8FC-AE8D-46BF-84C5-B653504B44A0&isPinned=false&isDistractionControlOverlayUp=false" TextField
+2026-12-11 11:34:33:833 - [8aede154][Xcode]     t =    30.79s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:34:33:920 - [8aede154][Xcode]     t =    30.88s     Find: Descendants matching type Any
+2026-12-11 11:34:33:921 - [8aede154][Xcode]     t =    30.88s     Find: Elements matching predicate 'BLOCKPREDICATE(0x600000c8e850)'
+2026-12-11 11:34:33:925 - [8aede154][Xcode]     t =    30.88s     Find: Identity Binding
+2026-12-11 11:34:33:936 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/76000000-0000-0000-1E1D-000000000000/attribute/name 200 111 ms - 138
+2026-12-11 11:34:33:939 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/76000000-0000-0000-1E1D-000000000000/attribute/label 
+2026-12-11 11:34:33:983 - [8aede154][Xcode]     t =    30.90s Find the "SearchFieldItemView?isActive=true&UUID=C55BF8FC-AE8D-46BF-84C5-B653504B44A0&isPinned=false&isDistractionControlOverlayUp=false" TextField
+2026-12-11 11:34:33:984 - [8aede154][Xcode]     t =    30.90s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:34:34:028 - [8aede154][Xcode]     t =    30.99s     Find: Descendants matching type Any
+2026-12-11 11:34:34:029 - [8aede154][Xcode]     t =    30.99s     Find: Elements matching predicate 'BLOCKPREDICATE(0x600000c8e850)'
+2026-12-11 11:34:34:033 - [8aede154][Xcode]     t =    30.99s     Find: Identity Binding
+2026-12-11 11:34:34:044 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/76000000-0000-0000-1E1D-000000000000/attribute/label 200 105 ms - 19
+2026-12-11 11:34:34:045 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/9A000000-0000-0000-1E1D-000000000000/rect 
+2026-12-11 11:34:34:047 - [8aede154][XCUITestDriver@6de0] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 11:34:34:052 - [8aede154][Xcode]     t =    31.01s Find the "TabBarItemTitleContainer" TextField
+2026-12-11 11:34:34:052 - [8aede154][Xcode]     t =    31.01s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:34:34:142 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/9A000000-0000-0000-1E1D-000000000000/rect 200 96 ms - 50
+2026-12-11 11:34:34:147 - [8aede154][Xcode]     t =    31.09s     Find: Descendants matching type Any
+2026-12-11 11:34:34:147 - [8aede154][Xcode]     t =    31.09s     Find: Elements matching predicate 'BLOCKPREDICATE(0x600000c8e850)'
+2026-12-11 11:34:34:147 - [8aede154][Xcode]     t =    31.09s     Find: Identity Binding
+2026-12-11 11:34:34:148 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/9A000000-0000-0000-1E1D-000000000000/displayed 
+2026-12-11 11:34:34:148 - [8aede154][XCUITestDriver@6de0] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 11:34:34:155 - [8aede154][Xcode]     t =    31.11s Find the "TabBarItemTitleContainer" TextField
+2026-12-11 11:34:34:155 - [8aede154][Xcode]     t =    31.11s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:34:34:245 - [8aede154][Xcode]     t =    31.20s     Find: Descendants matching type Any
+2026-12-11 11:34:34:247 - [8aede154][Xcode]     t =    31.20s     Find: Elements matching predicate 'BLOCKPREDICATE(0x600000c8e850)'
+2026-12-11 11:34:34:251 - [8aede154][Xcode]     t =    31.21s     Find: Identity Binding
+2026-12-11 11:34:34:262 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/9A000000-0000-0000-1E1D-000000000000/displayed 200 114 ms - 14
+2026-12-11 11:34:34:262 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/9A000000-0000-0000-1E1D-000000000000/attribute/name 
+2026-12-11 11:34:34:266 - [8aede154][Xcode]     t =    31.22s Find the "TabBarItemTitleContainer" TextField
+2026-12-11 11:34:34:268 - [8aede154][Xcode]     t =    31.22s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:34:34:390 - [8aede154][Xcode]     t =    31.34s     Find: Descendants matching type Any
+2026-12-11 11:34:34:391 - [8aede154][Xcode]     t =    31.35s     Find: Elements matching predicate 'BLOCKPREDICATE(0x600000c8e850)'
+2026-12-11 11:34:34:398 - [8aede154][Xcode]     t =    31.35s     Find: Identity Binding
+2026-12-11 11:34:34:418 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/9A000000-0000-0000-1E1D-000000000000/attribute/name 200 155 ms - 36
+2026-12-11 11:34:34:420 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/9A000000-0000-0000-1E1D-000000000000/attribute/label 
+2026-12-11 11:34:34:424 - [8aede154][Xcode]     t =    31.38s Find the "TabBarItemTitleContainer" TextField
+2026-12-11 11:34:34:427 - [8aede154][Xcode]     t =    31.38s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:34:34:531 - [8aede154][Xcode]     t =    31.49s     Find: Descendants matching type Any
+2026-12-11 11:34:34:532 - [8aede154][Xcode]     t =    31.49s     Find: Elements matching predicate 'BLOCKPREDICATE(0x600000c8e850)'
+2026-12-11 11:34:34:539 - [8aede154][Xcode]     t =    31.49s     Find: Identity Binding
+2026-12-11 11:34:34:547 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/9A000000-0000-0000-1E1D-000000000000/attribute/label 200 127 ms - 19
+2026-12-11 11:34:34:548 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/76000000-0000-0000-1E1D-000000000000/clear {}
+2026-12-11 11:34:34:552 - [8aede154][Xcode]     t =    31.51s Find the "SearchFieldItemView?isActive=true&UUID=C55BF8FC-AE8D-46BF-84C5-B653504B44A0&isPinned=false&isDistractionControlOverlayUp=false" TextField
+2026-12-11 11:34:34:553 - [8aede154][Xcode]     t =    31.51s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:34:34:676 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/76000000-0000-0000-1E1D-000000000000/clear 200 128 ms - 14
+2026-12-11 11:34:34:678 - [8aede154][Xcode]     t =    31.60s     Find: Descendants matching type Any
+2026-12-11 11:34:34:678 - [8aede154][Xcode]     t =    31.61s     Find: Elements matching predicate 'BLOCKPREDICATE(0x600000c8e850)'
+2026-12-11 11:34:34:678 - [8aede154][Xcode]     t =    31.61s     Find: Identity Binding
+2026-12-11 11:34:34:679 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/76000000-0000-0000-1E1D-000000000000/value {"text":"http://127.0.0.1:8765/\n","value":["http://127.0.0.1:8765/\n"]}
+2026-12-11 11:34:34:679 - [8aede154][BaseDriver] The following arguments are not known and will be ignored: value
+2026-12-11 11:34:34:685 - [8aede154][Xcode]     t =    31.64s Find the "SearchFieldItemView?isActive=true&UUID=C55BF8FC-AE8D-46BF-84C5-B653504B44A0&isPinned=false&isDistractionControlOverlayUp=false" TextField
+2026-12-11 11:34:34:685 - [8aede154][Xcode]     t =    31.64s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:34:34:855 - [8aede154][Xcode]     t =    31.81s     Find: Descendants matching type Any
+2026-12-11 11:34:34:855 - [8aede154][Xcode]     t =    31.81s     Find: Elements matching predicate 'BLOCKPREDICATE(0x600000c8e850)'
+2026-12-11 11:34:34:862 - [8aede154][Xcode]     t =    31.82s     Find: Identity Binding
+2026-12-11 11:34:34:883 - [8aede154][Xcode]     t =    31.84s Find the "SearchFieldItemView?isActive=true&UUID=C55BF8FC-AE8D-46BF-84C5-B653504B44A0&isPinned=false&isDistractionControlOverlayUp=false" TextField
+2026-12-11 11:34:34:898 - [8aede154][Xcode]     t =    31.84s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:34:35:051 - [8aede154][Xcode]     t =    32.01s     Find: Descendants matching type Any
+2026-12-11 11:34:35:055 - [8aede154][Xcode]     t =    32.01s     Find: Elements matching predicate 'BLOCKPREDICATE(0x600000c8e850)'
+2026-12-11 11:34:35:060 - [8aede154][Xcode]     t =    32.02s     Find: Identity Binding
+2026-12-11 11:34:35:917 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/76000000-0000-0000-1E1D-000000000000/value 200 1237 ms - 14
+2026-12-11 11:34:38:531 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/screenshot 
+2026-12-11 11:34:38:985 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/screenshot 200 558 ms - 141064
+2026-12-11 11:34:39:045 - [8aede154][Xcode] 2026-12-11 11:34:38.699318+0000 WebDriverAgentRunner-Runner[6984:26803] The device under test does not support HEIC image encoding. Falling back to PNG
+2026-12-11 11:34:39:049 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context {"name":"WEBVIEW_7454.1"}
+2026-12-11 11:34:39:051 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 200 2 ms - 14
+2026-12-11 11:34:39:055 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/contexts 
+2026-12-11 11:34:39:928 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/contexts 200 873 ms - 41
+2026-12-11 11:34:39:929 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context {"name":"WEBVIEW_7454.1"}
+2026-12-11 11:34:39:930 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 200 1 ms - 14
+2026-12-11 11:34:39:931 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/window/handles 
+2026-12-11 11:34:39:985 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/window/handles 200 54 ms - 20
+2026-12-11 11:34:39:986 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/window {"handle":"7454.1"}
+2026-12-11 11:34:39:987 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/window 200 1 ms - 14
+2026-12-11 11:34:39:987 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/url 
+2026-12-11 11:34:40:029 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/url 200 42 ms - 34
+2026-12-11 11:34:40:031 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements {"using":"css selector","value":"#open"}
+2026-12-11 11:34:40:208 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements 200 177 ms - 103
+2026-12-11 11:34:40:210 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements {"using":"css selector","value":"#open"}
+2026-12-11 11:34:40:293 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements 200 82 ms - 103
+2026-12-11 11:34:40:294 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=arguments[0],r=e.getBoundingClientRect(),s=getComputedStyle(e);return r.width>0&&r.height>0&&s.visibility!==\"hidden\"&&s.display!==\"none\"","args":[{"ELEMENT":":wdc:1796988880176","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988880176"}]}
+2026-12-11 11:34:40:340 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 46 ms - 14
+2026-12-11 11:34:40:341 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=arguments[0];return {unsafe:e.matches(\"input[type=file],input[type=submit],input[type=image],button[type=submit]\")||(e.tagName===\"BUTTON\"&&e.form&&e.type===\"submit\"),label:e.getAttribute(\"aria-label\")||e.textContent.trim()}","args":[{"ELEMENT":":wdc:1796988880176","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988880176"}]}
+2026-12-11 11:34:40:390 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 49 ms - 52
+2026-12-11 11:34:40:391 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"arguments[0].scrollIntoView({block:\"center\",behavior:\"instant\"})","args":[{"ELEMENT":":wdc:1796988880176","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988880176"}]}
+2026-12-11 11:34:40:513 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 122 ms - 14
+2026-12-11 11:34:41:130 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 
+2026-12-11 11:34:41:132 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 200 12 ms - 26
+2026-12-11 11:34:41:133 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context {"name":"NATIVE_APP"}
+2026-12-11 11:34:41:134 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 200 1 ms - 14
+2026-12-11 11:34:41:135 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/appium/settings {"settings":{"defaultActiveApplication":"com.apple.mobilesafari"}}
+2026-12-11 11:34:41:136 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/appium/settings 200 1 ms - 14
+2026-12-11 11:34:41:136 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements {"using":"accessibility id","value":"Open test dialog"}
+2026-12-11 11:34:41:141 - [8aede154][Xcode]     t =    38.10s Get all elements bound by accessibility element for: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Open test dialog") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Open test dialog")'
+2026-12-11 11:34:41:145 - [8aede154][Xcode]     t =    38.10s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:34:41:188 - [8aede154][Xcode]     t =    38.14s     Find: Descendants matching type Any
+2026-12-11 11:34:41:188 - [8aede154][Xcode]     t =    38.15s     Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Open test dialog") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Open test dialog")'
+2026-12-11 11:34:41:196 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements 200 60 ms - 139
+2026-12-11 11:34:41:197 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/09000000-0000-0000-2D1D-000000000000/displayed 
+2026-12-11 11:34:41:197 - [8aede154][XCUITestDriver@6de0] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 11:34:41:199 - [8aede154][Xcode]     t =    38.16s Find the "Open test dialog" Button
+2026-12-11 11:34:41:200 - [8aede154][Xcode]     t =    38.16s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:34:41:223 - [8aede154][Xcode]     t =    38.18s     Find: Descendants matching type Any
+2026-12-11 11:34:41:224 - [8aede154][Xcode]     t =    38.18s     Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Open test dialog") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Open test dialog")'
+2026-12-11 11:34:41:227 - [8aede154][Xcode]     t =    38.18s     Find: Identity Binding
+2026-12-11 11:34:41:255 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/09000000-0000-0000-2D1D-000000000000/displayed 200 58 ms - 14
+2026-12-11 11:34:41:256 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/09000000-0000-0000-2D1D-000000000000/rect 
+2026-12-11 11:34:41:256 - [8aede154][XCUITestDriver@6de0] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 11:34:41:259 - [8aede154][Xcode]     t =    38.22s Find the "Open test dialog" Button
+2026-12-11 11:34:41:260 - [8aede154][Xcode]     t =    38.22s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:34:41:301 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/09000000-0000-0000-2D1D-000000000000/rect 200 44 ms - 50
+2026-12-11 11:34:41:303 - [8aede154][Xcode]     t =    38.24s     Find: Descendants matching type Any
+2026-12-11 11:34:41:303 - [8aede154][Xcode]     t =    38.24s     Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Open test dialog") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Open test dialog")'
+2026-12-11 11:34:41:303 - [8aede154][Xcode]     t =    38.25s     Find: Identity Binding
+2026-12-11 11:34:41:305 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/09000000-0000-0000-2D1D-000000000000/click {}
+2026-12-11 11:34:41:305 - [8aede154][XCUITestDriver@6de0] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 11:34:41:308 - [8aede154][Xcode]     t =    38.27s Find the "Open test dialog" Button
+2026-12-11 11:34:41:309 - [8aede154][Xcode]     t =    38.27s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:34:41:332 - [8aede154][Xcode]     t =    38.29s     Find: Descendants matching type Any
+2026-12-11 11:34:41:333 - [8aede154][Xcode]     t =    38.29s     Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Open test dialog") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Open test dialog")'
+2026-12-11 11:34:41:335 - [8aede154][Xcode]     t =    38.29s     Find: Identity Binding
+2026-12-11 11:34:41:347 - [8aede154][Xcode]     t =    38.30s Tap "Open test dialog" Button
+2026-12-11 11:34:41:348 - [8aede154][Xcode] 2026-12-11 11:34:41.346840+0000 WebDriverAgentRunner-Runner[6984:25436] Waiting up to 10s until com.apple.mobilesafari is in idle state (including animations)
+2026-12-11 11:34:41:348 - [8aede154][Xcode]     t =    38.31s     Wait for com.apple.mobilesafari to idle
+2026-12-11 11:34:41:352 - [8aede154][Xcode]     t =    38.31s     Find the "Open test dialog" Button
+2026-12-11 11:34:41:352 - [8aede154][Xcode]     t =    38.31s         Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:34:41:380 - [8aede154][Xcode]     t =    38.34s         Find: Descendants matching type Any
+2026-12-11 11:34:41:380 - [8aede154][Xcode]     t =    38.34s         Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Open test dialog") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Open test dialog")'
+2026-12-11 11:34:41:415 - [8aede154][Xcode]     t =    38.34s         Find: Identity Binding
+2026-12-11 11:34:41:415 - [8aede154][Xcode]     t =    38.34s Application is configured to skip UI interruption handling
+2026-12-11 11:34:41:416 - [8aede154][Xcode]     t =    38.37s     Synthesize event
+2026-12-11 11:34:41:786 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/09000000-0000-0000-2D1D-000000000000/click 200 481 ms - 14
+2026-12-11 11:34:41:787 - [8aede154][Xcode] 2026-12-11 11:34:41.752933+0000 WebDriverAgentRunner-Runner[6984:25436] Waiting up to 10s until com.apple.mobilesafari is in idle state (including animations)
+2026-12-11 11:34:41:787 - [8aede154][Xcode]     t =    38.71s     Wait for com.apple.mobilesafari to idle
+2026-12-11 11:34:42:392 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context {"name":"WEBVIEW_7454.1"}
+2026-12-11 11:34:42:393 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 200 1 ms - 14
+2026-12-11 11:34:42:396 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"return {title:document.title,url:location.href,visible:!document.querySelector(\"#modal\").hidden,ua:navigator.userAgent,viewport:{width:innerWidth,height:innerHeight,dpr:devicePixelRatio}}","args":[]}
+2026-12-11 11:34:42:507 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 111 ms - 268
+2026-12-11 11:34:42:508 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/screenshot 
+2026-12-11 11:34:42:512 - [8aede154][Xcode] 2026-12-11 11:34:42.511074+0000 WebDriverAgentRunner-Runner[6984:25889] The device under test does not support HEIC image encoding. Falling back to PNG
+2026-12-11 11:34:42:722 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/screenshot 200 214 ms - 150124
+2026-12-11 11:34:42:725 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/orientation {"orientation":"PORTRAIT"}
+2026-12-11 11:34:42:726 - [8aede154][XCUITestDriver@6de0] The POST /session/:sessionId/orientation endpoint has been deprecated and will be removed in a future version of Appium or your driver/plugin. Please use a different endpoint or contact the driver/plugin author to add explicit support for the endpoint before it is removed
+2026-12-11 11:34:42:726 - [8aede154][XCUITestDriver@6de0] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 11:34:42:907 - [8aede154][Xcode] 2026-12-11 11:34:42.813286+0000 WebDriverAgentRunner-Runner[6984:25436] Getting the most recent active application (out of 2 total items)
+2026-12-11 11:34:42:907 - [8aede154][Xcode]     t =    39.77s Setting device orientation to Portrait
+2026-12-11 11:34:42:907 - [8aede154][Xcode]     t =    39.79s     Device orientation changed to Portrait
+2026-12-11 11:34:42:907 - [8aede154][Xcode] 2026-12-11 11:34:42.858543+0000 WebDriverAgentRunner-Runner[6984:25436] Waiting up to 10s until com.apple.mobilesafari is in idle state (including animations)
+2026-12-11 11:34:42:907 - [8aede154][Xcode]     t =    39.82s     Wait for com.apple.mobilesafari to idle
+2026-12-11 11:34:42:907 - [8aede154][Xcode] 2026-12-11 11:34:42.865615+0000 WebDriverAgentRunner-Runner[6984:25436] Waiting up to 10s until com.apple.springboard is in idle state (including animations)
+2026-12-11 11:34:42:907 - [8aede154][Xcode]     t =    39.82s     Wait for com.apple.springboard to idle
+2026-12-11 11:34:43:154 - [8aede154][Xcode] 2026-12-11 11:34:43.151664+0000 WebDriverAgentRunner-Runner[6984:25436] Waiting up to 2s until com.apple.mobilesafari is in idle state (including animations)
+2026-12-11 11:34:43:156 - [8aede154][Xcode]     t =    40.11s Wait for com.apple.mobilesafari to idle
+2026-12-11 11:34:43:171 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/orientation 200 445 ms - 14
+2026-12-11 11:34:44:004 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/url {"url":"https://oranzovka.cz/"}
+2026-12-11 11:34:44:866 - [8aede154][RemoteDebugger] Skipping 'Target.targetCreated' event with type 'frame' for app 'PID:7454': {"targetId":"frame-8589934594","type":"frame","isPaused":true}
+2026-12-11 11:34:46:038 - [8aede154][RemoteDebugger] Page '1' for app 'PID:7454' is ready after 99.781625ms
+2026-12-11 11:34:46:937 - [8aede154][RemoteDebugger] Skipping 'Target.targetCreated' event with type 'frame' for app 'PID:7454': {"targetId":"frame-8589934595","type":"frame","isPaused":true}
+2026-12-11 11:34:58:214 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/url 200 14128 ms - 14
+2026-12-11 11:34:58:230 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements {"using":"css selector","value":".mobil-video a,.desktop-video a"}
+2026-12-11 11:34:59:202 - [8aede154][RemoteDebugger] Page '1' for app 'PID:7454' is ready after 2265.584084ms
+2026-12-11 11:34:59:507 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements 200 1277 ms - 379
+2026-12-11 11:34:59:539 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"document.addEventListener(\"submit\",e=>e.preventDefault(),true);window.__auditErrors=[];addEventListener(\"error\",e=>window.__auditErrors.push({message:e.message||\"resource error\",src:e.target?.src||e.filename||null}),true);addEventListener(\"unhandledrejection\",e=>window.__auditErrors.push({message:String(e.reason)}))","args":[]}
+2026-12-11 11:34:59:600 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 61 ms - 14
+2026-12-11 11:35:01:623 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"return (function inspect(selectors){\n const describe=e=>{const s=getComputedStyle(e),r=e.getBoundingClientRect();return {tag:e.tagName,id:e.id,classes:typeof e.className==='string'?e.className:'',rect:{x:r.x,y:r.y,width:r.width,height:r.height},style:Object.fromEntries(['display','visibility','opacity','position','zIndex','width','height','minWidth','minHeight','maxWidth','maxHeight','aspectRatio','transform','overflow','paddingTop','paddingBottom'].map(k=>[k,s[k]])),src:e.tagName==='IFRAME'?e.getAttribute('src'):null};};\n const nodes=selectors.flatMap(selector=>[...document.querySelectorAll(selector)].map(e=>({selector,...describe(e),ancestors:[e.parentElement,e.parentElement?.parentElement,e.parentElement?.parentElement?.parentElement].filter(Boolean).map(describe)})));\n const rules=[];const walk=(rs,href)=>{for(const r of rs){if(r.cssRules)walk(r.cssRules,href);else if(r.selectorText&&/lightbox|video-wrapper|video-container/.test(r.selectorText))rules.push({href,css:r.cssText})}};for(const s…
+2026-12-11 11:35:01:695 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 72 ms - 352
+2026-12-11 11:35:01:700 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"return window.__auditErrors||[]","args":[]}
+2026-12-11 11:35:01:705 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 5 ms - 12
+2026-12-11 11:35:01:708 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=document.querySelector(\"#cookiescript_injected\");return e?{display:getComputedStyle(e).display,text:e.innerText.slice(0,800)}:null","args":[]}
+2026-12-11 11:35:01:736 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 28 ms - 462
+2026-12-11 11:35:01:738 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/screenshot 
+2026-12-11 11:35:01:994 - [8aede154][Xcode] 2026-12-11 11:35:01.764312+0000 WebDriverAgentRunner-Runner[6984:25891] The device under test does not support HEIC image encoding. Falling back to PNG
+2026-12-11 11:35:02:100 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/screenshot 200 358 ms - 1562816
+2026-12-11 11:35:02:146 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements {"using":"css selector","value":".mobil-video a,.desktop-video a"}
+2026-12-11 11:35:02:178 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements 200 30 ms - 379
+2026-12-11 11:35:02:185 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=arguments[0],r=e.getBoundingClientRect(),s=getComputedStyle(e);return r.width>0&&r.height>0&&s.visibility!==\"hidden\"&&s.display!==\"none\"","args":[{"ELEMENT":":wdc:1796988899384","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988899384"}]}
+2026-12-11 11:35:02:212 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 27 ms - 15
+2026-12-11 11:35:02:215 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=arguments[0],r=e.getBoundingClientRect(),s=getComputedStyle(e);return r.width>0&&r.height>0&&s.visibility!==\"hidden\"&&s.display!==\"none\"","args":[{"ELEMENT":":wdc:1796988899385","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988899385"}]}
+2026-12-11 11:35:02:220 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 4 ms - 15
+2026-12-11 11:35:02:223 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=arguments[0],r=e.getBoundingClientRect(),s=getComputedStyle(e);return r.width>0&&r.height>0&&s.visibility!==\"hidden\"&&s.display!==\"none\"","args":[{"ELEMENT":":wdc:1796988899386","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988899386"}]}
+2026-12-11 11:35:02:228 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 5 ms - 14
+2026-12-11 11:35:02:229 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=arguments[0];return {unsafe:e.matches(\"input[type=file],input[type=submit],input[type=image],button[type=submit]\")||(e.tagName===\"BUTTON\"&&e.form&&e.type===\"submit\"),label:e.getAttribute(\"aria-label\")||e.textContent.trim()}","args":[{"ELEMENT":":wdc:1796988899386","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988899386"}]}
+2026-12-11 11:35:02:254 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 25 ms - 55
+2026-12-11 11:35:02:255 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"arguments[0].scrollIntoView({block:\"center\",behavior:\"instant\"})","args":[{"ELEMENT":":wdc:1796988899386","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988899386"}]}
+2026-12-11 11:35:02:270 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 15 ms - 14
+2026-12-11 11:35:03:114 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 
+2026-12-11 11:35:03:144 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 200 30 ms - 26
+2026-12-11 11:35:03:248 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context {"name":"NATIVE_APP"}
+2026-12-11 11:35:03:253 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 200 3 ms - 14
+2026-12-11 11:35:03:265 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/appium/settings {"settings":{"defaultActiveApplication":"com.apple.mobilesafari"}}
+2026-12-11 11:35:03:327 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/appium/settings 200 62 ms - 14
+2026-12-11 11:35:03:328 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements {"using":"accessibility id","value":"Prohlédnout video"}
+2026-12-11 11:35:03:610 - [8aede154][Xcode]     t =    60.38s Get all elements bound by accessibility element for: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Prohlédnout video") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Prohlédnout video")'
+2026-12-11 11:35:03:611 - [8aede154][Xcode]     t =    60.41s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:35:04:097 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements 200 723 ms - 267
+2026-12-11 11:35:04:139 - [8aede154][Xcode]     t =    60.86s     Find: Descendants matching type Any
+2026-12-11 11:35:04:143 - [8aede154][Xcode]     t =    60.87s     Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Prohlédnout video") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Prohlédnout video")'
+2026-12-11 11:35:04:144 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/B0000000-0000-0000-2621-000000000000/displayed 
+2026-12-11 11:35:04:144 - [8aede154][XCUITestDriver@6de0] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 11:35:04:698 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/B0000000-0000-0000-2621-000000000000/displayed 200 553 ms - 14
+2026-12-11 11:35:04:698 - [8aede154][Xcode]     t =    61.11s Find the "Prohlédnout video" Link
+2026-12-11 11:35:04:698 - [8aede154][Xcode]     t =    61.11s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:35:04:698 - [8aede154][Xcode]     t =    61.42s     Find: Descendants matching type Any
+2026-12-11 11:35:04:698 - [8aede154][Xcode]     t =    61.42s     Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Prohlédnout video") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Prohlédnout video")'
+2026-12-11 11:35:04:698 - [8aede154][Xcode]     t =    61.47s     Find: Identity Binding
+2026-12-11 11:35:04:768 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/B0000000-0000-0000-2621-000000000000/rect 
+2026-12-11 11:35:04:768 - [8aede154][XCUITestDriver@6de0] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 11:35:04:930 - [8aede154][Xcode]     t =    61.74s Find the "Prohlédnout video" Link
+2026-12-11 11:35:04:932 - [8aede154][Xcode]     t =    61.74s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:35:05:220 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/B0000000-0000-0000-2621-000000000000/rect 200 453 ms - 51
+2026-12-11 11:35:05:221 - [8aede154][Xcode]     t =    62.02s     Find: Descendants matching type Any
+2026-12-11 11:35:05:221 - [8aede154][Xcode]     t =    62.02s     Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Prohlédnout video") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Prohlédnout video")'
+2026-12-11 11:35:05:221 - [8aede154][Xcode]     t =    62.09s     Find: Identity Binding
+2026-12-11 11:35:05:258 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/B0000000-0000-0000-2621-000000000000/click {}
+2026-12-11 11:35:05:259 - [8aede154][XCUITestDriver@6de0] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 11:35:05:647 - [8aede154][Xcode]     t =    62.22s Find the "Prohlédnout video" Link
+2026-12-11 11:35:05:709 - [8aede154][Xcode]     t =    62.22s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:35:05:709 - [8aede154][Xcode]     t =    62.54s     Find: Descendants matching type Any
+2026-12-11 11:35:05:709 - [8aede154][Xcode]     t =    62.54s     Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Prohlédnout video") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Prohlédnout video")'
+2026-12-11 11:35:06:015 - [8aede154][Xcode]     t =    62.60s     Find: Identity Binding
+2026-12-11 11:35:06:016 - [8aede154][Xcode]     t =    62.62s Tap "Prohlédnout video" Link
+2026-12-11 11:35:06:016 - [8aede154][Xcode] 2026-12-11 11:35:05.665657+0000 WebDriverAgentRunner-Runner[6984:25436] Waiting up to 10s until com.apple.mobilesafari is in idle state (including animations)
+2026-12-11 11:35:06:016 - [8aede154][Xcode]     t =    62.62s     Wait for com.apple.mobilesafari to idle
+2026-12-11 11:35:06:016 - [8aede154][Xcode]     t =    62.63s     Find the "Prohlédnout video" Link
+2026-12-11 11:35:06:016 - [8aede154][Xcode]     t =    62.63s         Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:35:06:016 - [8aede154][Xcode]     t =    62.93s         Find: Descendants matching type Any
+2026-12-11 11:35:06:016 - [8aede154][Xcode]     t =    62.93s         Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Prohlédnout video") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Prohlédnout video")'
+2026-12-11 11:35:07:654 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/B0000000-0000-0000-2621-000000000000/click 200 2055 ms - 14
+2026-12-11 11:35:07:723 - [8aede154][Xcode]     t =    62.98s         Find: Identity Binding
+2026-12-11 11:35:07:723 - [8aede154][Xcode]     t =    63.01s Application is configured to skip UI interruption handling
+2026-12-11 11:35:07:723 - [8aede154][Xcode]     t =    63.05s     Synthesize event
+2026-12-11 11:35:07:724 - [8aede154][Xcode] 2026-12-11 11:35:06.514046+0000 WebDriverAgentRunner-Runner[6984:25436] Waiting up to 10s until com.apple.mobilesafari is in idle state (including animations)
+2026-12-11 11:35:07:724 - [8aede154][Xcode]     t =    63.47s     Wait for com.apple.mobilesafari to idle
+2026-12-11 11:35:08:402 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context {"name":"WEBVIEW_7454.1"}
+2026-12-11 11:35:08:460 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 200 58 ms - 14
+2026-12-11 11:35:08:557 - [8aede154][RemoteDebugger] Skipping 'Target.targetCreated' event with type 'frame' for app 'PID:7454': {"targetId":"frame-30064771095","type":"frame","isPaused":true}
+2026-12-11 11:35:08:982 - [8aede154][RemoteDebugger] Skipping 'Target.targetCreated' event with type 'frame' for app 'PID:7454': {"targetId":"frame-30064771096","type":"frame","isPaused":true}
+2026-12-11 11:35:10:504 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"return (function inspect(selectors){\n const describe=e=>{const s=getComputedStyle(e),r=e.getBoundingClientRect();return {tag:e.tagName,id:e.id,classes:typeof e.className==='string'?e.className:'',rect:{x:r.x,y:r.y,width:r.width,height:r.height},style:Object.fromEntries(['display','visibility','opacity','position','zIndex','width','height','minWidth','minHeight','maxWidth','maxHeight','aspectRatio','transform','overflow','paddingTop','paddingBottom'].map(k=>[k,s[k]])),src:e.tagName==='IFRAME'?e.getAttribute('src'):null};};\n const nodes=selectors.flatMap(selector=>[...document.querySelectorAll(selector)].map(e=>({selector,...describe(e),ancestors:[e.parentElement,e.parentElement?.parentElement,e.parentElement?.parentElement?.parentElement].filter(Boolean).map(describe)})));\n const rules=[];const walk=(rs,href)=>{for(const r of rs){if(r.cssRules)walk(r.cssRules,href);else if(r.selectorText&&/lightbox|video-wrapper|video-container/.test(r.selectorText))rules.push({href,css:r.cssText})}};for(const s…
+2026-12-11 11:35:10:595 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 91 ms - 12762
+2026-12-11 11:35:10:598 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"return window.__auditErrors||[]","args":[]}
+2026-12-11 11:35:10:605 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 7 ms - 12
+2026-12-11 11:35:10:606 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=document.querySelector(\"#cookiescript_injected\");return e?{display:getComputedStyle(e).display,text:e.innerText.slice(0,800)}:null","args":[]}
+2026-12-11 11:35:10:612 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 6 ms - 462
+2026-12-11 11:35:10:614 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/screenshot 
+2026-12-11 11:35:10:677 - [8aede154][Xcode] 2026-12-11 11:35:10.664142+0000 WebDriverAgentRunner-Runner[6984:26006] The device under test does not support HEIC image encoding. Falling back to PNG
+2026-12-11 11:35:11:029 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/screenshot 200 414 ms - 2479120
+2026-12-11 11:35:16:202 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"return (function inspect(selectors){\n const describe=e=>{const s=getComputedStyle(e),r=e.getBoundingClientRect();return {tag:e.tagName,id:e.id,classes:typeof e.className==='string'?e.className:'',rect:{x:r.x,y:r.y,width:r.width,height:r.height},style:Object.fromEntries(['display','visibility','opacity','position','zIndex','width','height','minWidth','minHeight','maxWidth','maxHeight','aspectRatio','transform','overflow','paddingTop','paddingBottom'].map(k=>[k,s[k]])),src:e.tagName==='IFRAME'?e.getAttribute('src'):null};};\n const nodes=selectors.flatMap(selector=>[...document.querySelectorAll(selector)].map(e=>({selector,...describe(e),ancestors:[e.parentElement,e.parentElement?.parentElement,e.parentElement?.parentElement?.parentElement].filter(Boolean).map(describe)})));\n const rules=[];const walk=(rs,href)=>{for(const r of rs){if(r.cssRules)walk(r.cssRules,href);else if(r.selectorText&&/lightbox|video-wrapper|video-container/.test(r.selectorText))rules.push({href,css:r.cssText})}};for(const s…
+2026-12-11 11:35:16:236 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 34 ms - 12762
+2026-12-11 11:35:16:238 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"return window.__auditErrors||[]","args":[]}
+2026-12-11 11:35:16:243 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 4 ms - 12
+2026-12-11 11:35:16:249 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=document.querySelector(\"#cookiescript_injected\");return e?{display:getComputedStyle(e).display,text:e.innerText.slice(0,800)}:null","args":[]}
+2026-12-11 11:35:16:254 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 6 ms - 462
+2026-12-11 11:35:16:255 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/screenshot 
+2026-12-11 11:35:16:352 - [8aede154][Xcode] 2026-12-11 11:35:16.275158+0000 WebDriverAgentRunner-Runner[6984:25889] The device under test does not support HEIC image encoding. Falling back to PNG
+2026-12-11 11:35:16:671 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/screenshot 200 412 ms - 2479120
+2026-12-11 11:35:16:721 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements {"using":"css selector","value":"#elementor-lightbox iframe"}
+2026-12-11 11:35:16:736 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements 200 15 ms - 103
+2026-12-11 11:35:16:737 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=arguments[0],r=e.getBoundingClientRect(),s=getComputedStyle(e);return r.width>0&&r.height>0&&s.visibility!==\"hidden\"&&s.display!==\"none\"","args":[{"ELEMENT":":wdc:1796988899388","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988899388"}]}
+2026-12-11 11:35:16:742 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 5 ms - 14
+2026-12-11 11:35:16:743 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/frame {"id":{"ELEMENT":":wdc:1796988899388","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988899388"}}
+2026-12-11 11:35:16:770 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/frame 500 22 ms - 2966
+2026-12-11 11:35:16:771 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/frame {"id":null}
+2026-12-11 11:35:16:772 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/frame 200 1 ms - 14
+2026-12-11 11:35:16:773 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements {"using":"css selector","value":"#elementor-lightbox .dialog-close-button"}
+2026-12-11 11:35:16:795 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements 200 21 ms - 103
+2026-12-11 11:35:16:796 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=arguments[0],r=e.getBoundingClientRect(),s=getComputedStyle(e);return r.width>0&&r.height>0&&s.visibility!==\"hidden\"&&s.display!==\"none\"","args":[{"ELEMENT":":wdc:1796988899389","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988899389"}]}
+2026-12-11 11:35:16:803 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 7 ms - 14
+2026-12-11 11:35:16:804 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=arguments[0];return {unsafe:e.matches(\"input[type=file],input[type=submit],input[type=image],button[type=submit]\")||(e.tagName===\"BUTTON\"&&e.form&&e.type===\"submit\"),label:e.getAttribute(\"aria-label\")||e.textContent.trim()}","args":[{"ELEMENT":":wdc:1796988899389","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988899389"}]}
+2026-12-11 11:35:16:829 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 24 ms - 51
+2026-12-11 11:35:16:830 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"arguments[0].scrollIntoView({block:\"center\",behavior:\"instant\"})","args":[{"ELEMENT":":wdc:1796988899389","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988899389"}]}
+2026-12-11 11:35:16:856 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 24 ms - 14
+2026-12-11 11:35:17:459 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 
+2026-12-11 11:35:17:460 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 200 1 ms - 26
+2026-12-11 11:35:17:461 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context {"name":"NATIVE_APP"}
+2026-12-11 11:35:17:462 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 200 1 ms - 14
+2026-12-11 11:35:17:463 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/appium/settings {"settings":{"defaultActiveApplication":"com.apple.mobilesafari"}}
+2026-12-11 11:35:17:464 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/appium/settings 200 1 ms - 14
+2026-12-11 11:35:17:466 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements {"using":"accessibility id","value":"Zavřít (Esc)"}
+2026-12-11 11:35:17:509 - [8aede154][Xcode]     t =    74.45s Get all elements bound by accessibility element for: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Zavřít (Esc)") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Zavřít (Esc)")'
+2026-12-11 11:35:17:543 - [8aede154][Xcode]     t =    74.48s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:35:17:966 - [8aede154][Xcode]     t =    74.92s     Find: Descendants matching type Any
+2026-12-11 11:35:17:969 - [8aede154][Xcode]     t =    74.93s     Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Zavřít (Esc)") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Zavřít (Esc)")'
+2026-12-11 11:35:18:016 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements 200 549 ms - 139
+2026-12-11 11:35:18:018 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/4A020000-0000-0000-2621-000000000000/displayed 
+2026-12-11 11:35:18:018 - [8aede154][XCUITestDriver@6de0] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 11:35:18:059 - [8aede154][Xcode]     t =    74.98s Find the "Zavřít (Esc)" Button
+2026-12-11 11:35:18:063 - [8aede154][Xcode]     t =    74.98s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:35:18:293 - [8aede154][Xcode]     t =    75.23s     Find: Descendants matching type Any
+2026-12-11 11:35:18:293 - [8aede154][Xcode]     t =    75.23s     Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Zavřít (Esc)") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Zavřít (Esc)")'
+2026-12-11 11:35:18:315 - [8aede154][Xcode]     t =    75.26s     Find: Identity Binding
+2026-12-11 11:35:18:341 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/4A020000-0000-0000-2621-000000000000/displayed 200 323 ms - 14
+2026-12-11 11:35:18:341 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/4A020000-0000-0000-2621-000000000000/rect 
+2026-12-11 11:35:18:342 - [8aede154][XCUITestDriver@6de0] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 11:35:18:351 - [8aede154][Xcode]     t =    75.30s Find the "Zavřít (Esc)" Button
+2026-12-11 11:35:18:352 - [8aede154][Xcode]     t =    75.30s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:35:18:626 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/4A020000-0000-0000-2621-000000000000/rect 200 284 ms - 49
+2026-12-11 11:35:18:628 - [8aede154][Xcode]     t =    75.54s     Find: Descendants matching type Any
+2026-12-11 11:35:18:628 - [8aede154][Xcode]     t =    75.54s     Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Zavřít (Esc)") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Zavřít (Esc)")'
+2026-12-11 11:35:18:628 - [8aede154][Xcode]     t =    75.57s     Find: Identity Binding
+2026-12-11 11:35:18:629 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/4A020000-0000-0000-2621-000000000000/click {}
+2026-12-11 11:35:18:629 - [8aede154][XCUITestDriver@6de0] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 11:35:18:638 - [8aede154][Xcode]     t =    75.59s Find the "Zavřít (Esc)" Button
+2026-12-11 11:35:18:638 - [8aede154][Xcode]     t =    75.59s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:35:18:898 - [8aede154][Xcode]     t =    75.85s     Find: Descendants matching type Any
+2026-12-11 11:35:18:902 - [8aede154][Xcode]     t =    75.86s     Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Zavřít (Esc)") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Zavřít (Esc)")'
+2026-12-11 11:35:18:996 - [8aede154][Xcode]     t =    75.89s     Find: Identity Binding
+2026-12-11 11:35:18:996 - [8aede154][Xcode]     t =    75.92s Tap "Zavřít (Esc)" Button
+2026-12-11 11:35:18:996 - [8aede154][Xcode] 2026-12-11 11:35:18.965678+0000 WebDriverAgentRunner-Runner[6984:25436] Waiting up to 10s until com.apple.mobilesafari is in idle state (including animations)
+2026-12-11 11:35:18:996 - [8aede154][Xcode]     t =    75.92s     Wait for com.apple.mobilesafari to idle
+2026-12-11 11:35:18:996 - [8aede154][Xcode]     t =    75.93s     Find the "Zavřít (Esc)" Button
+2026-12-11 11:35:18:997 - [8aede154][Xcode]     t =    75.93s         Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:35:19:228 - [8aede154][Xcode]     t =    76.18s         Find: Descendants matching type Any
+2026-12-11 11:35:19:230 - [8aede154][Xcode]     t =    76.19s         Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Zavřít (Esc)") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Zavřít (Esc)")'
+2026-12-11 11:35:19:257 - [8aede154][Xcode]     t =    76.22s         Find: Identity Binding
+2026-12-11 11:35:19:266 - [8aede154][Xcode]     t =    76.22s Application is configured to skip UI interruption handling
+2026-12-11 11:35:19:301 - [8aede154][Xcode]     t =    76.26s     Synthesize event
+2026-12-11 11:35:19:708 - [8aede154][Xcode] 2026-12-11 11:35:19.695470+0000 WebDriverAgentRunner-Runner[6984:25436] Waiting up to 10s until com.apple.mobilesafari is in idle state (including animations)
+2026-12-11 11:35:19:708 - [8aede154][Xcode]     t =    76.66s     Wait for com.apple.mobilesafari to idle
+2026-12-11 11:35:19:797 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/4A020000-0000-0000-2621-000000000000/click 200 1167 ms - 14
+2026-12-11 11:35:20:430 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context {"name":"WEBVIEW_7454.1"}
+2026-12-11 11:35:20:432 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 200 2 ms - 14
+2026-12-11 11:35:20:936 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"return (function inspect(selectors){\n const describe=e=>{const s=getComputedStyle(e),r=e.getBoundingClientRect();return {tag:e.tagName,id:e.id,classes:typeof e.className==='string'?e.className:'',rect:{x:r.x,y:r.y,width:r.width,height:r.height},style:Object.fromEntries(['display','visibility','opacity','position','zIndex','width','height','minWidth','minHeight','maxWidth','maxHeight','aspectRatio','transform','overflow','paddingTop','paddingBottom'].map(k=>[k,s[k]])),src:e.tagName==='IFRAME'?e.getAttribute('src'):null};};\n const nodes=selectors.flatMap(selector=>[...document.querySelectorAll(selector)].map(e=>({selector,...describe(e),ancestors:[e.parentElement,e.parentElement?.parentElement,e.parentElement?.parentElement?.parentElement].filter(Boolean).map(describe)})));\n const rules=[];const walk=(rs,href)=>{for(const r of rs){if(r.cssRules)walk(r.cssRules,href);else if(r.selectorText&&/lightbox|video-wrapper|video-container/.test(r.selectorText))rules.push({href,css:r.cssText})}};for(const s…
+2026-12-11 11:35:20:945 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 9 ms - 6775
+2026-12-11 11:35:20:948 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"return window.__auditErrors||[]","args":[]}
+2026-12-11 11:35:20:953 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 5 ms - 12
+2026-12-11 11:35:20:954 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=document.querySelector(\"#cookiescript_injected\");return e?{display:getComputedStyle(e).display,text:e.innerText.slice(0,800)}:null","args":[]}
+2026-12-11 11:35:20:958 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 4 ms - 462
+2026-12-11 11:35:20:960 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/screenshot 
+2026-12-11 11:35:20:964 - [8aede154][Xcode] 2026-12-11 11:35:20.963045+0000 WebDriverAgentRunner-Runner[6984:25891] The device under test does not support HEIC image encoding. Falling back to PNG
+2026-12-11 11:35:21:271 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/screenshot 200 304 ms - 1239948
+2026-12-11 11:35:21:278 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements {"using":"css selector","value":".mobil-video a,.desktop-video a"}
+2026-12-11 11:35:21:287 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements 200 8 ms - 379
+2026-12-11 11:35:21:288 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=arguments[0],r=e.getBoundingClientRect(),s=getComputedStyle(e);return r.width>0&&r.height>0&&s.visibility!==\"hidden\"&&s.display!==\"none\"","args":[{"ELEMENT":":wdc:1796988899384","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988899384"}]}
+2026-12-11 11:35:21:292 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 4 ms - 15
+2026-12-11 11:35:21:293 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=arguments[0],r=e.getBoundingClientRect(),s=getComputedStyle(e);return r.width>0&&r.height>0&&s.visibility!==\"hidden\"&&s.display!==\"none\"","args":[{"ELEMENT":":wdc:1796988899385","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988899385"}]}
+2026-12-11 11:35:21:297 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 5 ms - 15
+2026-12-11 11:35:21:298 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=arguments[0],r=e.getBoundingClientRect(),s=getComputedStyle(e);return r.width>0&&r.height>0&&s.visibility!==\"hidden\"&&s.display!==\"none\"","args":[{"ELEMENT":":wdc:1796988899386","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988899386"}]}
+2026-12-11 11:35:21:302 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 4 ms - 14
+2026-12-11 11:35:21:305 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=arguments[0];return {unsafe:e.matches(\"input[type=file],input[type=submit],input[type=image],button[type=submit]\")||(e.tagName===\"BUTTON\"&&e.form&&e.type===\"submit\"),label:e.getAttribute(\"aria-label\")||e.textContent.trim()}","args":[{"ELEMENT":":wdc:1796988899386","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988899386"}]}
+2026-12-11 11:35:21:310 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 5 ms - 55
+2026-12-11 11:35:21:314 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"arguments[0].scrollIntoView({block:\"center\",behavior:\"instant\"})","args":[{"ELEMENT":":wdc:1796988899386","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988899386"}]}
+2026-12-11 11:35:21:320 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 6 ms - 14
+2026-12-11 11:35:21:924 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 
+2026-12-11 11:35:21:926 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 200 2 ms - 26
+2026-12-11 11:35:21:927 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context {"name":"NATIVE_APP"}
+2026-12-11 11:35:21:928 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 200 1 ms - 14
+2026-12-11 11:35:21:929 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/appium/settings {"settings":{"defaultActiveApplication":"com.apple.mobilesafari"}}
+2026-12-11 11:35:21:929 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/appium/settings 200 1 ms - 14
+2026-12-11 11:35:21:930 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements {"using":"accessibility id","value":"Prohlédnout video"}
+2026-12-11 11:35:21:936 - [8aede154][Xcode]     t =    78.89s Get all elements bound by accessibility element for: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Prohlédnout video") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Prohlédnout video")'
+2026-12-11 11:35:21:937 - [8aede154][Xcode]     t =    78.89s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:35:22:202 - [8aede154][Xcode]     t =    79.16s     Find: Descendants matching type Any
+2026-12-11 11:35:22:204 - [8aede154][Xcode]     t =    79.16s     Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Prohlédnout video") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Prohlédnout video")'
+2026-12-11 11:35:22:267 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements 200 337 ms - 267
+2026-12-11 11:35:22:269 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/B0000000-0000-0000-2621-000000000000/displayed 
+2026-12-11 11:35:22:269 - [8aede154][XCUITestDriver@6de0] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 11:35:22:276 - [8aede154][Xcode]     t =    79.23s Find the "Prohlédnout video" Link
+2026-12-11 11:35:22:280 - [8aede154][Xcode]     t =    79.23s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:35:22:494 - [8aede154][Xcode]     t =    79.44s     Find: Descendants matching type Any
+2026-12-11 11:35:22:494 - [8aede154][Xcode]     t =    79.45s     Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Prohlédnout video") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Prohlédnout video")'
+2026-12-11 11:35:22:524 - [8aede154][Xcode]     t =    79.47s     Find: Identity Binding
+2026-12-11 11:35:22:544 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/B0000000-0000-0000-2621-000000000000/displayed 200 275 ms - 14
+2026-12-11 11:35:22:546 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/B0000000-0000-0000-2621-000000000000/rect 
+2026-12-11 11:35:22:546 - [8aede154][XCUITestDriver@6de0] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 11:35:22:550 - [8aede154][Xcode]     t =    79.51s Find the "Prohlédnout video" Link
+2026-12-11 11:35:22:556 - [8aede154][Xcode]     t =    79.51s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:35:22:824 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/B0000000-0000-0000-2621-000000000000/rect 200 278 ms - 51
+2026-12-11 11:35:22:835 - [8aede154][Xcode]     t =    79.72s     Find: Descendants matching type Any
+2026-12-11 11:35:22:835 - [8aede154][Xcode]     t =    79.73s     Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Prohlédnout video") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Prohlédnout video")'
+2026-12-11 11:35:22:835 - [8aede154][Xcode]     t =    79.75s     Find: Identity Binding
+2026-12-11 11:35:22:835 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/B0000000-0000-0000-2621-000000000000/click {}
+2026-12-11 11:35:22:835 - [8aede154][XCUITestDriver@6de0] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 11:35:22:847 - [8aede154][Xcode]     t =    79.80s Find the "Prohlédnout video" Link
+2026-12-11 11:35:22:852 - [8aede154][Xcode]     t =    79.80s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:35:23:053 - [8aede154][Xcode]     t =    80.01s     Find: Descendants matching type Any
+2026-12-11 11:35:23:057 - [8aede154][Xcode]     t =    80.01s     Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Prohlédnout video") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Prohlédnout video")'
+2026-12-11 11:35:23:081 - [8aede154][Xcode]     t =    80.04s     Find: Identity Binding
+2026-12-11 11:35:23:153 - [8aede154][Xcode]     t =    80.06s Tap "Prohlédnout video" Link
+2026-12-11 11:35:23:153 - [8aede154][Xcode] 2026-12-11 11:35:23.101641+0000 WebDriverAgentRunner-Runner[6984:25436] Waiting up to 10s until com.apple.mobilesafari is in idle state (including animations)
+2026-12-11 11:35:23:153 - [8aede154][Xcode]     t =    80.06s     Wait for com.apple.mobilesafari to idle
+2026-12-11 11:35:23:154 - [8aede154][Xcode]     t =    80.07s     Find the "Prohlédnout video" Link
+2026-12-11 11:35:23:154 - [8aede154][Xcode]     t =    80.07s         Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:35:23:337 - [8aede154][Xcode]     t =    80.29s         Find: Descendants matching type Any
+2026-12-11 11:35:23:347 - [8aede154][Xcode]     t =    80.29s         Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Prohlédnout video") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Prohlédnout video")'
+2026-12-11 11:35:23:361 - [8aede154][Xcode]     t =    80.32s         Find: Identity Binding
+2026-12-11 11:35:23:369 - [8aede154][Xcode]     t =    80.33s Application is configured to skip UI interruption handling
+2026-12-11 11:35:23:401 - [8aede154][Xcode]     t =    80.36s     Synthesize event
+2026-12-11 11:35:23:623 - [8aede154][RemoteDebugger] Skipping 'Target.targetCreated' event with type 'frame' for app 'PID:7454': {"targetId":"frame-30064771097","type":"frame","isPaused":true}
+2026-12-11 11:35:23:672 - [8aede154][RemoteDebugger] Skipping 'Target.targetCreated' event with type 'frame' for app 'PID:7454': {"targetId":"frame-30064771098","type":"frame","isPaused":true}
+2026-12-11 11:35:23:836 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/B0000000-0000-0000-2621-000000000000/click 200 998 ms - 14
+2026-12-11 11:35:23:846 - [8aede154][Xcode] 2026-12-11 11:35:23.724505+0000 WebDriverAgentRunner-Runner[6984:25436] Waiting up to 10s until com.apple.mobilesafari is in idle state (including animations)
+2026-12-11 11:35:23:846 - [8aede154][Xcode]     t =    80.68s     Wait for com.apple.mobilesafari to idle
+2026-12-11 11:35:24:451 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context {"name":"WEBVIEW_7454.1"}
+2026-12-11 11:35:24:460 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 200 9 ms - 14
+2026-12-11 11:35:24:684 - [8aede154][RemoteDebugger] Skipping 'Target.targetCreated' event with type 'frame' for app 'PID:7454': {"targetId":"frame-30064771099","type":"frame","isPaused":true}
+2026-12-11 11:35:27:466 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"return (function inspect(selectors){\n const describe=e=>{const s=getComputedStyle(e),r=e.getBoundingClientRect();return {tag:e.tagName,id:e.id,classes:typeof e.className==='string'?e.className:'',rect:{x:r.x,y:r.y,width:r.width,height:r.height},style:Object.fromEntries(['display','visibility','opacity','position','zIndex','width','height','minWidth','minHeight','maxWidth','maxHeight','aspectRatio','transform','overflow','paddingTop','paddingBottom'].map(k=>[k,s[k]])),src:e.tagName==='IFRAME'?e.getAttribute('src'):null};};\n const nodes=selectors.flatMap(selector=>[...document.querySelectorAll(selector)].map(e=>({selector,...describe(e),ancestors:[e.parentElement,e.parentElement?.parentElement,e.parentElement?.parentElement?.parentElement].filter(Boolean).map(describe)})));\n const rules=[];const walk=(rs,href)=>{for(const r of rs){if(r.cssRules)walk(r.cssRules,href);else if(r.selectorText&&/lightbox|video-wrapper|video-container/.test(r.selectorText))rules.push({href,css:r.cssText})}};for(const s…
+2026-12-11 11:35:27:481 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 15 ms - 12762
+2026-12-11 11:35:27:485 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"return window.__auditErrors||[]","args":[]}
+2026-12-11 11:35:27:489 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 4 ms - 12
+2026-12-11 11:35:27:490 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=document.querySelector(\"#cookiescript_injected\");return e?{display:getComputedStyle(e).display,text:e.innerText.slice(0,800)}:null","args":[]}
+2026-12-11 11:35:27:494 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 4 ms - 462
+2026-12-11 11:35:27:495 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/screenshot 
+2026-12-11 11:35:27:508 - [8aede154][Xcode] 2026-12-11 11:35:27.500879+0000 WebDriverAgentRunner-Runner[6984:25889] The device under test does not support HEIC image encoding. Falling back to PNG
+2026-12-11 11:35:27:866 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/screenshot 200 368 ms - 2479120
+2026-12-11 11:35:27:881 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/orientation {"orientation":"LANDSCAPE"}
+2026-12-11 11:35:27:881 - [8aede154][XCUITestDriver@6de0] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 11:35:28:119 - [8aede154][Xcode] 2026-12-11 11:35:28.118095+0000 WebDriverAgentRunner-Runner[6984:25436] Getting the most recent active application (out of 2 total items)
+2026-12-11 11:35:28:120 - [8aede154][Xcode]     t =    85.08s Setting device orientation to Landscape Left
+2026-12-11 11:35:28:148 - [8aede154][Xcode]     t =    85.10s     Device orientation changed to Landscape Left
+2026-12-11 11:35:32:112 - [8aede154][Xcode]     t =    87.18s     Interface orientation changed to Landscape Right
+2026-12-11 11:35:32:193 - [8aede154][Xcode] 2026-12-11 11:35:30.251474+0000 WebDriverAgentRunner-Runner[6984:25436] Waiting up to 10s until com.apple.mobilesafari is in idle state (including animations)
+2026-12-11 11:35:32:193 - [8aede154][Xcode]     t =    87.21s     Wait for com.apple.mobilesafari to idle
+2026-12-11 11:35:32:194 - [8aede154][Xcode] 2026-12-11 11:35:30.840695+0000 WebDriverAgentRunner-Runner[6984:25436] Waiting up to 10s until com.apple.springboard is in idle state (including animations)
+2026-12-11 11:35:32:194 - [8aede154][Xcode]     t =    88.03s     Wait for com.apple.springboard to idle
+2026-12-11 11:35:32:194 - [8aede154][Xcode] 2026-12-11 11:35:31.588454+0000 WebDriverAgentRunner-Runner[6984:25436] Waiting up to 2s until com.apple.mobilesafari is in idle state (including animations)
+2026-12-11 11:35:32:194 - [8aede154][Xcode]     t =    88.55s Wait for com.apple.mobilesafari to idle
+2026-12-11 11:35:32:208 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/orientation 200 4324 ms - 14
+2026-12-11 11:35:33:023 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/url {"url":"https://oranzovka.cz/"}
+2026-12-11 11:35:35:143 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/url 200 2119 ms - 14
+2026-12-11 11:35:35:147 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements {"using":"css selector","value":".mobil-video a,.desktop-video a"}
+2026-12-11 11:35:35:384 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements 200 237 ms - 379
+2026-12-11 11:35:35:385 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"document.addEventListener(\"submit\",e=>e.preventDefault(),true);window.__auditErrors=[];addEventListener(\"error\",e=>window.__auditErrors.push({message:e.message||\"resource error\",src:e.target?.src||e.filename||null}),true);addEventListener(\"unhandledrejection\",e=>window.__auditErrors.push({message:String(e.reason)}))","args":[]}
+2026-12-11 11:35:35:394 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 9 ms - 14
+2026-12-11 11:35:37:401 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"return (function inspect(selectors){\n const describe=e=>{const s=getComputedStyle(e),r=e.getBoundingClientRect();return {tag:e.tagName,id:e.id,classes:typeof e.className==='string'?e.className:'',rect:{x:r.x,y:r.y,width:r.width,height:r.height},style:Object.fromEntries(['display','visibility','opacity','position','zIndex','width','height','minWidth','minHeight','maxWidth','maxHeight','aspectRatio','transform','overflow','paddingTop','paddingBottom'].map(k=>[k,s[k]])),src:e.tagName==='IFRAME'?e.getAttribute('src'):null};};\n const nodes=selectors.flatMap(selector=>[...document.querySelectorAll(selector)].map(e=>({selector,...describe(e),ancestors:[e.parentElement,e.parentElement?.parentElement,e.parentElement?.parentElement?.parentElement].filter(Boolean).map(describe)})));\n const rules=[];const walk=(rs,href)=>{for(const r of rs){if(r.cssRules)walk(r.cssRules,href);else if(r.selectorText&&/lightbox|video-wrapper|video-container/.test(r.selectorText))rules.push({href,css:r.cssText})}};for(const s…
+2026-12-11 11:35:37:427 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 26 ms - 352
+2026-12-11 11:35:37:430 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"return window.__auditErrors||[]","args":[]}
+2026-12-11 11:35:37:449 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 19 ms - 12
+2026-12-11 11:35:37:451 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=document.querySelector(\"#cookiescript_injected\");return e?{display:getComputedStyle(e).display,text:e.innerText.slice(0,800)}:null","args":[]}
+2026-12-11 11:35:37:455 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 4 ms - 14
+2026-12-11 11:35:37:456 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/screenshot 
+2026-12-11 11:35:37:472 - [8aede154][Xcode] 2026-12-11 11:35:37.470948+0000 WebDriverAgentRunner-Runner[6984:25889] The device under test does not support HEIC image encoding. Falling back to PNG
+2026-12-11 11:35:37:962 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/screenshot 200 506 ms - 1728940
+2026-12-11 11:35:37:998 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements {"using":"css selector","value":".mobil-video a,.desktop-video a"}
+2026-12-11 11:35:38:005 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements 200 6 ms - 379
+2026-12-11 11:35:38:006 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=arguments[0],r=e.getBoundingClientRect(),s=getComputedStyle(e);return r.width>0&&r.height>0&&s.visibility!==\"hidden\"&&s.display!==\"none\"","args":[{"ELEMENT":":wdc:1796988935369","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988935369"}]}
+2026-12-11 11:35:38:011 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 5 ms - 15
+2026-12-11 11:35:38:020 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=arguments[0],r=e.getBoundingClientRect(),s=getComputedStyle(e);return r.width>0&&r.height>0&&s.visibility!==\"hidden\"&&s.display!==\"none\"","args":[{"ELEMENT":":wdc:1796988935370","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988935370"}]}
+2026-12-11 11:35:38:025 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 5 ms - 15
+2026-12-11 11:35:38:026 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=arguments[0],r=e.getBoundingClientRect(),s=getComputedStyle(e);return r.width>0&&r.height>0&&s.visibility!==\"hidden\"&&s.display!==\"none\"","args":[{"ELEMENT":":wdc:1796988935371","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988935371"}]}
+2026-12-11 11:35:38:030 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 4 ms - 15
+2026-12-11 11:35:38:031 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=arguments[0],r=e.getBoundingClientRect(),s=getComputedStyle(e);return r.width>0&&r.height>0&&s.visibility!==\"hidden\"&&s.display!==\"none\"","args":[{"ELEMENT":":wdc:1796988935372","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988935372"}]}
+2026-12-11 11:35:38:036 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 4 ms - 14
+2026-12-11 11:35:38:037 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=arguments[0];return {unsafe:e.matches(\"input[type=file],input[type=submit],input[type=image],button[type=submit]\")||(e.tagName===\"BUTTON\"&&e.form&&e.type===\"submit\"),label:e.getAttribute(\"aria-label\")||e.textContent.trim()}","args":[{"ELEMENT":":wdc:1796988935372","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988935372"}]}
+2026-12-11 11:35:38:041 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 4 ms - 55
+2026-12-11 11:35:38:042 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"arguments[0].scrollIntoView({block:\"center\",behavior:\"instant\"})","args":[{"ELEMENT":":wdc:1796988935372","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988935372"}]}
+2026-12-11 11:35:38:049 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 7 ms - 14
+2026-12-11 11:35:38:651 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 
+2026-12-11 11:35:38:652 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 200 1 ms - 26
+2026-12-11 11:35:38:653 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context {"name":"NATIVE_APP"}
+2026-12-11 11:35:38:654 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 200 1 ms - 14
+2026-12-11 11:35:38:655 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/appium/settings {"settings":{"defaultActiveApplication":"com.apple.mobilesafari"}}
+2026-12-11 11:35:38:656 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/appium/settings 200 1 ms - 14
+2026-12-11 11:35:38:657 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements {"using":"accessibility id","value":"Prohlédnout video"}
+2026-12-11 11:35:38:665 - [8aede154][Xcode]     t =    95.62s Get all elements bound by accessibility element for: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Prohlédnout video") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Prohlédnout video")'
+2026-12-11 11:35:38:670 - [8aede154][Xcode]     t =    95.63s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:35:38:990 - [8aede154][Xcode]     t =    95.94s     Find: Descendants matching type Any
+2026-12-11 11:35:38:990 - [8aede154][Xcode]     t =    95.95s     Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Prohlédnout video") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Prohlédnout video")'
+2026-12-11 11:35:39:034 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements 200 377 ms - 267
+2026-12-11 11:35:39:036 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/1E030000-0000-0000-2621-000000000000/displayed 
+2026-12-11 11:35:39:036 - [8aede154][XCUITestDriver@6de0] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 11:35:39:046 - [8aede154][Xcode]     t =    96.00s Find the "Prohlédnout video" Link
+2026-12-11 11:35:39:046 - [8aede154][Xcode]     t =    96.00s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:35:39:314 - [8aede154][Xcode]     t =    96.25s     Find: Descendants matching type Any
+2026-12-11 11:35:39:314 - [8aede154][Xcode]     t =    96.25s     Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Prohlédnout video") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Prohlédnout video")'
+2026-12-11 11:35:39:325 - [8aede154][Xcode]     t =    96.28s     Find: Identity Binding
+2026-12-11 11:35:39:347 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/1E030000-0000-0000-2621-000000000000/displayed 200 311 ms - 14
+2026-12-11 11:35:39:348 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/1E030000-0000-0000-2621-000000000000/rect 
+2026-12-11 11:35:39:348 - [8aede154][XCUITestDriver@6de0] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 11:35:39:357 - [8aede154][Xcode]     t =    96.31s Find the "Prohlédnout video" Link
+2026-12-11 11:35:39:357 - [8aede154][Xcode]     t =    96.31s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:35:39:597 - [8aede154][Xcode]     t =    96.55s     Find: Descendants matching type Any
+2026-12-11 11:35:39:602 - [8aede154][Xcode]     t =    96.56s     Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Prohlédnout video") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Prohlédnout video")'
+2026-12-11 11:35:39:626 - [8aede154][Xcode]     t =    96.58s     Find: Identity Binding
+2026-12-11 11:35:39:658 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/1E030000-0000-0000-2621-000000000000/rect 200 310 ms - 51
+2026-12-11 11:35:39:662 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/1E030000-0000-0000-2621-000000000000/click {}
+2026-12-11 11:35:39:662 - [8aede154][XCUITestDriver@6de0] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 11:35:39:665 - [8aede154][Xcode]     t =    96.62s Find the "Prohlédnout video" Link
+2026-12-11 11:35:39:666 - [8aede154][Xcode]     t =    96.62s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:35:39:892 - [8aede154][Xcode]     t =    96.85s     Find: Descendants matching type Any
+2026-12-11 11:35:39:896 - [8aede154][Xcode]     t =    96.85s     Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Prohlédnout video") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Prohlédnout video")'
+2026-12-11 11:35:39:924 - [8aede154][Xcode]     t =    96.88s     Find: Identity Binding
+2026-12-11 11:35:39:938 - [8aede154][Xcode]     t =    96.89s Tap "Prohlédnout video" Link
+2026-12-11 11:35:39:938 - [8aede154][Xcode] 2026-12-11 11:35:39.935924+0000 WebDriverAgentRunner-Runner[6984:25436] Waiting up to 10s until com.apple.mobilesafari is in idle state (including animations)
+2026-12-11 11:35:39:938 - [8aede154][Xcode]     t =    96.89s     Wait for com.apple.mobilesafari to idle
+2026-12-11 11:35:39:946 - [8aede154][Xcode]     t =    96.90s     Find the "Prohlédnout video" Link
+2026-12-11 11:35:39:946 - [8aede154][Xcode]     t =    96.90s         Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:35:40:182 - [8aede154][Xcode]     t =    97.12s         Find: Descendants matching type Any
+2026-12-11 11:35:40:182 - [8aede154][Xcode]     t =    97.12s         Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Prohlédnout video") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Prohlédnout video")'
+2026-12-11 11:35:40:211 - [8aede154][Xcode]     t =    97.15s         Find: Identity Binding
+2026-12-11 11:35:40:219 - [8aede154][Xcode]     t =    97.16s Application is configured to skip UI interruption handling
+2026-12-11 11:35:40:247 - [8aede154][Xcode]     t =    97.20s     Synthesize event
+2026-12-11 11:35:40:607 - [8aede154][RemoteDebugger] Skipping 'Target.targetCreated' event with type 'frame' for app 'PID:7454': {"targetId":"frame-30064771119","type":"frame","isPaused":true}
+2026-12-11 11:35:40:609 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/1E030000-0000-0000-2621-000000000000/click 200 946 ms - 14
+2026-12-11 11:35:40:610 - [8aede154][Xcode] 2026-12-11 11:35:40.595725+0000 WebDriverAgentRunner-Runner[6984:25436] Waiting up to 10s until com.apple.mobilesafari is in idle state (including animations)
+2026-12-11 11:35:40:611 - [8aede154][Xcode]     t =    97.55s     Wait for com.apple.mobilesafari to idle
+2026-12-11 11:35:41:062 - [8aede154][RemoteDebugger] Skipping 'Target.targetCreated' event with type 'frame' for app 'PID:7454': {"targetId":"frame-30064771120","type":"frame","isPaused":true}
+2026-12-11 11:35:41:224 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context {"name":"WEBVIEW_7454.1"}
+2026-12-11 11:35:41:228 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 200 5 ms - 14
+2026-12-11 11:35:43:232 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"return (function inspect(selectors){\n const describe=e=>{const s=getComputedStyle(e),r=e.getBoundingClientRect();return {tag:e.tagName,id:e.id,classes:typeof e.className==='string'?e.className:'',rect:{x:r.x,y:r.y,width:r.width,height:r.height},style:Object.fromEntries(['display','visibility','opacity','position','zIndex','width','height','minWidth','minHeight','maxWidth','maxHeight','aspectRatio','transform','overflow','paddingTop','paddingBottom'].map(k=>[k,s[k]])),src:e.tagName==='IFRAME'?e.getAttribute('src'):null};};\n const nodes=selectors.flatMap(selector=>[...document.querySelectorAll(selector)].map(e=>({selector,...describe(e),ancestors:[e.parentElement,e.parentElement?.parentElement,e.parentElement?.parentElement?.parentElement].filter(Boolean).map(describe)})));\n const rules=[];const walk=(rs,href)=>{for(const r of rs){if(r.cssRules)walk(r.cssRules,href);else if(r.selectorText&&/lightbox|video-wrapper|video-container/.test(r.selectorText))rules.push({href,css:r.cssText})}};for(const s…
+2026-12-11 11:35:43:246 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 14 ms - 12810
+2026-12-11 11:35:43:252 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"return window.__auditErrors||[]","args":[]}
+2026-12-11 11:35:43:256 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 3 ms - 12
+2026-12-11 11:35:43:257 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=document.querySelector(\"#cookiescript_injected\");return e?{display:getComputedStyle(e).display,text:e.innerText.slice(0,800)}:null","args":[]}
+2026-12-11 11:35:43:261 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 4 ms - 14
+2026-12-11 11:35:43:261 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/screenshot 
+2026-12-11 11:35:43:268 - [8aede154][Xcode] 2026-12-11 11:35:43.264774+0000 WebDriverAgentRunner-Runner[6984:25889] The device under test does not support HEIC image encoding. Falling back to PNG
+2026-12-11 11:35:43:958 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/screenshot 200 677 ms - 4935336
+2026-12-11 11:35:48:998 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"return (function inspect(selectors){\n const describe=e=>{const s=getComputedStyle(e),r=e.getBoundingClientRect();return {tag:e.tagName,id:e.id,classes:typeof e.className==='string'?e.className:'',rect:{x:r.x,y:r.y,width:r.width,height:r.height},style:Object.fromEntries(['display','visibility','opacity','position','zIndex','width','height','minWidth','minHeight','maxWidth','maxHeight','aspectRatio','transform','overflow','paddingTop','paddingBottom'].map(k=>[k,s[k]])),src:e.tagName==='IFRAME'?e.getAttribute('src'):null};};\n const nodes=selectors.flatMap(selector=>[...document.querySelectorAll(selector)].map(e=>({selector,...describe(e),ancestors:[e.parentElement,e.parentElement?.parentElement,e.parentElement?.parentElement?.parentElement].filter(Boolean).map(describe)})));\n const rules=[];const walk=(rs,href)=>{for(const r of rs){if(r.cssRules)walk(r.cssRules,href);else if(r.selectorText&&/lightbox|video-wrapper|video-container/.test(r.selectorText))rules.push({href,css:r.cssText})}};for(const s…
+2026-12-11 11:35:49:008 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 11 ms - 12810
+2026-12-11 11:35:49:010 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"return window.__auditErrors||[]","args":[]}
+2026-12-11 11:35:49:014 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 4 ms - 12
+2026-12-11 11:35:49:015 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=document.querySelector(\"#cookiescript_injected\");return e?{display:getComputedStyle(e).display,text:e.innerText.slice(0,800)}:null","args":[]}
+2026-12-11 11:35:49:020 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 4 ms - 14
+2026-12-11 11:35:49:021 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/screenshot 
+2026-12-11 11:35:49:026 - [8aede154][Xcode] 2026-12-11 11:35:49.025304+0000 WebDriverAgentRunner-Runner[6984:25889] The device under test does not support HEIC image encoding. Falling back to PNG
+2026-12-11 11:35:49:637 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/screenshot 200 612 ms - 4935336
+2026-12-11 11:35:49:653 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements {"using":"css selector","value":"#elementor-lightbox iframe"}
+2026-12-11 11:35:49:658 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements 200 5 ms - 103
+2026-12-11 11:35:49:659 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=arguments[0],r=e.getBoundingClientRect(),s=getComputedStyle(e);return r.width>0&&r.height>0&&s.visibility!==\"hidden\"&&s.display!==\"none\"","args":[{"ELEMENT":":wdc:1796988935373","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988935373"}]}
+2026-12-11 11:35:49:664 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 5 ms - 14
+2026-12-11 11:35:49:665 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/frame {"id":{"ELEMENT":":wdc:1796988935373","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988935373"}}
+2026-12-11 11:35:49:672 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/frame 500 7 ms - 2966
+2026-12-11 11:35:49:675 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/frame {"id":null}
+2026-12-11 11:35:49:675 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/frame 200 0 ms - 14
+2026-12-11 11:35:49:676 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements {"using":"css selector","value":"#elementor-lightbox .dialog-close-button"}
+2026-12-11 11:35:49:700 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements 200 23 ms - 103
+2026-12-11 11:35:49:701 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=arguments[0],r=e.getBoundingClientRect(),s=getComputedStyle(e);return r.width>0&&r.height>0&&s.visibility!==\"hidden\"&&s.display!==\"none\"","args":[{"ELEMENT":":wdc:1796988935374","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988935374"}]}
+2026-12-11 11:35:49:705 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 4 ms - 14
+2026-12-11 11:35:49:706 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=arguments[0];return {unsafe:e.matches(\"input[type=file],input[type=submit],input[type=image],button[type=submit]\")||(e.tagName===\"BUTTON\"&&e.form&&e.type===\"submit\"),label:e.getAttribute(\"aria-label\")||e.textContent.trim()}","args":[{"ELEMENT":":wdc:1796988935374","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988935374"}]}
+2026-12-11 11:35:49:710 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 4 ms - 51
+2026-12-11 11:35:49:711 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"arguments[0].scrollIntoView({block:\"center\",behavior:\"instant\"})","args":[{"ELEMENT":":wdc:1796988935374","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988935374"}]}
+2026-12-11 11:35:49:718 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 6 ms - 14
+2026-12-11 11:35:50:321 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 
+2026-12-11 11:35:50:321 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 200 1 ms - 26
+2026-12-11 11:35:50:322 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context {"name":"NATIVE_APP"}
+2026-12-11 11:35:50:322 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 200 1 ms - 14
+2026-12-11 11:35:50:323 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/appium/settings {"settings":{"defaultActiveApplication":"com.apple.mobilesafari"}}
+2026-12-11 11:35:50:324 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/appium/settings 200 1 ms - 14
+2026-12-11 11:35:50:326 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements {"using":"accessibility id","value":"Zavřít (Esc)"}
+2026-12-11 11:35:50:352 - [8aede154][Xcode]     t =   107.30s Get all elements bound by accessibility element for: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Zavřít (Esc)") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Zavřít (Esc)")'
+2026-12-11 11:35:50:353 - [8aede154][Xcode]     t =   107.30s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:35:50:621 - [8aede154][Xcode]     t =   107.58s     Find: Descendants matching type Any
+2026-12-11 11:35:50:623 - [8aede154][Xcode]     t =   107.58s     Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Zavřít (Esc)") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Zavřít (Esc)")'
+2026-12-11 11:35:50:660 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements 200 334 ms - 139
+2026-12-11 11:35:50:661 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/C6040000-0000-0000-2621-000000000000/displayed 
+2026-12-11 11:35:50:662 - [8aede154][XCUITestDriver@6de0] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 11:35:50:687 - [8aede154][Xcode]     t =   107.64s Find the "Zavřít (Esc)" Button
+2026-12-11 11:35:50:688 - [8aede154][Xcode]     t =   107.65s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:35:50:915 - [8aede154][Xcode]     t =   107.87s     Find: Descendants matching type Any
+2026-12-11 11:35:50:919 - [8aede154][Xcode]     t =   107.88s     Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Zavřít (Esc)") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Zavřít (Esc)")'
+2026-12-11 11:35:50:943 - [8aede154][Xcode]     t =   107.90s     Find: Identity Binding
+2026-12-11 11:35:50:959 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/C6040000-0000-0000-2621-000000000000/displayed 200 297 ms - 14
+2026-12-11 11:35:50:959 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/C6040000-0000-0000-2621-000000000000/rect 
+2026-12-11 11:35:50:960 - [8aede154][XCUITestDriver@6de0] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 11:35:50:963 - [8aede154][Xcode]     t =   107.92s Find the "Zavřít (Esc)" Button
+2026-12-11 11:35:50:963 - [8aede154][Xcode]     t =   107.92s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:35:51:213 - [8aede154][Xcode]     t =   108.15s     Find: Descendants matching type Any
+2026-12-11 11:35:51:214 - [8aede154][Xcode]     t =   108.15s     Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Zavřít (Esc)") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Zavřít (Esc)")'
+2026-12-11 11:35:51:227 - [8aede154][Xcode]     t =   108.18s     Find: Identity Binding
+2026-12-11 11:35:51:242 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/C6040000-0000-0000-2621-000000000000/rect 200 282 ms - 50
+2026-12-11 11:35:51:243 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/C6040000-0000-0000-2621-000000000000/click {}
+2026-12-11 11:35:51:243 - [8aede154][XCUITestDriver@6de0] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 11:35:51:246 - [8aede154][Xcode]     t =   108.20s Find the "Zavřít (Esc)" Button
+2026-12-11 11:35:51:247 - [8aede154][Xcode]     t =   108.21s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:35:51:474 - [8aede154][Xcode]     t =   108.43s     Find: Descendants matching type Any
+2026-12-11 11:35:51:478 - [8aede154][Xcode]     t =   108.44s     Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Zavřít (Esc)") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Zavřít (Esc)")'
+2026-12-11 11:35:51:537 - [8aede154][Xcode]     t =   108.46s     Find: Identity Binding
+2026-12-11 11:35:51:537 - [8aede154][Xcode]     t =   108.48s Tap "Zavřít (Esc)" Button
+2026-12-11 11:35:51:537 - [8aede154][Xcode] 2026-12-11 11:35:51.517183+0000 WebDriverAgentRunner-Runner[6984:25436] Waiting up to 10s until com.apple.mobilesafari is in idle state (including animations)
+2026-12-11 11:35:51:538 - [8aede154][Xcode]     t =   108.48s     Wait for com.apple.mobilesafari to idle
+2026-12-11 11:35:51:538 - [8aede154][Xcode]     t =   108.48s     Find the "Zavřít (Esc)" Button
+2026-12-11 11:35:51:538 - [8aede154][Xcode]     t =   108.48s         Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:35:51:763 - [8aede154][Xcode]     t =   108.72s         Find: Descendants matching type Any
+2026-12-11 11:35:51:763 - [8aede154][Xcode]     t =   108.72s         Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Zavřít (Esc)") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Zavřít (Esc)")'
+2026-12-11 11:35:51:788 - [8aede154][Xcode]     t =   108.75s         Find: Identity Binding
+2026-12-11 11:35:51:799 - [8aede154][Xcode]     t =   108.76s Application is configured to skip UI interruption handling
+2026-12-11 11:35:51:826 - [8aede154][Xcode]     t =   108.78s     Synthesize event
+2026-12-11 11:35:52:150 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/C6040000-0000-0000-2621-000000000000/click 200 907 ms - 14
+2026-12-11 11:35:52:153 - [8aede154][Xcode] 2026-12-11 11:35:52.144284+0000 WebDriverAgentRunner-Runner[6984:25436] Waiting up to 10s until com.apple.mobilesafari is in idle state (including animations)
+2026-12-11 11:35:52:153 - [8aede154][Xcode]     t =   109.10s     Wait for com.apple.mobilesafari to idle
+2026-12-11 11:35:52:803 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context {"name":"WEBVIEW_7454.1"}
+2026-12-11 11:35:52:807 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 200 7 ms - 14
+2026-12-11 11:35:53:308 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"return (function inspect(selectors){\n const describe=e=>{const s=getComputedStyle(e),r=e.getBoundingClientRect();return {tag:e.tagName,id:e.id,classes:typeof e.className==='string'?e.className:'',rect:{x:r.x,y:r.y,width:r.width,height:r.height},style:Object.fromEntries(['display','visibility','opacity','position','zIndex','width','height','minWidth','minHeight','maxWidth','maxHeight','aspectRatio','transform','overflow','paddingTop','paddingBottom'].map(k=>[k,s[k]])),src:e.tagName==='IFRAME'?e.getAttribute('src'):null};};\n const nodes=selectors.flatMap(selector=>[...document.querySelectorAll(selector)].map(e=>({selector,...describe(e),ancestors:[e.parentElement,e.parentElement?.parentElement,e.parentElement?.parentElement?.parentElement].filter(Boolean).map(describe)})));\n const rules=[];const walk=(rs,href)=>{for(const r of rs){if(r.cssRules)walk(r.cssRules,href);else if(r.selectorText&&/lightbox|video-wrapper|video-container/.test(r.selectorText))rules.push({href,css:r.cssText})}};for(const s…
+2026-12-11 11:35:53:313 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 5 ms - 6775
+2026-12-11 11:35:53:314 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"return window.__auditErrors||[]","args":[]}
+2026-12-11 11:35:53:317 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 3 ms - 12
+2026-12-11 11:35:53:318 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=document.querySelector(\"#cookiescript_injected\");return e?{display:getComputedStyle(e).display,text:e.innerText.slice(0,800)}:null","args":[]}
+2026-12-11 11:35:53:322 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 4 ms - 14
+2026-12-11 11:35:53:323 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/screenshot 
+2026-12-11 11:35:53:329 - [8aede154][Xcode] 2026-12-11 11:35:53.327320+0000 WebDriverAgentRunner-Runner[6984:31005] The device under test does not support HEIC image encoding. Falling back to PNG
+2026-12-11 11:35:53:642 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/screenshot 200 319 ms - 1299036
+2026-12-11 11:35:53:652 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements {"using":"css selector","value":".mobil-video a,.desktop-video a"}
+2026-12-11 11:35:53:665 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements 200 12 ms - 379
+2026-12-11 11:35:53:666 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=arguments[0],r=e.getBoundingClientRect(),s=getComputedStyle(e);return r.width>0&&r.height>0&&s.visibility!==\"hidden\"&&s.display!==\"none\"","args":[{"ELEMENT":":wdc:1796988935369","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988935369"}]}
+2026-12-11 11:35:53:669 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 4 ms - 15
+2026-12-11 11:35:53:671 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=arguments[0],r=e.getBoundingClientRect(),s=getComputedStyle(e);return r.width>0&&r.height>0&&s.visibility!==\"hidden\"&&s.display!==\"none\"","args":[{"ELEMENT":":wdc:1796988935370","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988935370"}]}
+2026-12-11 11:35:53:676 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 4 ms - 15
+2026-12-11 11:35:53:677 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=arguments[0],r=e.getBoundingClientRect(),s=getComputedStyle(e);return r.width>0&&r.height>0&&s.visibility!==\"hidden\"&&s.display!==\"none\"","args":[{"ELEMENT":":wdc:1796988935371","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988935371"}]}
+2026-12-11 11:35:53:680 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 3 ms - 15
+2026-12-11 11:35:53:681 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=arguments[0],r=e.getBoundingClientRect(),s=getComputedStyle(e);return r.width>0&&r.height>0&&s.visibility!==\"hidden\"&&s.display!==\"none\"","args":[{"ELEMENT":":wdc:1796988935372","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988935372"}]}
+2026-12-11 11:35:53:685 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 3 ms - 14
+2026-12-11 11:35:53:685 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=arguments[0];return {unsafe:e.matches(\"input[type=file],input[type=submit],input[type=image],button[type=submit]\")||(e.tagName===\"BUTTON\"&&e.form&&e.type===\"submit\"),label:e.getAttribute(\"aria-label\")||e.textContent.trim()}","args":[{"ELEMENT":":wdc:1796988935372","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988935372"}]}
+2026-12-11 11:35:53:690 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 5 ms - 55
+2026-12-11 11:35:53:691 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"arguments[0].scrollIntoView({block:\"center\",behavior:\"instant\"})","args":[{"ELEMENT":":wdc:1796988935372","element-6066-11e4-a52e-4f735466cecf":":wdc:1796988935372"}]}
+2026-12-11 11:35:53:699 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 8 ms - 14
+2026-12-11 11:35:54:302 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 
+2026-12-11 11:35:54:303 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 200 1 ms - 26
+2026-12-11 11:35:54:304 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context {"name":"NATIVE_APP"}
+2026-12-11 11:35:54:304 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 200 0 ms - 14
+2026-12-11 11:35:54:305 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/appium/settings {"settings":{"defaultActiveApplication":"com.apple.mobilesafari"}}
+2026-12-11 11:35:54:305 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/appium/settings 200 0 ms - 14
+2026-12-11 11:35:54:305 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements {"using":"accessibility id","value":"Prohlédnout video"}
+2026-12-11 11:35:54:308 - [8aede154][Xcode]     t =   111.27s Get all elements bound by accessibility element for: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Prohlédnout video") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Prohlédnout video")'
+2026-12-11 11:35:54:309 - [8aede154][Xcode]     t =   111.27s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:35:54:564 - [8aede154][Xcode]     t =   111.52s     Find: Descendants matching type Any
+2026-12-11 11:35:54:567 - [8aede154][Xcode]     t =   111.52s     Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Prohlédnout video") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Prohlédnout video")'
+2026-12-11 11:35:54:624 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/elements 200 318 ms - 267
+2026-12-11 11:35:54:638 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/1E030000-0000-0000-2621-000000000000/displayed 
+2026-12-11 11:35:54:639 - [8aede154][XCUITestDriver@6de0] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 11:35:54:645 - [8aede154][Xcode]     t =   111.60s Find the "Prohlédnout video" Link
+2026-12-11 11:35:54:646 - [8aede154][Xcode]     t =   111.60s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:35:54:855 - [8aede154][Xcode]     t =   111.81s     Find: Descendants matching type Any
+2026-12-11 11:35:54:861 - [8aede154][Xcode]     t =   111.82s     Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Prohlédnout video") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Prohlédnout video")'
+2026-12-11 11:35:54:905 - [8aede154][Xcode]     t =   111.86s     Find: Identity Binding
+2026-12-11 11:35:54:923 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/1E030000-0000-0000-2621-000000000000/displayed 200 285 ms - 14
+2026-12-11 11:35:54:927 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/1E030000-0000-0000-2621-000000000000/rect 
+2026-12-11 11:35:54:927 - [8aede154][XCUITestDriver@6de0] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 11:35:54:937 - [8aede154][Xcode]     t =   111.89s Find the "Prohlédnout video" Link
+2026-12-11 11:35:54:937 - [8aede154][Xcode]     t =   111.89s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:35:55:175 - [8aede154][Xcode]     t =   112.10s     Find: Descendants matching type Any
+2026-12-11 11:35:55:175 - [8aede154][Xcode]     t =   112.10s     Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Prohlédnout video") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Prohlédnout video")'
+2026-12-11 11:35:55:175 - [8aede154][Xcode]     t =   112.13s     Find: Identity Binding
+2026-12-11 11:35:55:190 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/1E030000-0000-0000-2621-000000000000/rect 200 263 ms - 51
+2026-12-11 11:35:55:191 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/1E030000-0000-0000-2621-000000000000/click {}
+2026-12-11 11:35:55:192 - [8aede154][XCUITestDriver@6de0] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 11:35:55:195 - [8aede154][Xcode]     t =   112.15s Find the "Prohlédnout video" Link
+2026-12-11 11:35:55:196 - [8aede154][Xcode]     t =   112.15s     Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:35:55:454 - [8aede154][Xcode]     t =   112.41s     Find: Descendants matching type Any
+2026-12-11 11:35:55:457 - [8aede154][Xcode]     t =   112.41s     Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Prohlédnout video") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Prohlédnout video")'
+2026-12-11 11:35:55:522 - [8aede154][Xcode]     t =   112.44s     Find: Identity Binding
+2026-12-11 11:35:55:528 - [8aede154][Xcode]     t =   112.46s Tap "Prohlédnout video" Link
+2026-12-11 11:35:55:528 - [8aede154][Xcode] 2026-12-11 11:35:55.497577+0000 WebDriverAgentRunner-Runner[6984:25436] Waiting up to 10s until com.apple.mobilesafari is in idle state (including animations)
+2026-12-11 11:35:55:528 - [8aede154][Xcode]     t =   112.46s     Wait for com.apple.mobilesafari to idle
+2026-12-11 11:35:55:528 - [8aede154][Xcode]     t =   112.46s     Find the "Prohlédnout video" Link
+2026-12-11 11:35:55:528 - [8aede154][Xcode]     t =   112.47s         Requesting snapshot of accessibility hierarchy for app with pid 7454
+2026-12-11 11:35:55:756 - [8aede154][Xcode]     t =   112.71s         Find: Descendants matching type Any
+2026-12-11 11:35:55:756 - [8aede154][Xcode]     t =   112.71s         Find: Elements matching predicate '(identifier != nil AND identifier != "" AND identifier == "Prohlédnout video") OR ((identifier == nil OR identifier == "") AND label != nil AND label != "" AND label == "Prohlédnout video")'
+2026-12-11 11:35:55:781 - [8aede154][Xcode]     t =   112.74s         Find: Identity Binding
+2026-12-11 11:35:55:790 - [8aede154][Xcode]     t =   112.75s Application is configured to skip UI interruption handling
+2026-12-11 11:35:55:834 - [8aede154][Xcode]     t =   112.78s     Synthesize event
+2026-12-11 11:35:56:088 - [8aede154][RemoteDebugger] Skipping 'Target.targetCreated' event with type 'frame' for app 'PID:7454': {"targetId":"frame-30064771121","type":"frame","isPaused":true}
+2026-12-11 11:35:56:088 - [8aede154][RemoteDebugger] Skipping 'Target.targetCreated' event with type 'frame' for app 'PID:7454': {"targetId":"frame-30064771122","type":"frame","isPaused":true}
+2026-12-11 11:35:56:162 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/element/1E030000-0000-0000-2621-000000000000/click 200 970 ms - 14
+2026-12-11 11:35:56:163 - [8aede154][Xcode] 2026-12-11 11:35:56.144884+0000 WebDriverAgentRunner-Runner[6984:25436] Waiting up to 10s until com.apple.mobilesafari is in idle state (including animations)
+2026-12-11 11:35:56:164 - [8aede154][Xcode]     t =   113.10s     Wait for com.apple.mobilesafari to idle
+2026-12-11 11:35:56:683 - [8aede154][RemoteDebugger] Skipping 'Target.targetCreated' event with type 'frame' for app 'PID:7454': {"targetId":"frame-30064771123","type":"frame","isPaused":true}
+2026-12-11 11:35:56:771 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context {"name":"WEBVIEW_7454.1"}
+2026-12-11 11:35:56:776 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/context 200 1 ms - 14
+2026-12-11 11:35:59:789 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"return (function inspect(selectors){\n const describe=e=>{const s=getComputedStyle(e),r=e.getBoundingClientRect();return {tag:e.tagName,id:e.id,classes:typeof e.className==='string'?e.className:'',rect:{x:r.x,y:r.y,width:r.width,height:r.height},style:Object.fromEntries(['display','visibility','opacity','position','zIndex','width','height','minWidth','minHeight','maxWidth','maxHeight','aspectRatio','transform','overflow','paddingTop','paddingBottom'].map(k=>[k,s[k]])),src:e.tagName==='IFRAME'?e.getAttribute('src'):null};};\n const nodes=selectors.flatMap(selector=>[...document.querySelectorAll(selector)].map(e=>({selector,...describe(e),ancestors:[e.parentElement,e.parentElement?.parentElement,e.parentElement?.parentElement?.parentElement].filter(Boolean).map(describe)})));\n const rules=[];const walk=(rs,href)=>{for(const r of rs){if(r.cssRules)walk(r.cssRules,href);else if(r.selectorText&&/lightbox|video-wrapper|video-container/.test(r.selectorText))rules.push({href,css:r.cssText})}};for(const s…
+2026-12-11 11:35:59:812 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 22 ms - 12810
+2026-12-11 11:35:59:835 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"return window.__auditErrors||[]","args":[]}
+2026-12-11 11:35:59:844 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 8 ms - 12
+2026-12-11 11:35:59:846 - [8aede154][HTTP] --> POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync {"script":"const e=document.querySelector(\"#cookiescript_injected\");return e?{display:getComputedStyle(e).display,text:e.innerText.slice(0,800)}:null","args":[]}
+2026-12-11 11:35:59:889 - [HTTP] <-- POST /session/8aede154-20a1-4648-9e6e-21fd525d0b62/execute/sync 200 42 ms - 14
+2026-12-11 11:35:59:897 - [8aede154][HTTP] --> GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/screenshot 
+2026-12-11 11:36:00:470 - [8aede154][Xcode] 2026-12-11 11:35:59.905527+0000 WebDriverAgentRunner-Runner[6984:31005] The device under test does not support HEIC image encoding. Falling back to PNG
+2026-12-11 11:36:01:171 - [HTTP] <-- GET /session/8aede154-20a1-4648-9e6e-21fd525d0b62/screenshot 200 1127 ms - 4933556
+2026-12-11 11:36:01:298 - [8aede154][HTTP] --> DELETE /session/8aede154-20a1-4648-9e6e-21fd525d0b62 
+2026-12-11 11:36:01:301 - [8aede154][BaseDriver] Unsubscribing 6de0d434-beff-414c-bbc3-ec0655fc103b from topic 'xcuitest:sessionUdidClaimed'
+2026-12-11 11:36:01:436 - [8aede154][Xcode]     t =   118.38s Terminate com.apple.mobilesafari:7454
+2026-12-11 11:36:02:822 - [8aede154][XCUITestDriver@6de0] Releasing connections for B7DC7C35-41C0-4045-AFFF-88A32A05773D device on any port number
+2026-12-11 11:36:02:822 - [8aede154][XCUITestDriver@6de0] Found cached connections to release: ["B7DC7C35-41C0-4045-AFFF-88A32A05773D:8100","B7DC7C35-41C0-4045-AFFF-88A32A05773D:9100"]
+2026-12-11 11:36:02:932 - [8aede154][AppiumDriver@27d2] Removing session 8aede154-20a1-4648-9e6e-21fd525d0b62 from our master session list
+2026-12-11 11:36:02:934 - [HTTP] <-- DELETE /session/8aede154-20a1-4648-9e6e-21fd525d0b62 200 1635 ms - 14
+2026-12-11 11:36:12:007 - [Appium] Received SIGTERM - shutting down
+2026-12-11 11:36:12:008 - [HTTP] Closing Appium HTTP server
+2026-12-11 11:36:12:009 - [HTTP] Appium HTTP server has been successfully closed after 0ms

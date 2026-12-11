@@ -1,0 +1,30 @@
+[
+  {
+    "e": {
+      "ELEMENT": "76000000-0000-0000-1E1D-000000000000",
+      "element-6066-11e4-a52e-4f735466cecf": "76000000-0000-0000-1E1D-000000000000"
+    },
+    "rect": {
+      "y": 32,
+      "x": 237,
+      "width": 360,
+      "height": 44
+    },
+    "name": "SearchFieldItemView?isActive=true&UUID=C55BF8FC-AE8D-46BF-84C5-B653504B44A0&isPinned=false&isDistractionControlOverlayUp=false",
+    "label": "Address"
+  },
+  {
+    "e": {
+      "ELEMENT": "9A000000-0000-0000-1E1D-000000000000",
+      "element-6066-11e4-a52e-4f735466cecf": "9A000000-0000-0000-1E1D-000000000000"
+    },
+    "rect": {
+      "y": 32,
+      "x": 237,
+      "width": 360,
+      "height": 44
+    },
+    "name": "TabBarItemTitleContainer",
+    "label": "Address"
+  }
+]
