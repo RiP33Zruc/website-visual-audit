@@ -83,7 +83,7 @@ async function main(){
  const results=[];
  for(const orientation of ['PORTRAIT','LANDSCAPE']){
   try{
-   await wd('POST','/orientation',{orientation});await sleep(800);await wd('POST','/url',{url:p.pages[0].url},90000);await activateNativeUrl(p.pages[0].url);await ready('.mobil-video a,.desktop-video a');
+   await wd('POST','/orientation',{orientation});await sleep(800);await wd('POST','/url',{url:p.pages[0].url},90000);await ready('.mobil-video a,.desktop-video a');
    await js('document.addEventListener("submit",e=>e.preventDefault(),true);window.__auditErrors=[];addEventListener("error",e=>window.__auditErrors.push({message:e.message||"resource error",src:e.target?.src||e.filename||null}),true);addEventListener("unhandledrejection",e=>window.__auditErrors.push({message:String(e.reason)}))');await sleep(2000);
    const selectors=p.config.selectors.regions,stem=orientation.toLowerCase();event({stage:'client-orientation-start',orientation});await capture(stem+'-before',selectors);await click('.mobil-video a,.desktop-video a');await sleep(2000);await capture(stem+'-open-early',selectors);await sleep(5000);const open=await capture(stem+'-open-settled',selectors);
    const frame=open.nodes.find(n=>n.tag==='IFRAME'),overlay=open.nodes.find(n=>n.id==='elementor-lightbox');const hasFrame=!!frame&&frame.rect.width>0&&frame.rect.height>0&&frame.style.visibility==='visible'&&frame.style.opacity!=='0';
