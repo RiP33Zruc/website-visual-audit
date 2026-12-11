@@ -1,0 +1,31 @@
+{
+  "scrollY": 0,
+  "fonts": "loaded",
+  "url": "https://oranzovka.cz/",
+  "title": "Oranžovka - návrat k přirozenému světlu skrze zdravé osvětlení",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6 Safari/605.1.15",
+  "rules": [],
+  "nodes": [],
+  "viewport": {
+    "width": 820,
+    "dpr": 1,
+    "height": 1180
+  },
+  "page": "home",
+  "profile": {
+    "engine": "safari",
+    "width": 820,
+    "height": 1180,
+    "dpr": 1,
+    "touch": false,
+    "kind": "base",
+    "id": "safari-820x1180-d1"
+  },
+  "state": "before",
+  "testKind": "real-desktop-safari-interactions",
+  "physicalDevice": false,
+  "checks": [],
+  "checkedAt": "2026-12-11T09:38:44.130Z",
+  "screenshot": "captures/home/safari-820x1180-d1/before.png",
+  "screenshotSha256": "f2b16d058694102ab95f862eb8edaf67e36831892abcb929aa9e3a106e155bf5"
+}
