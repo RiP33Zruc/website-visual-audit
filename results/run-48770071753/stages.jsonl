@@ -1,0 +1,5 @@
+{"stage":"command","bin":"xcrun","args":["simctl","list","--json"],"at":"2026-12-11T11:08:29.810Z"}
+{"stage":"failure","error":"spawnSync xcrun ETIMEDOUT","at":"2026-12-11T11:09:14.845Z"}
+{"stage":"command","bin":"xcrun","args":["simctl","list","devices","--json"],"at":"2026-12-11T11:09:14.849Z"}
+{"stage":"final-inventory-error","error":"spawnSync xcrun ETIMEDOUT","at":"2026-12-11T11:09:34.871Z"}
+{"stage":"command","bin":"ps","args":["-axo","pid,ppid,%cpu,%mem,etime,command"],"at":"2026-12-11T11:09:34.873Z"}

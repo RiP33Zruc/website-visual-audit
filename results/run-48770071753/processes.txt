@@ -1,0 +1,5 @@
+ 1139     1   0.0  1.0   01:31 /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/Extensions/SafariLinkExtension.appex/Contents/MacOS/SafariLinkExtension
+ 1374  1373   0.0  1.0   01:05 node scripts/ipados-appium.cjs --config public-projects/oranzovka-ipados-video-modal.json --run results/run-48770071753
+ 1541     1   0.0  0.1   01:01 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/XPCServices/com.apple.CoreSimulator.CoreSimulatorService.xpc/Contents/MacOS/com.apple.CoreSimulator.CoreSimulatorService
+ 1542     1  78.0  5.1   01:01 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Resources/bin/simdiskimaged
+ 2088     1   0.0  1.4   00:07 /System/Cryptexes/App/System/Library/CoreServices/SafariSupport.bundle/Contents/MacOS/SafariBookmarksSyncAgent

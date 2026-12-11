@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "project": "oranzovka-ipados-video-modal",
+  "testKind": "Safari-iPadOS-Simulator-Appium-XCUITest",
+  "physicalDevice": false,
+  "readOnly": true,
+  "publication": "approved-public",
+  "createdAt": "2026-12-11T11:08:29.809Z",
+  "configHash": "a72e71c219e2ae331d187bbb6cac54860e53d5d5f1552e99ab336b45171a251a",
+  "scriptHash": "80476c45c67fe5b78b1f3b1cb0c78c4cc7e6f0bebeae85ad559881d7b9707163",
+  "stages": {
+    "infrastructure": "pending",
+    "webSmoke": "pending",
+    "clientInteraction": "pending"
+  },
+  "limitations": [
+    "Simulator hardware, not physical iPad.",
+    "Vetted non-mutating controls; no network-wide POST guard.",
+    "No autoplay, fullscreen or audio certification."
+  ]
+}
