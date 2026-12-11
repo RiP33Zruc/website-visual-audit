@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "project": "oranzovka-video-modal",
+  "createdAt": "2026-12-11T16:21:01.627Z",
+  "toolVersion": "0.2.0",
+  "methodHash": "07a51101060deb85aa3f123089b1abe91b0657a5c1a2dd6fa582e0b272503157",
+  "configHash": "c16084c6e37b1316c27ee79e2946d8b0041dde3a76b1589dd77b9f75eeb3927e",
+  "testKind": "real-desktop-safari-interactions",
+  "focus": null,
+  "mode": "interaction",
+  "physicalDevice": false,
+  "readOnly": true,
+  "publication": "approved-public",
+  "planned": [
+    {
+      "page": "home",
+      "url": "https://oranzovka.cz/",
+      "profile": "safari-820x1180-d1",
+      "kind": "base"
+    },
+    {
+      "page": "home",
+      "url": "https://oranzovka.cz/",
+      "profile": "safari-1180x820-d1",
+      "kind": "base"
+    },
+    {
+      "page": "home",
+      "url": "https://oranzovka.cz/",
+      "profile": "safari-1440x900-d1",
+      "kind": "base"
+    }
+  ],
+  "browserVersions": {
+    "safari": "27.2"
+  },
+  "limitations": [
+    "Actual desktop Safari; viewport dimensions do not emulate iPadOS or physical hardware.",
+    "Only explicitly vetted non-mutating clicks, waits, visibility checks and Escape. No network-wide non-read-method guard.",
+    "Iframe geometry does not prove video playback. Cross-origin player contents not inspected."
+  ],
+  "config": {
+    "schemaVersion": 1,
+    "project": "oranzovka-video-modal",
+    "baseUrl": "https://oranzovka.cz",
+    "scope": {
+      "pages": [
+        {
+          "key": "home",
+          "path": "/",
+          "template": "landing",
+          "components": [
+            "video-lightbox"
+          ]
+        }
+      ],
+      "targeted": [
+        {
+          "page": "home",
+          "selectors": [
+            ".mobil-video",
+            ".desktop-video"
+          ]
+        }
+      ]
+    },
+    "matrix": {
+      "profiles": [
+        {
+          "engine": "webkit",
+          "width": 820,
+          "height": 1180,
+          "dpr": 2,
+          "touch": true
+        }
+      ],
+      "safari": [
+        [
+          820,
+          1180
+        ],
+        [
+          1180,
+          820
+        ],
+        [
+          1440,
+          900
+        ]
+      ]
+    },
+    "selectors": {
+      "regions": [
+        "#elementor-lightbox",
+        "#elementor-lightbox .dialog-widget-content",
+        "#elementor-lightbox .dialog-message",
+        "#elementor-lightbox .elementor-video-container",
+        "#elementor-lightbox .elementor-video-wrapper",
+        "#elementor-lightbox iframe"
+      ],
+      "containers": [],
+      "cookieNecessary": "#cookiescript_reject"
+    },
+    "design": {
+      "contextFiles": [],
+      "requirements": [],
+      "intentionalEffects": []
+    },
+    "scenarios": [
+      {
+        "key": "open",
+        "actions": [
+          {
+            "action": "click",
+            "selector": ".mobil-video a, .desktop-video a"
+          },
+          {
+            "action": "wait",
+            "ms": 2000
+          },
+          {
+            "action": "visible",
+            "selector": "#elementor-lightbox iframe"
+          }
+        ]
+      },
+      {
+        "key": "closed",
+        "actions": [
+          {
+            "action": "click",
+            "selector": "#elementor-lightbox .dialog-close-button"
+          },
+          {
+            "action": "wait",
+            "ms": 500
+          },
+          {
+            "action": "visible",
+            "selector": "#elementor-lightbox",
+            "expected": false
+          }
+        ]
+      },
+      {
+        "key": "reopen",
+        "actions": [
+          {
+            "action": "click",
+            "selector": ".mobil-video a, .desktop-video a"
+          },
+          {
+            "action": "wait",
+            "ms": 1500
+          },
+          {
+            "action": "visible",
+            "selector": "#elementor-lightbox iframe"
+          }
+        ]
+      },
+      {
+        "key": "escape-closed",
+        "actions": [
+          {
+            "action": "key",
+            "key": "Escape"
+          },
+          {
+            "action": "wait",
+            "ms": 500
+          },
+          {
+            "action": "visible",
+            "selector": "#elementor-lightbox",
+            "expected": false
+          }
+        ]
+      }
+    ],
+    "readiness": {
+      "settleMs": 1500,
+      "imagesTimeoutMs": 3000,
+      "maxScrollHeight": 0
+    },
+    "output": {
+      "publish": "approved-public"
+    },
+    "remoteSafari": {
+      "enabled": true,
+      "publicationConsent": true,
+      "reason": "Project-specific approval in Codex chat 2026-12-11: homepage video interaction, public manifest, URLs/logs/screenshots/geometry; standard macOS runner only."
+    },
+    "limitations": [
+      "Scope: only video button, overlay, iframe and close/reopen.",
+      "Safari viewport sizes do not constitute iPadOS or physical iPad testing.",
+      "No credentials, sessions, private source, design files or authenticated pages may be published."
+    ]
+  },
+  "platform": "macOS"
+}
