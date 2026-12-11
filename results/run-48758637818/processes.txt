@@ -1,0 +1,720 @@
+  PID  PPID  %CPU %MEM ELAPSED COMMAND
+    1     0   0.5  0.2   07:14 /sbin/launchd
+   82     1   0.3  0.1   07:11 /usr/libexec/logd
+   83     1   0.0  0.0   07:11 /usr/libexec/smd
+   84     1   0.0  0.1   07:11 /usr/libexec/UserEventAgent (System)
+   86     1   0.0  0.1   07:11 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+   87     1   0.0  0.1   07:11 /System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoted
+   89     1   0.0  0.1   07:11 /usr/sbin/systemstats --daemon
+   91     1   0.0  0.1   07:11 /System/Library/PrivateFrameworks/MobileAccessoryUpdater.framework/Support/accessoryupdaterd 120
+   92     1   0.2  0.1   07:11 /usr/libexec/configd
+   94     1   0.0  0.1   07:11 /System/Library/CoreServices/powerd.bundle/powerd
+   95     1   0.0  0.0   07:11 /usr/libexec/IOMFB_bics_daemon
+   97     1   0.0  0.0   07:11 /usr/libexec/amfid
+  103     1   0.0  0.0   07:11 /System/Library/PrivateFrameworks/CoreSpeech.framework/corespeechd_system
+  109     1   1.1  0.2   07:11 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Support/mds
+  111     1   0.0  0.1   07:11 /usr/libexec/kernelmanagerd
+  112     1   0.4  0.1   07:11 /usr/libexec/diskarbitrationd
+  116     1   0.0  0.0   07:11 /usr/sbin/syslogd
+  119     1   0.0  0.1   07:11 /usr/libexec/thermalmonitord
+  120     1   0.2  0.1   07:11 /usr/libexec/opendirectoryd
+  122     1   0.0  0.1   07:11 /System/Library/CoreServices/launchservicesd
+  123     1   0.0  0.0   07:11 /usr/libexec/timed
+  124     1   0.0  0.0   07:11 /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/Resources/usbmuxd -launchd
+  125     1   0.0  0.0   07:11 /usr/sbin/securityd -i
+  127     1   0.0  0.1   07:11 /usr/libexec/locationd
+  129     1   0.0  0.0   07:11 autofsd
+  130     1   0.7  0.2   07:11 /usr/libexec/dasd
+  132     1   0.0  0.0   07:11 /usr/sbin/distnoted daemon
+  135     1   0.0  0.0   07:11 /System/Library/CoreServices/logind
+  136     1   0.0  0.0   07:11 /System/Library/PrivateFrameworks/GenerationalStorage.framework/Versions/A/Support/revisiond
+  137     1   0.0  0.0   07:11 /usr/sbin/KernelEventAgent
+  138     1   0.0  0.0   07:11 /usr/libexec/usermanagerd -t 15
+  140     1   0.0  0.1   07:11 /usr/sbin/bluetoothd
+  141     1   0.3  0.0   07:11 /usr/sbin/notifyd
+  142     1   0.0  0.0   07:11 /usr/libexec/sandboxd
+  143     1   0.0  0.1   07:11 /usr/libexec/corebrightnessd --launchd
+  144     1   0.0  0.1   07:11 /usr/libexec/AirPlayXPCHelper
+  145     1   0.0  0.1   07:11 /System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Resources/com.apple.cmio.registerassistantservice
+  146     1   0.0  0.0   07:11 aslmanager
+  147     1   0.0  0.1   07:11 /System/Library/PrivateFrameworks/TCC.framework/Support/tccd system
+  148     1   0.5  0.1   07:11 /usr/sbin/cfprefsd daemon
+  149     1   0.0  0.0   07:11 /System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow console
+  150     1   0.7  0.1   07:11 /usr/libexec/runningboardd
+  151     1   0.0  0.1   07:11 /System/Library/PrivateFrameworks/CoreDuetContext.framework/Resources/contextstored
+  152     1   0.0  0.1   07:11 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+  153     1   4.4  0.2   07:11 /usr/libexec/lsd runAsRoot
+  154     1   0.8  0.1   07:11 /System/Library/PrivateFrameworks/CoreAnalytics.framework/Support/analyticsd
+  156     1   0.1  0.0   07:11 /System/Library/CoreServices/coreservicesd
+  159     1   0.0  0.1   07:11 /usr/libexec/trustd
+  161     1   0.0  0.0   07:11 /usr/libexec/containermanagerd_system --runmode=privileged --user-container-mode=current --bundle-container-mode=global --bundle-container-owner=_appinstalld --system-container-mode=none
+  162     1   0.0  0.0   07:11 /usr/sbin/distnoted agent
+  166     1   0.0  0.1   07:10 /usr/libexec/nehelper
+  169     1   0.0  0.1   07:10 /usr/libexec/eligibilityd
+  171     1   0.0  0.0   07:10 /usr/sbin/distnoted agent
+  173     1   0.0  0.1   07:10 /usr/libexec/nsurlsessiond --privileged
+  176     1   0.0  0.1   07:10 /usr/libexec/airportd
+  182     1   4.9  0.1   07:10 /usr/libexec/symptomsd
+  186     1   0.0  0.1   07:10 /usr/libexec/mobileassetd
+  188     1   0.0  0.0   07:10 /usr/libexec/apfsd
+  189     1   0.0  0.1   07:10 /System/Library/Frameworks/Security.framework/Versions/A/XPCServices/authd.xpc/Contents/MacOS/authd
+  190     1   0.2  0.1   07:10 /usr/sbin/mDNSResponder
+  195     1   0.0  0.0   07:10 /usr/libexec/ApplicationFirewall/socketfilterfw
+  200     1   0.0  0.0   07:10 /System/Library/Frameworks/NetFS.framework/Versions/A/XPCServices/PlugInLibraryService.xpc/Contents/MacOS/PlugInLibraryService
+  218     1   0.0  0.1   07:09 /System/Library/PrivateFrameworks/BiomeStreams.framework/Support/biomed
+  221     1   0.0  0.0   07:09 /System/Library/Frameworks/Security.framework/Versions/A/XPCServices/com.apple.CodeSigningHelper.xpc/Contents/MacOS/com.apple.CodeSigningHelper
+  223     1   0.0  0.1   07:09 /usr/libexec/storagekitd
+  224     1   0.0  0.0   07:09 /System/Library/CoreServices/appleeventsd --server
+  232     1   0.0  0.1   07:09 /usr/libexec/syspolicyd
+  241     1   0.0  0.0   07:09 /System/Library/DriverExtensions/com.apple.DriverKit-IOUserDockChannelSerial.dext/com.apple.DriverKit-IOUserDockChannelSerial com.apple.IOUserDockChannelSerial 0x1000002d1 com.apple.DriverKit-IOUserDockChannelSerial
+  242     1   0.0  0.0   07:09 /usr/libexec/findmybeaconingd
+  244     1   0.0  0.0   07:09 /usr/sbin/mDNSResponderHelper
+  248     1   0.0  0.0   07:08 /usr/libexec/cryptexd
+  250     1   0.0  0.0   07:08 /System/Library/DriverExtensions/com.apple.AppleUserHIDDrivers.dext/com.apple.AppleUserHIDDrivers com.apple.driverkit.AppleUserHIDDrivers 0x1000002d2 com.apple.AppleUserHIDDrivers
+  257     1   0.0  0.0   07:08 /usr/sbin/coreaudiod
+  259     1   0.0  0.0   07:08 /usr/sbin/distnoted agent
+  261     1   0.0  0.0   07:08 /usr/sbin/distnoted agent
+  263     1   0.0  0.0   07:08 Core Audio Driver (NullAudio.driver)
+  268     1   0.0  0.1   07:08 /usr/libexec/cameracaptured
+  269     1   0.0  0.1   07:08 /System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Resources/UVCAssistant.systemextension/Contents/MacOS/UVCAssistant
+  271     1   0.0  0.0   07:08 /usr/libexec/audioclocksyncd
+  272     1   0.0  0.1   07:08 /System/Library/CoreServices/Software Update.app/Contents/Resources/softwareupdated
+  273     1   0.0  0.0   07:08 /System/Library/CoreServices/Software Update.app/Contents/Resources/suhelperd
+  276     1   0.0  0.0   07:07 /usr/sbin/distnoted agent
+  279     1   0.0  0.1   07:07 /System/Library/PrivateFrameworks/GeoServices.framework/Versions/A/XPCServices/com.apple.geod.xpc/Contents/MacOS/com.apple.geod
+  280     1   0.0  0.0   07:07 /usr/sbin/distnoted agent
+  286     1   0.0  0.0   07:07 /usr/libexec/containermanagerd --runmode=agent --user-container-mode=current --bundle-container-mode=proxy --system-container-mode=none
+  290     1   0.0  0.0   07:07 /System/Library/PrivateFrameworks/PowerLog.framework/Versions/A/XPCServices/PerfPowerTelemetryClientRegistrationService.xpc/Contents/MacOS/PerfPowerTelemetryClientRegistrationService
+  291     1   0.0  0.1   07:07 /usr/libexec/searchpartyd
+  292     1   0.0  0.0   07:07 /System/Library/CoreServices/TimeMachine/backupd-helper -launchd
+  296     1   0.0  0.1   07:07 /System/Library/Frameworks/LocalAuthentication.framework/Support/coreauthd
+  297     1   0.0  0.1   07:07 /System/Library/PrivateFrameworks/BackgroundTaskManagement.framework/Resources/backgroundtaskmanagementd -daemon
+  298     1   0.0  0.1   07:07 /usr/libexec/biometrickitd --launchd
+  299     1   0.0  0.0   07:07 /usr/libexec/applekeystored
+  300     1   0.0  0.0   07:07 /usr/sbin/distnoted agent
+  301     1  12.1  1.2   07:07 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+  303     1   0.0  0.0   07:06 /usr/libexec/rpcsvchost -launchd netlogon.bundle
+  304     1   0.1  0.1   07:06 /usr/sbin/cfprefsd agent
+  305     1   0.0  0.1   07:06 /usr/libexec/UserEventAgent (Aqua)
+  306     1   0.0  0.1   07:06 /usr/libexec/gamecontrollerd
+  307     1   0.0  0.0   07:06 /usr/libexec/seld
+  310     1   0.0  0.1   07:06 /usr/sbin/universalaccessd launchd -s
+  311     1   0.0  0.1   07:06 /System/Library/CoreServices/WindowManager.app/Contents/MacOS/WindowManager
+  312     1   0.0  0.1   07:06 /System/Library/CoreServices/talagentd
+  313     1   0.0  0.0   07:06 /usr/libexec/pboard
+  314     1   0.0  0.1   07:06 /System/Library/CoreServices/Dock.app/Contents/MacOS/Dock
+  315     1   0.0  0.1   07:06 /System/Library/CoreServices/ControlCenter.app/Contents/MacOS/ControlCenter
+  316     1   0.0  0.1   07:06 /System/Library/CoreServices/SystemUIServer.app/Contents/MacOS/SystemUIServer
+  317     1   0.2  0.1   07:06 /usr/libexec/lsd
+  318     1   0.0  0.1   07:06 /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder
+  322     1   0.0  0.1   07:06 /usr/libexec/secd
+  323     1   0.0  0.1   07:06 /System/Library/PrivateFrameworks/CoreSpeech.framework/corespeechd
+  324     1   0.0  0.1   07:06 /System/Library/PrivateFrameworks/AssistantServices.framework/Versions/A/Support/assistantd
+  326     1   0.0  0.1   07:06 /System/Library/Frameworks/QuickLookThumbnailing.framework/Support/com.apple.quicklook.ThumbnailsAgent
+  328     1   0.0  0.1   07:06 /usr/sbin/filecoordinationd
+  329     1   0.0  0.1   07:06 /System/Library/CoreServices/WallpaperAgent.app/Contents/MacOS/WallpaperAgent
+  330     1   0.0  0.1   07:06 /System/Library/PrivateFrameworks/VoiceShortcuts.framework/Versions/A/Support/siriactionsd
+  331     1   0.0  0.1   07:06 /System/Library/CoreServices/sharedfilelistd
+  332     1   0.1  0.1   07:06 /usr/libexec/containermanagerd --runmode=agent --user-container-mode=current --bundle-container-mode=proxy --system-container-mode=none
+  333     1   0.0  0.1   07:06 /usr/libexec/secinitd
+  334     1   0.0  0.1   07:06 /System/Library/PrivateFrameworks/UserNotificationsCore.framework/Support/usernotificationsd
+  335     1   0.0  0.1   07:06 /System/Library/CoreServices/CoreLocationAgent.app/Contents/MacOS/CoreLocationAgent
+  336     1   0.4  0.1   07:06 /System/Library/PrivateFrameworks/TCC.framework/Support/tccd
+  337     1   0.0  0.1   07:06 /System/Library/PrivateFrameworks/TelephonyUtilities.framework/callservicesd
+  338     1   0.0  0.1   07:06 /System/Library/PrivateFrameworks/CoreSuggestions.framework/Versions/A/Support/suggestd
+  339     1   0.0  0.1   07:06 /System/Library/PrivateFrameworks/SocialLayer.framework/sociallayerd.app/Contents/MacOS/sociallayerd
+  340     1   0.0  0.1   07:06 /usr/libexec/trustd --agent
+  341     1   0.0  0.1   07:06 /System/Library/PrivateFrameworks/CalendarDaemon.framework/Support/calaccessd
+  342     1   0.0  0.1   07:06 /System/Library/PrivateFrameworks/FileProvider.framework/Support/fileproviderd
+  343     1   0.0  0.1   07:06 /usr/libexec/pkd
+  344     1   0.0  0.1   07:06 /System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDeviceDiscoveryAgent --launchd
+  345     1   0.0  0.1   07:05 /usr/libexec/knowledge-agent
+  350     1   0.0  0.0   07:05 /Library/Application Support/Veertu/Anka/addons/addonsd -l/var/run/anka
+  355     1   0.0  0.1   07:05 /System/Library/PrivateFrameworks/IDS.framework/identityservicesd.app/Contents/MacOS/identityservicesd
+  356     1   0.0  0.1   07:05 /System/Library/Frameworks/Accounts.framework/Versions/A/Support/accountsd
+  357     1   0.0  0.1   07:05 /System/Library/PrivateFrameworks/ViewBridge.framework/Versions/A/XPCServices/ViewBridgeAuxiliary.xpc/Contents/MacOS/ViewBridgeAuxiliary
+  358     1   0.0  0.0   07:05 /usr/sbin/distnoted agent
+  359     1   0.0  0.1   07:05 /System/Library/PrivateFrameworks/DoNotDisturbServer.framework/Support/donotdisturbd
+  364     1   0.0  0.1   07:05 /usr/libexec/neagent
+  366     1   0.0  0.1   07:05 /usr/libexec/ContinuityCaptureAgent server
+  367     1   0.4  0.1   07:05 /System/Library/PrivateFrameworks/CacheDelete.framework/deleted
+  368     1   0.0  0.1   07:05 /usr/libexec/transparencyd
+  370     1   0.0  0.1   07:05 /System/Library/PrivateFrameworks/SyncedDefaults.framework/Support/syncdefaultsd
+  371     1   0.0  0.0   07:05 /System/Library/Frameworks/ApplicationServices.framework/Frameworks/ATS.framework/Support/fontd
+  372     1   0.0  0.1   07:05 /System/Library/Frameworks/LocalAuthentication.framework/Support/coreauthd
+  374     1   0.0  0.0   07:05 /System/Library/Frameworks/CryptoTokenKit.framework/ctkd -st
+  376     1   0.0  0.1   07:05 /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/ATS.framework/Versions/A/Support/fontworker
+  377     1   0.0  0.1   07:05 /System/Library/PrivateFrameworks/CloudKitDaemon.framework/Support/cloudd
+  378     1  12.8  0.1   07:04 /usr/libexec/triald
+  380     1   0.0  0.1   07:04 /usr/libexec/findmylocateagent
+  382     1   0.0  0.1   07:04 /System/Library/CoreServices/Spotlight.app/Contents/MacOS/Spotlight
+  383     1   0.0  0.0   07:04 /Library/Apple/System/Library/PrivateFrameworks/DeviceInterface.framework/Support/deviceinterfaced
+  387     1   0.0  0.0   07:04 /usr/sbin/netbiosd
+  388     1   0.0  0.1   07:04 /System/Library/PrivateFrameworks/HearingCore.framework/heard
+  389     1   0.0  0.1   07:04 /usr/libexec/routined LAUNCHED_BY_LAUNCHD
+  390     1   0.7  0.2   07:04 /System/Library/PrivateFrameworks/AXAssetLoader.framework/Support/axassetsd
+  391     1   0.0  0.1   07:04 /System/Library/PrivateFrameworks/CoreDuetContext.framework/Resources/ContextStoreAgent
+  393     1   0.4  0.1   07:04 /System/Library/PrivateFrameworks/BiomeStreams.framework/Support/BiomeAgent
+  395     1   0.0  0.1   07:04 /System/Library/Frameworks/InputMethodKit.framework/Resources/imklaunchagent
+  396     1   0.0  0.0   07:04 /Library/Application Support/Veertu/Anka/addons/ankarund
+  399     1   0.0  0.0   07:04 /Library/Application Support/Veertu/Anka/addons/ankacpd
+  400     1   0.0  0.0   07:04 /System/Library/Image Capture/Support/icdd
+  401     1   0.0  0.1   07:04 /usr/sbin/usernoted
+  402     1   0.0  0.0   07:04 /Library/Application Support/Veertu/Anka/addons/copypaste
+  404     1   0.0  0.1   07:04 /System/Library/PrivateFrameworks/AskPermission.framework/Versions/A/Resources/askpermissiond
+  406     1   0.0  0.1   07:04 /usr/libexec/sharingd
+  407     1   0.0  0.0   07:04 /System/Library/Frameworks/ManagedSettings.framework/Versions/A/ManagedSettingsAgent
+  408     1   0.0  0.1   07:04 /System/Library/CoreServices/AirPlayUIAgent.app/Contents/MacOS/AirPlayUIAgent --launchd
+  409     1   0.0  0.1   07:04 /System/Library/PrivateFrameworks/IMCore.framework/imagent.app/Contents/MacOS/imagent
+  410     1   0.0  0.1   07:04 /System/Library/CoreServices/audioaccessoryd
+  411     1   0.0  0.1   07:04 /System/Library/CoreServices/diagnostics_agent
+  413     1   0.0  0.1   07:04 /System/Library/CoreServices/TextInputMenuAgent.app/Contents/MacOS/TextInputMenuAgent
+  414     1   0.0  0.1   07:04 /usr/libexec/remindd
+  415     1   0.0  0.1   07:04 /System/Library/PrivateFrameworks/AppleMediaServices.framework/Resources/amsaccountsd
+  416     1   0.0  0.1   07:04 /usr/libexec/rapportd
+  417     1   0.0  0.0   07:04 /usr/libexec/wifip2pd
+  418     1   0.0  0.0   07:04 /System/Library/Frameworks/CryptoTokenKit.framework/ctkahp.bundle/Contents/MacOS/ctkahp -d
+  419     1   0.0  0.1   07:04 /System/Library/PrivateFrameworks/AppSSO.framework/Support/AppSSOAgent.app/Contents/MacOS/AppSSOAgent
+  420     1   0.0  0.1   07:04 /System/Library/ExtensionKit/Extensions/WallpaperImageExtension.appex/Contents/MacOS/WallpaperImageExtension
+  421     1   0.0  0.1   07:04 /System/Library/PrivateFrameworks/CoreCDP.framework/Versions/A/Resources/cdpd
+  422     1   0.0  0.0   07:04 /System/Library/Frameworks/CryptoTokenKit.framework/ctkahp.bundle/Contents/MacOS/ctkahp
+  427     1   0.0  0.1   07:03 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/corespotlightd
+  429     1   0.0  0.1   07:03 /System/Library/Frameworks/AudioToolbox.framework/AudioComponentRegistrar
+  430     1   0.0  0.1   07:03 /usr/libexec/nearbyd
+  431     1   0.0  0.1   07:03 /System/Library/PrivateFrameworks/TextInputUIMacHelper.framework/Versions/A/XPCServices/CursorUIViewService.xpc/Contents/MacOS/CursorUIViewService
+  432     1   0.1  0.1   07:03 /usr/libexec/nsurlsessiond
+  433     1   0.0  0.1   07:03 /System/Library/PrivateFrameworks/CloudKitDaemon.framework/Support/cloudd --system
+  435     1   0.0  0.1   07:03 /System/Library/PrivateFrameworks/GeoServices.framework/Versions/A/XPCServices/com.apple.geod.xpc/Contents/MacOS/com.apple.geod
+  437     1   0.0  0.1   07:03 /System/Library/PrivateFrameworks/CoreParsec.framework/parsecd
+  438     1   0.0  0.0   07:03 /usr/libexec/rosetta/oahd
+  439     1   0.0  0.0   07:03 /System/Library/PrivateFrameworks/EcosystemAnalytics.framework/Support/ecosystemanalyticsd
+  440     1   0.0  0.0   07:03 /System/Library/PrivateFrameworks/UserActivity.framework/Agents/useractivityd
+  441     1   0.0  0.1   07:03 /System/Library/CoreServices/Dock.app/Contents/XPCServices/com.apple.dock.extra.xpc/Contents/MacOS/com.apple.dock.extra
+  443     1   0.0  0.0   07:02 automountd
+  446     1   0.0  0.1   07:02 /System/Library/PrivateFrameworks/CallHistory.framework/Support/CallHistoryPluginHelper
+  447     1   0.0  0.1   07:01 /System/Library/PrivateFrameworks/CoreFollowUp.framework/Versions/A/Support/followupd
+  448     1   0.0  0.0   07:01 /System/Library/PrivateFrameworks/WirelessDiagnostics.framework/Support/awdd
+  450     1   0.0  0.0   07:01 /System/Library/CoreServices/APFSUserAgent
+  451     1   0.0  0.1   07:01 /System/Library/CoreServices/UIKitSystem.app/Contents/MacOS/UIKitSystem system_app_start
+  453     1   0.0  0.1   07:01 /usr/libexec/milod
+  455     1   0.0  0.1   07:01 /System/Library/Frameworks/Speech.framework/Versions/A/XPCServices/localspeechrecognition.xpc/Contents/MacOS/localspeechrecognition
+  459     1   0.0  0.1   07:00 /System/Library/PrivateFrameworks/ChronoCore.framework/Support/chronod
+  460     1   0.0  0.1   07:00 /System/Library/PrivateFrameworks/FamilyCircle.framework/Versions/A/Resources/familycircled
+  461     1   0.0  0.1   07:00 /System/Library/PrivateFrameworks/StatusKit.framework/StatusKitAgent
+  463     1   0.0  0.1   07:00 /usr/libexec/networkserviceproxy
+  464     1   0.0  0.1   07:00 /usr/libexec/rtcreportingd
+  465     1   0.0  0.1   07:00 /System/Library/PrivateFrameworks/CoreParsec.framework/parsec-fbf
+  466     1   0.0  0.1   07:00 /System/Library/PrivateFrameworks/HomeKitDaemon.framework/Support/homed
+  470     1   0.0  0.1   07:00 /System/Library/Frameworks/Contacts.framework/Support/contactsd
+  472     1   2.8  0.1   06:59 /System/Library/PrivateFrameworks/AppleMediaServicesUI.framework/amsengagementd
+  474     1   0.0  0.1   06:59 /System/Library/PrivateFrameworks/AmbientDisplay.framework/Versions/A/XPCServices/com.apple.AmbientDisplayAgent.xpc/Contents/MacOS/com.apple.AmbientDisplayAgent
+  476     1   0.0  0.1   06:59 /System/Library/PrivateFrameworks/AuthKit.framework/Versions/A/Support/akd
+  477     1   0.0  0.0   06:59 /System/Library/PrivateFrameworks/CacheDelete.framework/deleted_helper
+  479     1   0.0  0.1   06:59 /usr/libexec/appleaccountd
+  480     1   0.0  0.1   06:59 /System/Library/PrivateFrameworks/ScreenTimeCore.framework/Versions/A/ScreenTimeAgent
+  484     1   0.0  0.0   06:58 /System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoteagent
+  485     1   0.0  0.1   06:58 /usr/libexec/avconferenced
+  486     1   0.0  0.1   06:58 /usr/libexec/swcd
+  489     1   0.0  0.0   06:57 /System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/XPCServices/extensionkitservice.xpc/Contents/MacOS/extensionkitservice
+  494     1   0.0  0.1   06:57 /System/Library/PrivateFrameworks/IMDPersistence.framework/XPCServices/IMDPersistenceAgent.xpc/Contents/MacOS/IMDPersistenceAgent
+  495     1   0.0  0.2   06:57 /usr/libexec/linkd
+  498     1   0.0  0.1   06:57 /usr/libexec/mobileactivationd
+  500     1   0.0  0.1   06:56 /System/Applications/Calendar.app/Contents/PlugIns/CalendarWidgetExtension.appex/Contents/MacOS/CalendarWidgetExtension
+  504     1   0.0  0.1   06:56 /usr/libexec/searchpartyuseragent
+  505     1   0.0  0.1   06:56 /System/Applications/News.app/Contents/PlugIns/NewsToday2.appex/Contents/MacOS/NewsToday2
+  506     1   0.0  0.1   06:56 /System/Applications/Weather.app/Contents/PlugIns/WeatherWidget.appex/Contents/MacOS/WeatherWidget
+  507     1   0.0  0.1   06:56 /System/Applications/Stocks.app/Contents/PlugIns/StocksWidget.appex/Contents/MacOS/StocksWidget
+  508     1   0.0  0.1   06:56 /System/Applications/Clock.app/Contents/PlugIns/WorldClockWidget.appex/Contents/MacOS/WorldClockWidget
+  513     1   0.0  0.1   06:55 /System/Library/PrivateFrameworks/AppStoreDaemon.framework/Support/appstoreagent
+  517     1   0.0  0.1   06:54 /usr/libexec/promotedcontentd
+  520     1   0.0  0.1   06:54 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mdbulkimport -s mdworker-bundle -c MDSImporterBundleFinder -m com.apple.metadata.mdbulkimport
+  521     1   0.0  0.0   06:54 /usr/sbin/distnoted agent
+  524     1   0.0  0.1   06:54 /System/Library/PrivateFrameworks/SoftwareUpdate.framework/Resources/SoftwareUpdateNotificationManager.app/Contents/MacOS/SoftwareUpdateNotificationManager
+  527     1   0.0  0.1   06:54 /System/Library/PrivateFrameworks/NewsDaemon.framework/newsd
+  532     1   0.0  0.1   06:53 /System/Library/PrivateFrameworks/CloudTelemetry.framework/Versions/A/XPCServices/CloudTelemetryService.xpc/Contents/MacOS/CloudTelemetryService
+  534     1   0.1  0.0   06:53 /System/Library/PrivateFrameworks/CoreSymbolication.framework/coresymbolicationd
+  535     1   0.0  0.1   06:53 /System/Library/PrivateFrameworks/CommerceKit.framework/Versions/A/Resources/commerce
+  546     1   0.0  0.0   06:53 /System/Library/CoreServices/osanalyticshelper server-init
+  549     1   0.0  0.0   06:52 /usr/sbin/distnoted agent
+  568     1   0.0  0.1   06:51 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mdbulkimport -s mdworker-bundle -c MDSImporterBundleFinder -m com.apple.metadata.mdbulkimport
+  575     1  16.5  0.2   06:51 /usr/sbin/spindump
+  582     1   0.0  0.0   06:50 /usr/sbin/distnoted agent
+  589     1   0.0  0.1   06:50 /System/Library/PrivateFrameworks/AssetCacheServices.framework/Versions/A/XPCServices/AssetCacheLocatorService.xpc/Contents/MacOS/AssetCacheLocatorService -d
+  608     1   0.0  0.1   06:50 /System/Library/PrivateFrameworks/CloudTelemetry.framework/Versions/A/XPCServices/CloudTelemetryService.xpc/Contents/MacOS/CloudTelemetryService
+  718     1   0.0  0.1   06:48 /System/Library/PrivateFrameworks/TextToSpeechVoiceBankingSupport.framework/Support/voicebankingd
+  726     1   0.0  0.0   06:46 /Library/Apple/System/Library/CoreServices/XProtect.app/Contents/XPCServices/XProtectPluginService.xpc/Contents/MacOS/XProtectPluginService
+  728     1   0.0  0.0   06:46 /usr/libexec/logd_helper
+  729     1   0.0  0.1   06:46 /usr/libexec/bluetoothuserd
+  732     1   0.0  0.0   06:45 /Library/Apple/System/Library/CoreServices/XProtect.app/Contents/XPCServices/XProtectPluginService.xpc/Contents/MacOS/XProtectPluginService
+  733     1   0.0  0.1   06:45 /usr/libexec/trustd --agent
+  734     1   0.0  0.1   06:44 /System/Library/CoreServices/WiFiAgent.app/Contents/MacOS/WiFiAgent
+  736     1   0.0  0.0   06:43 /usr/sbin/distnoted agent
+  737     1   0.0  0.1   06:43 /System/Library/PrivateFrameworks/StocksKit.framework/XPCServices/StocksKitService.xpc/Contents/MacOS/StocksKitService
+  738     1   0.0  0.1   06:43 /usr/libexec/gamecontrolleragentd
+  739     1   0.0  0.0   06:43 /usr/libexec/nfcd
+  740     1   0.0  0.0   06:43 /usr/libexec/sysmond
+  741    89   0.0  0.0   06:42 /usr/sbin/systemstats --logger-helper /private/var/db/systemstats
+  742     1   0.0  0.0   06:42 /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.ComponentTagHelper.xpc/Contents/MacOS/com.apple.audio.ComponentTagHelper
+  743     1   0.0  0.0   06:42 /System/Library/PrivateFrameworks/MacinTalk.framework/Versions/A/PlugIns/WardaSynthesizer_x86_64.appex/Contents/MacOS/WardaSynthesizer_x86_64 -AppleLanguages ("en-US")
+  744     1   0.0  0.1   06:42 /System/Library/PrivateFrameworks/TextToSpeechKonaSupport.framework/Versions/A/PlugIns/KonaSynthesizer.appex/Contents/MacOS/KonaSynthesizer -AppleLanguages ("en-US")
+  745     1   0.0  0.1   06:41 /System/Library/PrivateFrameworks/MacinTalk.framework/Versions/A/PlugIns/MacinTalkAUSP.appex/Contents/MacOS/MacinTalkAUSP -AppleLanguages ("en-US")
+  746     1   0.0  0.0   06:41 /System/Library/PrivateFrameworks/MacinTalk.framework/Versions/A/PlugIns/WardaSynthesizer_arm64.appex/Contents/MacOS/WardaSynthesizer_arm64 -AppleLanguages ("en-US")
+  747     1   0.0  0.1   06:41 /System/Library/PrivateFrameworks/TextToSpeechMauiSupport.framework/Versions/A/PlugIns/MauiAUSP.appex/Contents/MacOS/MauiAUSP -AppleLanguages ("en-US")
+  748     1   0.0  0.0   06:41 /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/Contents/MacOS/com.apple.audio.SandboxHelper
+  749     1   0.0  0.0   06:41 /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/Contents/MacOS/com.apple.audio.SandboxHelper
+  750     1   0.0  0.1   06:41 /System/Library/PrivateFrameworks/TextToSpeech.framework/PlugIns/SiriAUSP.appex/Contents/MacOS/SiriAUSP -AppleLanguages ("en-US")
+  751     1   0.0  0.0   06:41 /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/Contents/MacOS/com.apple.audio.SandboxHelper
+  752     1   0.0  0.0   06:41 /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/Contents/MacOS/com.apple.audio.SandboxHelper
+  753     1   0.0  0.0   06:41 /System/Library/Frameworks/AudioToolbox.framework/XPCServices/AUCrashHandlerService.xpc/Contents/MacOS/AUCrashHandlerService
+  754     1   0.0  0.0   06:41 /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/Contents/MacOS/com.apple.audio.SandboxHelper
+  755     1   3.7  0.1   06:41 /usr/libexec/triald_system
+  756     1   0.0  0.0   06:41 /System/Library/PrivateFrameworks/SiriTTSService.framework/Versions/A/XPCServices/com.apple.SiriTTSService.TrialProxy.xpc/Contents/MacOS/com.apple.SiriTTSService.TrialProxy
+  757     1   0.0  0.0   06:41 /System/Library/PrivateFrameworks/SiriTTSService.framework/Versions/A/XPCServices/com.apple.SiriTTSService.TrialProxy.xpc/Contents/MacOS/com.apple.SiriTTSService.TrialProxy
+  758     1   0.0  0.0   06:41 /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/Contents/MacOS/com.apple.audio.SandboxHelper
+  759     1   0.0  0.1   06:40 /System/Library/PrivateFrameworks/ModelCatalogRuntime.framework/Versions/A/modelcatalogd
+  760     1   0.0  0.1   06:40 /System/Library/PrivateFrameworks/GenerativeExperiencesRuntime.framework/Versions/A/generativeexperiencesd
+  761     1   0.0  0.0   06:40 /System/Library/CoreServices/CrashReporterSupportHelper server-init
+  762     1   0.0  0.1   06:40 /System/Library/PrivateFrameworks/LockdownMode.framework/Versions/A/XPCServices/lockdownmoded
+  763     1   0.2  0.0   06:40 /System/Library/PrivateFrameworks/EmailDaemon.framework/Versions/A/maild
+  764     1   0.0  0.1   06:39 /System/Library/Frameworks/CoreSpotlight.framework/spotlightknowledged -u
+  873     1   0.0  0.1   06:35 /System/Library/PrivateFrameworks/ModelCatalogRuntime.framework/Versions/A/ModelCatalogAgent
+  874     1   0.0  0.1   06:34 /usr/libexec/siriknowledged
+  958     1   0.0  0.1   06:30 /System/Library/PrivateFrameworks/BackgroundTaskManagement.framework/Support/BackgroundTaskManagementAgent.app/Contents/MacOS/BackgroundTaskManagementAgent
+  961     1   0.0  0.0   06:30 /bin/bash /opt/hca/start_hca.sh
+  971   961   0.0  0.0   06:30 /opt/hca/hosted-compute-agent
+  973   971   0.0  0.0   06:30 sudo -n PROVJOBD_E2E=1 /var/folders/h1/3fttc54x7z3g2knkcdc1ckch0000gn/T/provjobd1058552909
+  976   973   0.9  0.1   06:30 /var/folders/h1/3fttc54x7z3g2knkcdc1ckch0000gn/T/provjobd1058552909
+  981   971   0.1  0.2   06:29 /Users/runner/actions-runner/cached/bin/Runner.Listener run
+  983     1  71.4  2.3   06:28 /System/Library/CoreServices/ReportCrash agent
+  985   981   0.1  0.2   06:28 /Users/runner/actions-runner/cached/bin/Runner.Worker spawnclient 143 146
+ 1111     1   0.0  0.1   06:24 /System/Library/PrivateFrameworks/UsageTracking.framework/Versions/A/UsageTrackingAgent
+ 1112     1   0.0  0.1   06:24 /System/Library/PrivateFrameworks/SiriInference.framework/Versions/A/siriinferenced
+ 1113     1   0.0  0.1   06:24 /usr/libexec/diagnosticextensionsd
+ 1114     1   0.0  0.0   06:24 /System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/XPCServices/extensionkitservice.xpc/Contents/MacOS/extensionkitservice
+ 1115     1   0.0  0.1   06:24 /System/Applications/Calendar.app/Contents/Extensions/CalendarIntentsExtension.appex/Contents/MacOS/CalendarIntentsExtension
+ 1116     1   0.0  0.1   06:23 /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/Extensions/SafariLinkExtension.appex/Contents/MacOS/SafariLinkExtension
+ 1117     1   0.0  0.1   06:23 /System/Applications/Messages.app/Contents/Extensions/MessagesActionExtension.appex/Contents/MacOS/MessagesActionExtension
+ 1119     1   0.0  0.1   06:23 /System/Library/PrivateFrameworks/SiriSuggestionsSupport.framework/Versions/A/XPCServices/SiriSuggestionsBookkeepingService.xpc/Contents/MacOS/SiriSuggestionsBookkeepingService
+ 1163     1   0.0  0.1   06:16 /System/Library/PrivateFrameworks/MediaAnalysis.framework/Versions/A/mediaanalysisd
+ 1164     1   0.0  0.1   06:16 /usr/libexec/adprivacyd
+ 1187     1   0.0  0.1   06:14 /usr/libexec/gamepolicyd
+ 1231     1   0.0  0.1   06:08 /System/Library/PrivateFrameworks/WeatherDaemon.framework/weatherd
+ 1327   985   0.0  0.0   06:03 /bin/bash -e /Users/runner/work/_temp/7916e515-52d0-41c2-bf2c-79e3e9be9732.sh
+ 1328  1327   7.3  0.3   06:03 node scripts/ipados-appium.cjs --config public-projects/oranzovka-ipados-video-modal.json --run results/run-48758637818
+ 1356     1   1.0  0.1   06:00 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/XPCServices/com.apple.CoreSimulator.CoreSimulatorService.xpc/Contents/MacOS/com.apple.CoreSimulator.CoreSimulatorService
+ 1357     1   0.0  0.1   06:00 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Resources/bin/simdiskimaged
+ 1359     1   0.0  0.0   06:00 /System/Library/PrivateFrameworks/DiskImages2.framework/Versions/A/XPCServices/diskimagescontroller.xpc/Contents/MacOS/diskimagescontroller
+ 1360     1   4.6  0.4   06:00 /usr/libexec/diskimagesiod
+ 1762     1   0.0  0.1   05:26 /usr/libexec/diskimagesiod
+ 1769     1   0.3  0.2   05:26 /usr/libexec/diskimagesiod
+ 1775     1   0.3  0.1   05:26 /usr/libexec/diskimagesiod
+ 1780     1   1.1  0.2   05:26 /usr/libexec/diskimagesiod
+ 1785     1   0.1  0.2   05:26 /usr/libexec/diskimagesiod
+ 1790     1   0.9  0.2   05:26 /usr/libexec/diskimagesiod
+ 1795     1   4.4  0.3   05:26 /usr/libexec/diskimagesiod
+ 1800     1   2.4  0.2   05:26 /usr/libexec/diskimagesiod
+ 1807     1   0.0  0.0   05:25 /usr/libexec/diskimagesiod
+ 1812     1   0.0  0.0   05:25 /usr/libexec/diskimagesiod
+ 1817     1   0.0  0.0   05:25 /usr/libexec/diskimagesiod
+ 1822     1   0.0  0.0   05:25 /usr/libexec/diskimagesiod
+ 1827     1   0.3  0.2   05:25 /usr/libexec/diskimagesiod
+ 1832     1   0.0  0.1   05:25 /usr/libexec/diskimagesiod
+ 1837     1   0.1  0.1   05:25 /usr/libexec/diskimagesiod
+ 1858     1   0.0  0.0   05:25 /usr/libexec/diskimagesiod
+ 1880     1   0.0  0.0   05:25 /usr/libexec/diskimagesiod
+ 1908     1   0.0  0.0   05:24 /usr/libexec/diskimagesiod
+ 1928     1   0.0  0.0   05:24 /usr/libexec/diskimagesiod
+ 1946     1   0.0  0.0   05:24 /usr/libexec/diskimagesiod
+ 1951     1   0.2  0.1   05:24 /usr/libexec/diskimagesiod
+ 1956     1   0.6  0.1   05:24 /usr/libexec/diskimagesiod
+ 1962     1   0.7  0.0   05:24 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/XPCServices/SimLaunchHost.arm64.xpc/Contents/MacOS/SimLaunchHost.arm64
+ 1970     1   0.0  0.0   05:23 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/XPCServices/SimulatorTrampoline.xpc/Contents/MacOS/SimulatorTrampoline
+ 2062  1328   0.0  0.5   05:22 (node)
+ 2319     1   0.0  0.0   05:19 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/Resources/SimStreamProcessorServices.simdeviceio/Contents/XPCServices/SimStreamProcessorService.xpc/Contents/MacOS/SimStreamProcessorService
+ 2322     1   0.0  0.1   05:19 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/Resources/SimRenderingServices.simdeviceio/Contents/XPCServices/SimRenderServer.xpc/Contents/MacOS/SimRenderServer
+ 2323     1   0.0  0.0   05:19 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/Resources/SimAudioProcessorServices.simdeviceio/Contents/XPCServices/SimAudioProcessorService.xpc/Contents/MacOS/SimAudioProcessorService
+ 2324     1   0.0  0.0   05:19 /System/Library/Frameworks/OpenGL.framework/Versions/A/Libraries/CVMServer
+ 2325     1   0.0  0.0   05:19 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/Resources/SimRenderingServices.simdeviceio/Contents/XPCServices/SimMetalHost.xpc/Contents/MacOS/SimMetalHost
+ 2326     1   0.0  0.0   05:19 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/Resources/SimRenderingServices.simdeviceio/Contents/XPCServices/SimMetalHost.xpc/Contents/MacOS/SimMetalHost
+ 2327     1   0.0  0.1   05:19 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/Resources/SimRenderingServices.simdeviceio/Contents/XPCServices/SimMetalHost.xpc/Contents/MacOS/SimMetalHost
+ 2328     1   0.1  0.1   05:19 launchd_sim /Users/runner/Library/Developer/CoreSimulator/Devices/CA4DF79C-1A39-4AF7-9D83-2062297726A2/data/var/run/launchd_bootstrap.plist
+ 2333  2328   0.0  0.1   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/UserEventAgent (System)
+ 2334  2328   1.1  2.3   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/SpringBoard.app/SpringBoard
+ 2335  2328   0.2  0.1   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/logd
+ 2336  2328   0.0  0.2   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AssistantServices.framework/assistantd
+ 2337  2328   0.0  0.3   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/runningboardd
+ 2338  2328   0.0  0.0   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/People.framework/peopled
+ 2339  2328   0.0  0.0   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/ReplicatorCore.framework/Support/replicatord
+ 2340  2328   0.0  0.2   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/Accounts.framework/accountsd
+ 2341  2328   0.0  0.2   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoted
+ 2342  2328   0.0  0.3   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/routined LAUNCHED_BY_LAUNCHD
+ 2343  2328   0.0  0.2   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AXAssetLoader.framework/Support/axassetsd
+ 2344  2328   0.0  0.4   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/HealthKit.framework/healthd
+ 2345  2328   0.0  0.0   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/IDSSimulatorSupport.framework/Support/ids_simd
+ 2346  2328   0.0  0.1   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/TCC.framework/Support/tccd
+ 2347  2328   0.0  0.7   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreParsec.framework/parsecd
+ 2348  2328   0.0  0.1   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/BiomeStreams.framework/Support/biomed
+ 2349  2328   0.0  0.0   05:18 xpcproxy_sim com.apple.familynotification
+ 2350  2328   0.0  0.1   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/MobileTimer.framework/Executables/mobiletimerd
+ 2351  2328   0.1  0.1   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/IDS.framework/identityservicesd.app/identityservicesd
+ 2352  2328   0.0  0.0   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/sbin/syslogd
+ 2353  2328   0.0  0.2   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/appprotectiond
+ 2354  2328   0.0  0.0   05:18 xpcproxy_sim com.apple.wcd
+ 2355  2328   0.0  0.0   05:18 xpcproxy_sim com.apple.askpermissiond
+ 2356  2328   0.0  0.3   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/backboardd
+ 2357  2328   0.0  0.2   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/sharingd
+ 2358  2328   0.0  0.1   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/ManagedSettings.framework/ManagedSettingsAgent
+ 2359  2328   0.0  0.3   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/locationd
+ 2360  2328   0.0  0.0   05:18 xpcproxy_sim com.apple.nanoprefsyncd.2
+ 2361  2328   0.0  0.1   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/dasd
+ 2362  2328   0.0  0.0   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/SleepDaemon.framework/sleepd
+ 2363  2328   0.0  0.0   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/sbin/distnoted daemon
+ 2364  2328   0.0  0.1   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/PassKitCore.framework/passd
+ 2365  2328   0.0  0.2   05:18 /usr/libexec/CoreSimulatorBridge
+ 2366  2328   0.0  0.1   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/MapsSupport.framework/navd
+ 2367  2328   0.0  0.6   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/remindd
+ 2368  2328   0.0  0.0   05:18 xpcproxy_sim com.apple.revisiond
+ 2369  2328   0.0  0.1   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/rapportd
+ 2370  2328   0.0  0.0   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AppleMediaServices.framework/amsaccountsd
+ 2371  2328   0.1  0.1   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/configd_sim -d
+ 2372  2328   0.0  0.1   05:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/sbin/notifyd
+ 2377  2328  16.3  0.1   05:16 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/diagnosticd
+ 2378  2328   0.0  0.0   05:16 aslmanager
+ 2379  2328   0.0  0.1   05:16 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/logd_helper
+ 2382  2328   0.3  0.1   05:15 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/sbin/cfprefsd daemon
+ 2383  2328   8.0  0.4   05:15 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/ApplePushService.framework/apsd
+ 2384     1  12.6  0.1   05:15 /usr/libexec/diagnosticd
+ 2385  2328   0.0  0.1   05:15 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/containermanagerd_system --runmode=privileged --user-container-mode=none --bundle-container-mode=per-user --bundle-container-owner=- --system-container-mode=per-user --system-container-owner=-
+ 2386  2328   0.0  0.3   05:15 /usr/libexec/triald
+ 2387  2328   0.0  0.2   05:15 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/lsd
+ 2388  2328   0.0  0.1   05:15 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/gamecontrollerd
+ 2389     1   0.0  0.0   05:15 /System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+ 2390  2328   0.0  0.1   05:14 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/containermanagerd --runmode=agent --user-container-mode=current --bundle-container-mode=proxy --bundle-container-owner=- --system-container-mode=proxy --system-container-owner=-
+ 2391  2328   0.0  0.1   05:14 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/UserNotificationsCore.framework/Support/usernotificationsd
+ 2392  2328   0.0  0.2   05:14 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/SessionCore.framework/Support/liveactivitiesd
+ 2394  2328   0.0  0.4   05:14 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/nsurlsessiond
+ 2395  2328   0.0  0.3   05:14 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/Pasteboard.framework/Support/pasted
+ 2396  2328   0.8  0.2   05:13 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/securityd
+ 2398  2328   0.0  0.6   05:13 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/ChronoCore.framework/Support/chronod
+ 2403  2328   0.0  0.0   05:12 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/IntlPreferences.framework/Support/localizationswitcherd
+ 2406  2328   0.0  0.4   05:11 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CloudKitDaemon.framework/Support/cloudd
+ 2408  2328   0.0  0.3   05:11 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/iconservicesagent
+ 2410  2328   0.0  0.2   05:11 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/Contacts.framework/Support/contactsd
+ 2412  2328   0.0  0.1   05:11 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/Metal.framework/XPCServices/MTLCompilerService.xpc/MTLCompilerService
+ 2413  2328   0.0  0.3   05:10 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/VoiceShortcuts.framework/Support/siriactionsd
+ 2417  2328   0.0  0.2   05:10 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/GeoServices.framework/geod
+ 2418  2328   0.0  0.0   05:10 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/AccessibilityUIServer.app/AccessibilityUIServer
+ 2419     1   0.0  0.0   05:10 /System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+ 2421  2328   0.0  0.1   05:10 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/Metal.framework/XPCServices/MTLCompilerService.xpc/MTLCompilerService
+ 2422     1   0.0  0.0   05:09 /usr/libexec/taskgated
+ 2428  2328   0.0  0.3   05:08 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/SyncedDefaults.framework/Support/syncdefaultsd
+ 2430  2328   0.0  0.4   05:07 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/TelephonyUtilities.framework/callservicesd
+ 2431  2328   0.0  0.1   05:07 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/FamilyCircle.framework/familycircled
+ 2432  2328   0.0  0.1   05:07 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/StatusKit.framework/StatusKitAgent
+ 2433  2328   0.0  0.5   05:07 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/mobileassetd
+ 2435  2328   0.0  0.1   05:07 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreCDP.framework/cdpd
+ 2436  2328   1.6  0.4   05:07 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/trustd
+ 2437  2328   0.0  0.2   05:07 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/HomeKitDaemon.framework/Support/homed
+ 2439  2328   0.0  0.0   05:07 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/findmylocated
+ 2443  2328   0.0  0.2   05:06 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/managedassetsd
+ 2444  2328   0.0  0.0   05:06 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/ModelCatalogRuntime.framework/modelcatalogd
+ 2446  2328   0.0  0.0   05:06 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/ClipServices.framework/clipserviced
+ 2447  2328   0.0  0.0   05:06 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/GenerativeExperiencesRuntime.framework/generativeexperiencesd
+ 2448  2328   0.0  0.0   05:06 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/SetupAssistant.framework/budd
+ 2449  2328   0.0  0.0   05:06 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/FitnessIntelligenceDaemonCore.framework/fitnessintelligenced
+ 2450  2328   0.0  0.3   05:06 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/promotedcontentd
+ 2452  2328   0.0  0.2   05:06 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/FinanceKit.framework/financed
+ 2453  2328   0.0  0.2   05:06 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreSpeech.framework/corespeechd
+ 2454  2328   0.0  0.0   05:06 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/MediaAnalysis.framework/mediaanalysisd
+ 2455  2328   0.0  0.0   05:06 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/HomeKitEvents.framework/Support/homeeventsd
+ 2458  2328   0.0  0.1   05:06 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/TextToSpeechVoiceBankingSupport.framework/Support/voicebankingd
+ 2459  2328   0.0  0.0   05:05 xpcproxy_sim com.apple.WebBookmarks.webbookmarksd
+ 2460  2328   0.0  0.1   05:05 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/SystemStatusServer.framework/Support/systemstatusd
+ 2462  2328   0.0  0.0   05:05 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/eligibilityd
+ 2470  2328   0.0  0.0   05:04 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/biomesyncd
+ 2474  2328   0.0  0.3   05:03 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/appleaccountd
+ 2491  2328   0.0  0.0   05:01 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/modelmanagerd
+ 2492  2328   0.0  0.1   05:01 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/adprivacyd
+ 2494  2328   0.0  0.1   05:01 assetsd
+ 2497  2328   0.0  0.0   05:00 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/Speech.framework/XPCServices/localspeechrecognition.xpc/localspeechrecognition
+ 2499  2328   0.0  0.2   05:00 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AuthKit.framework/akd
+ 2500  2328   0.0  0.0   05:00 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/countryd
+ 2502  2328   0.0  0.0   04:59 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/SiriTTSService.framework/sirittsd
+ 2503  2328   0.0  0.3   04:59 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/linkd
+ 2505  2328   0.0  0.1   04:59 /usr/libexec/siriknowledged
+ 2506  2328   0.0  0.0   04:59 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/iCloudNotification.framework/ind
+ 2507  2328   0.0  0.0   04:59 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/SiriInference.framework/Support/siriinferenced
+ 2508  2328   0.0  0.0   04:59 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/IntelligencePlatformCore.framework/intelligenceplatformd
+ 2509  2328   0.0  0.0   04:59 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/DataAccess.framework/Support/dataaccessd
+ 2510  2328   0.0  0.3   04:59 /usr/libexec/pkd
+ 2512  2328   0.0  0.0   04:58 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/ContextKit.framework/XPCServices/ContextService.xpc/ContextService
+ 2518  2328   0.0  0.2   04:57 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/iTunesCloud.framework/Support/itunescloudd
+ 2519  2328   0.0  0.1   04:57 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/SeymourServices.framework/fitcored
+ 2520  2328   0.0  0.0   04:57 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/tvremoted
+ 2521  2328   0.0  0.2   04:57 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/EmailDaemon.framework/maild
+ 2523  2328   0.0  0.0   04:56 /usr/libexec/assetsubscriptiond
+ 2529  2328   0.0  0.1   04:55 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/PromotedContentJetSupport.framework/XPCServices/PromotedContentJetService.xpc/PromotedContentJetService
+ 2539  2328   0.0  0.4   04:52 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/Search.framework/searchd
+ 2544  2328   0.0  0.5   04:51 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreSuggestions.framework/suggestd
+ 2546  2328   0.0  0.1   04:51 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/textunderstandingd
+ 2550  2328   0.0  0.1   04:50 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/FileProvider.framework/Support/fileproviderd
+ 2555  2328   0.0  0.1   04:49 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/sbin/filecoordinationd
+ 2577     1   0.0  0.0   04:45 /System/Library/PrivateFrameworks/Install.framework/Frameworks/DistributionKit.framework/Versions/A/XPCServices/DistributionHelper.xpc/Contents/MacOS/DistributionHelper
+ 2610  2328   0.0  0.0   04:43 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/WeatherDaemon.framework/weatherd
+ 2613  2328   0.0  0.0   04:43 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/UsageTracking.framework/UsageTrackingAgent
+ 2615  2328   0.0  0.0   04:43 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/ContinuousDialogManagerService.framework/assistant_cdmd
+ 2618  2328   0.0  0.0   04:43 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/FitnessCoachingServices.framework/fitnesscoachingd
+ 2621  2328   0.0  0.2   04:42 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Cryptexes/App/System/Library/CoreServices/SafariSupport.bundle/SafariBookmarksSyncAgent
+ 2623  2328   0.0  0.0   04:42 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AvatarPersistence.framework/Support/avatarsd
+ 2629  2328   0.0  0.0   04:41 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/diagnosticextensionsd
+ 2630  2328   0.0  0.3   04:41 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CloudSubscriptionFeatures.framework/featureaccessd
+ 2632  2328   0.0  0.0   04:41 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreFollowUp.framework/followupd
+ 2673     1   0.0  0.0   04:39 /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/XPCServices/CoreDeviceService.xpc/Contents/MacOS/CoreDeviceService
+ 2676     1   0.0  0.0   04:39 /Library/Apple/System/Library/PrivateFrameworks/RemotePairing.framework/Versions/A/XPCServices/remotepairingd.xpc/Contents/MacOS/remotepairingd
+ 2677     1   0.0  0.0   04:38 /Library/Apple/System/Library/PrivateFrameworks/RemotePairing.framework/Versions/A/Resources/bin/RemotePairingDataVaultHelper
+ 2732  2328   0.0  0.1   04:35 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/installd
+ 2769  2328   0.0  0.0   04:34 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/MobileInstallation.framework/XPCServices/com.apple.MobileInstallationHelperService.xpc/com.apple.MobileInstallationHelperService
+ 2867  2328   0.0  0.2   04:32 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CoreParsec.framework/parsec-fbf
+ 2868  2328   0.0  0.2   04:32 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NanoTimeKit.framework/nanotimekitcompaniond
+ 2869  2328   0.0  0.1   04:32 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/deviceaccessd
+ 2871  2328   0.0  0.2   04:32 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/dmd
+ 2872  2328   0.0  0.0   04:32 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/SocialLayer.framework/sociallayerd.app/sociallayerd
+ 2873  2328   0.0  0.4   04:31 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/swcd
+ 2875  2328   0.0  0.1   04:31 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/TextToSpeechMauiSupport.framework/PlugIns/MauiAUSP.appex/MauiAUSP -AppleLanguages ("en-US")
+ 2876  2328   0.0  0.2   04:31 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/gamed
+ 2877  2328   0.0  0.4   04:30 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AppStoreDaemon.framework/Support/appstored
+ 2878  2328   0.0  0.0   04:30 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/ExtensionFoundation.framework/XPCServices/extensionkitservice.xpc/extensionkitservice
+ 2881  2328   0.0  0.2   04:30 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/profiled
+ 2886  2328   0.0  0.2   04:29 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/DoNotDisturbServer.framework/Support/donotdisturbd
+ 2887  2328   0.0  0.0   04:29 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/BusinessChatService.framework/businessservicesd
+ 2888  2328   0.0  0.0   04:29 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/icloudmailagent
+ 2889  2328   0.0  0.1   04:29 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/TelephonyUtilities.framework/XPCServices/com.apple.FaceTime.FTConversationService.xpc/com.apple.FaceTime.FTConversationService
+ 2891  2328   0.0  0.0   04:28 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/CallKit.framework/XPCServices/com.apple.CallKit.CallDirectoryMaintenance.xpc/com.apple.CallKit.CallDirectoryMaintenance
+ 2892  2328   0.0  0.1   04:27 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/iTunesStore.framework/Support/itunesstored
+ 2893  2328   0.0  0.0   04:27 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/ShortcutsActions.app/Extensions/ShortcutsTopHitsExtension.appex/ShortcutsTopHitsExtension -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuU2hvcnRjdXRzQWN0aW9ucy5TaG9ydGN1dHNUb3BIaXRzRXh0ZW5zaW9uIn0=
+ 2894  2328   0.0  0.3   04:27 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/ExtensionFoundation.framework/XPCServices/extensionkitservice.xpc/extensionkitservice
+ 2902  2328   0.0  0.2   04:26 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/ScreenTimeCore.framework/ScreenTimeAgent
+ 2904  2328   0.0  0.1   04:26 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CascadeSets.framework/XPCServices/SetStoreUpdateService.xpc/SetStoreUpdateService
+ 2905  2328   0.0  0.1   04:26 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/Metal.framework/XPCServices/MTLCompilerService.xpc/MTLCompilerService
+ 2906     1   0.0  0.0   04:25 /System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+ 2907  2328   0.0  0.3   04:25 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/PosterBoard.app/PosterBoard
+ 2908  2328   0.0  0.1   04:24 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/MacinTalk.framework/PlugIns/MacinTalkAUSP.appex/MacinTalkAUSP -AppleLanguages ("en-US")
+ 2916     1   0.0  0.0   04:23 /System/Library/PrivateFrameworks/CoreFP.framework/Versions/A/fairplayd
+ 2917  2328   0.0  0.1   04:23 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AssetCacheServices.framework/XPCServices/AssetCacheLocatorService.xpc/AssetCacheLocatorService -d
+ 2918     1   0.0  0.0   04:22 /System/Library/PrivateFrameworks/CoreFP.framework/Versions/A/XPCServices/com.apple.fpsd.arcadeservice.xpc/Contents/MacOS/com.apple.fpsd.arcadeservice
+ 2919     1   0.0  0.0   04:22 /usr/sbin/distnoted agent
+ 2920  2328   0.0  0.1   04:22 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/InstallCoordination.framework/Support/installcoordinationd
+ 2927  2328   0.0  0.0   04:22 xpcproxy_sim com.apple.spotlightknowledged
+ 2928  2328   0.0  0.2   04:22 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/MusicLibrary.framework/Support/medialibraryd
+ 2937  2328   0.0  0.1   04:20 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/TextToSpeechKonaSupport.framework/PlugIns/KonaSynthesizer.appex/KonaSynthesizer -AppleLanguages ("en-US")
+ 2938  2328   0.0  0.1   04:20 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/FontServices.framework/Support/fontservicesd
+ 2939  2328   0.0  0.0   04:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/carkitd
+ 2940  2328   0.0  0.7   04:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CalendarDaemon.framework/Support/calaccessd
+ 2941  2328   0.0  0.0   04:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/Photos.app/PlugIns/PhotosReliveWidget.appex/PhotosReliveWidget -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUubW9iaWxlc2xpZGVzaG93LlBob3Rvc1JlbGl2ZVdpZGdldCJ9
+ 2942  2328   0.0  0.0   04:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/ExtensionFoundation.framework/XPCServices/extensionkitservice.xpc/extensionkitservice
+ 2943  2328   0.0  0.0   04:17 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/Metal.framework/XPCServices/MTLCompilerService.xpc/MTLCompilerService
+ 2949     1   0.0  0.0   04:17 /System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+ 2951  2328   0.0  0.1   04:12 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/TextToSpeech.framework/PlugIns/SiriAUSP.appex/SiriAUSP -AppleLanguages ("en-US")
+ 2959  2328   0.0  0.9   04:11 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/DockFolderViewService.app/DockFolderViewService
+ 2962  2328   0.0  1.0   04:09 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/WidgetRenderer_Default.app/WidgetRenderer_Default
+ 2963  2328   0.0  0.0   04:09 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/Spotlight.app/Spotlight
+ 2969  2328   0.0  0.0   04:08 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/Metal.framework/XPCServices/MTLCompilerService.xpc/MTLCompilerService
+ 2978  2328   0.0  0.0   04:07 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/Bridge.app/PlugIns/BridgeWidgetExtension.appex/BridgeWidgetExtension -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuQnJpZGdlLkJyaWRnZVdpZGdldEV4dGVuc2lvbiJ9
+ 2980  2328   0.0  0.0   04:07 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/ExtensionFoundation.framework/XPCServices/extensionkitservice.xpc/extensionkitservice
+ 2987  2328   0.0  0.0   04:07 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/iCloudDriveCore.framework/bird
+ 3004  2328   0.0  0.1   04:06 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/SleepWidgetContainer.app/PlugIns/SleepWidgetExtension.appex/SleepWidgetExtension -LaunchArguments eyJ0eXBlIjoxLCJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5IZWFsdGguU2xlZXAuU2xlZXBXaWRnZXRFeHRlbnNpb24iLCJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZX0=
+ 3032  2328   0.0  0.0   04:05 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/UnityPosterApp.app/Extensions/UnityPoster.appex/UnityPoster -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6Nywic2VydmljZU5hbWUiOiJjb20uYXBwbGUuUG9zdGVycy5Vbml0eVBvc3RlckFwcC5Vbml0eVBvc3RlckV4dGVuc2lvbiJ9
+ 3039  2328   0.0  0.0   04:05 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/ExtensionKit/Extensions/PhotosFileProvider.appex/PhotosFileProvider -LaunchArguments eyJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5tb2JpbGVzbGlkZXNob3cuUGhvdG9zRmlsZVByb3ZpZGVyIiwiZW5oYW5jZWRTZWN1cml0eSI6ZmFsc2UsInR5cGUiOjF9
+ 3045  2328   0.0  0.1   04:05 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/Health.app/PlugIns/HealthMedicationsWidgetExtension.appex/HealthMedicationsWidgetExtension -LaunchArguments eyJ0eXBlIjoxLCJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5IZWFsdGguSGVhbHRoTWVkaWNhdGlvbnNXaWRnZXRFeHRlbnNpb24iLCJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZX0=
+ 3097  2328   0.0  0.6   04:04 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/Family.app/Family
+ 3103  2328   0.0  0.0   04:04 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/UnityPosterApp.app/Extensions/ExtragalacticPoster.appex/ExtragalacticPoster -LaunchArguments eyJ0eXBlIjo3LCJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5Qb3N0ZXJzLlVuaXR5UG9zdGVyQXBwLkV4dHJhZ2FsYWN0aWNQb3N0ZXIiLCJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZX0=
+ 3110  2328   0.0  0.0   04:03 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/Batteries.app/PlugIns/BatteriesWidgetExtension.appex/BatteriesWidgetExtension -LaunchArguments eyJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5CYXR0ZXJpZXMuQmF0dGVyaWVzV2lkZ2V0IiwiZW5oYW5jZWRTZWN1cml0eSI6ZmFsc2UsInR5cGUiOjF9
+ 3150  2328   0.0  0.0   04:02 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/UnityPosterApp.app/Extensions/Unity2025Poster.appex/Unity2025Poster -LaunchArguments eyJ0eXBlIjo3LCJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5Qb3N0ZXJzLlVuaXR5UG9zdGVyQXBwLlVuaXR5MjAyNVBvc3RlciIsImVuaGFuY2VkU2VjdXJpdHkiOmZhbHNlfQ==
+ 3183  2328   0.0  0.0   04:01 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/AegirProxyApp.app/Extensions/AegirPoster.appex/AegirPoster -LaunchArguments eyJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5OYW5vVW5pdmVyc2UuQWVnaXJQcm94eUFwcC5BZWdpclBvc3RlciIsImVuaGFuY2VkU2VjdXJpdHkiOmZhbHNlLCJ0eXBlIjo3fQ==
+ 3184  2328   0.0  0.1   04:01 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/JetCore.framework/Support/jetpackassetd
+ 3185  2328   0.0  0.1   04:00 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/Batteries.app/PlugIns/BatteriesWidgetIntentsExtension.appex/BatteriesWidgetIntentsExtension -AppleLanguages ("en-US")
+ 3215  2328   0.0  0.0   03:59 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/StreamingExtractor.framework/XPCServices/STExtractionService.xpc/STExtractionService
+ 3241  2328   0.0  0.1   03:59 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/TVRemoteUIService.app/PlugIns/TVRemoteWidgetExtension.appex/TVRemoteWidgetExtension -LaunchArguments eyJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5UVlJlbW90ZVVJU2VydmljZS5UVlJlbW90ZVdpZGdldCIsImVuaGFuY2VkU2VjdXJpdHkiOmZhbHNlLCJ0eXBlIjoxfQ==
+ 3299  2328   0.0  0.1   03:58 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/PridePosterApp.app/Extensions/PridePosterExtension.appex/PridePosterExtension -LaunchArguments eyJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5QcmlkZVBvc3Rlci5QcmlkZVBvc3RlckV4dGVuc2lvbiIsImVuaGFuY2VkU2VjdXJpdHkiOmZhbHNlLCJ0eXBlIjo3fQ==
+ 3300  2328   0.0  0.1   03:58 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/ExtensionKit/Extensions/BluetoothSettingsAppIntentsWidgetExtension.appex/BluetoothSettingsAppIntentsWidgetExtension -LaunchArguments eyJ0eXBlIjoxLCJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuQmx1ZXRvb3RoU2V0dGluZ3NBcHAuQmx1ZXRvb3RoU2V0dGluZ3NBcHBJbnRlbnRzV2lkZ2V0In0=
+ 3319  2328   0.0  0.1   03:57 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/StreamingZip.framework/XPCServices/com.apple.StreamingUnzipService.xpc/com.apple.StreamingUnzipService
+ 3320  2328   0.0  0.1   03:57 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/WorkflowKit.framework/XPCServices/BackgroundShortcutRunner.xpc/BackgroundShortcutRunner
+ 3321  2328   0.0  0.1   03:56 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/ExtensionKit/Extensions/MercuryPosterExtension.appex/MercuryPosterExtension -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6Nywic2VydmljZU5hbWUiOiJjb20uYXBwbGUuTWVyY3VyeVBvc3RlciJ9
+ 3334  2328   0.0  0.5   03:56 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/MobileCal.app/PlugIns/CalendarWidgetExtension.appex/CalendarWidgetExtension -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUubW9iaWxlY2FsLkNhbGVuZGFyV2lkZ2V0RXh0ZW5zaW9uIiwidHlwZSI6MX0=
+ 3341  2328   0.0  0.1   03:55 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/ExtensionKit/Extensions/CollectionsPoster.appex/CollectionsPoster -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuV2FsbHBhcGVyS2l0LkNvbGxlY3Rpb25zUG9zdGVyIiwidHlwZSI6N30=
+ 3348  2328   0.0  0.1   03:53 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/ExtensionKit/Extensions/GradientPosterExtension.appex/GradientPosterExtension -LaunchArguments eyJ0eXBlIjo3LCJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuR3JhZGllbnRQb3N0ZXIuR3JhZGllbnRQb3N0ZXJFeHRlbnNpb24ifQ==
+ 3349  2328   0.0  0.1   03:53 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/Intents.framework/XPCServices/intents_helper.xpc/intents_helper
+ 3350  2328   0.0  0.1   03:53 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CalendarWidget.framework/PlugIns/IntentsExtension.appex/IntentsExtension -AppleLanguages ("en-US")
+ 3359  2328   0.0  0.1   03:49 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/ExtensionKit/Extensions/EmojiPosterExtension.appex/EmojiPosterExtension -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6Nywic2VydmljZU5hbWUiOiJjb20uYXBwbGUuRW1vamlQb3N0ZXIuRW1vamlQb3N0ZXJFeHRlbnNpb24ifQ==
+ 3360  2328   0.0  0.1   03:49 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/Batteries.app/PlugIns/BatteriesAvocadoWidgetExtension.appex/BatteriesAvocadoWidgetExtension -LaunchArguments eyJ0eXBlIjoxLCJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuQmF0dGVyaWVzLkJhdHRlcmllc0F2b2NhZG9XaWRnZXRFeHRlbnNpb24ifQ==
+ 3369  2328   0.0  0.1   03:47 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/ExtensionKit/Extensions/PhotosPosterProvider.appex/PhotosPosterProvider -LaunchArguments eyJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5QaG90b3NVSVByaXZhdGUuUGhvdG9zUG9zdGVyUHJvdmlkZXIiLCJ0eXBlIjo3LCJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZX0=
+ 3371  2328   0.0  0.1   03:46 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/Contacts.framework/Support/postersyncd
+ 3375  2328   0.0  0.1   03:43 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/Reminders.app/PlugIns/RemindersSpotlightIndexExtension.appex/RemindersSpotlightIndexExtension -AppleLanguages ("en-US")
+ 3380  2328   0.0  0.1   03:40 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/ExtensionKit/Extensions/MercuryPosterExtension.appex/MercuryPosterExtension -LaunchArguments eyJ0eXBlIjo3LCJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuTWVyY3VyeVBvc3RlciJ9
+ 3381  2328   0.0  0.2   03:40 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CommunicationTrust.framework/Support/communicationtrustd
+ 3382  2328   0.0  0.1   03:40 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/News.app/PlugIns/NewsTag.appex/NewsTag -LaunchArguments eyJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5uZXdzLnRhZyIsImVuaGFuY2VkU2VjdXJpdHkiOmZhbHNlLCJ0eXBlIjoxfQ==
+ 3383  2328   0.0  0.0   03:39 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/Metal.framework/XPCServices/MTLCompilerService.xpc/MTLCompilerService
+ 3390  2328   0.0  0.1   03:36 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/Screen Time.app/PlugIns/ScreenTimeWidgetExtension.appex/ScreenTimeWidgetExtension -LaunchArguments eyJ0eXBlIjoxLCJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5TY3JlZW5UaW1lV2lkZ2V0QXBwbGljYXRpb24uU2NyZWVuVGltZVdpZGdldEV4dGVuc2lvbiIsImVuaGFuY2VkU2VjdXJpdHkiOmZhbHNlfQ==
+ 3392  2328   0.0  0.3   03:34 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/Translation.framework/translationd
+ 3393  2328   0.0  0.1   03:34 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/PhotoAnalysis.framework/Support/photoanalysisd
+ 3394  2328   0.0  0.1   03:32 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/News.app/PlugIns/NewsToday2.appex/NewsToday2 -LaunchArguments eyJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5uZXdzLndpZGdldCIsImVuaGFuY2VkU2VjdXJpdHkiOmZhbHNlLCJ0eXBlIjoxfQ==
+ 3402  2328   0.0  0.5   03:31 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/Reminders.app/PlugIns/RemindersWidgetExtension.appex/RemindersWidgetExtension -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUucmVtaW5kZXJzLldpZGdldEV4dGVuc2lvbiJ9
+ 3403  2328   0.0  0.1   03:30 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/Screen Time.app/PlugIns/ScreenTimeWidgetIntentsExtension.appex/ScreenTimeWidgetIntentsExtension -AppleLanguages ("en-US")
+ 3422  2328   0.0  0.1   03:28 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/News.app/PlugIns/NewsTodayIntents.appex/NewsTodayIntents -AppleLanguages ("en-US")
+ 3423  2328   0.0  0.2   03:27 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/Health.app/PlugIns/HealthBalanceWidgetExtension.appex/HealthBalanceWidgetExtension -LaunchArguments eyJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5IZWFsdGguSGVhbHRoQmFsYW5jZVdpZGdldEV4dGVuc2lvbiIsInR5cGUiOjEsImVuaGFuY2VkU2VjdXJpdHkiOmZhbHNlfQ==
+ 3440  2328   0.0  0.1   03:27 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/Reminders.app/PlugIns/RemindersIntentsExtension.appex/RemindersIntentsExtension -AppleLanguages ("en-US")
+ 3464  2328   0.0  0.1   03:26 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/BarcodeScanner.app/PlugIns/BarcodeScannerWidgetExtension.appex/BarcodeScannerWidgetExtension -LaunchArguments eyJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5CYXJjb2RlU2Nhbm5lci5CYXJjb2RlU2Nhbm5lcldpZGdldEV4dGVuc2lvbiIsImVuaGFuY2VkU2VjdXJpdHkiOmZhbHNlLCJ0eXBlIjoxfQ==
+ 3496  2328   0.0  0.1   03:24 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NewsDaemon.framework/newsd
+ 3501  2328   0.0  0.1   03:24 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/NewsUI2.framework/XPCServices/NewsScoringService.xpc/NewsScoringService
+ 3503  2328   0.0  0.1   03:23 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/MapKit.framework/XPCServices/com.apple.MapKit.SnapshotService.xpc/com.apple.MapKit.SnapshotService
+ 3505  2328   0.0  0.1   03:23 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/GeoAnalytics.framework/geoanalyticsd
+ 3509  2328   0.0  0.1   03:22 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/AccessibilityUIServer.app/PlugIns/AccessibilityControlsExtension.appex/AccessibilityControlsExtension -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuQWNjZXNzaWJpbGl0eVVJU2VydmVyLkFjY2Vzc2liaWxpdHlDb250cm9sc0V4dGVuc2lvbiJ9
+ 3523  2328   0.0  0.1   03:21 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/FontServices.framework/XPCServices/UserFontManager.xpc/UserFontManager
+ 3525  2328   0.0  0.1   03:20 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/Metal.framework/XPCServices/MTLCompilerService.xpc/MTLCompilerService
+ 3526  2328   0.0  0.1   03:20 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/PeopleViewService.app/PlugIns/PeopleWidget_iOSExtension.appex/PeopleWidget_iOSExtension -LaunchArguments eyJ0eXBlIjoxLCJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuUGVvcGxlVmlld1NlcnZpY2UuUGVvcGxlV2lkZ2V0LWlPUyJ9
+ 3540  2328   0.0  0.1   03:20 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/MapsSync.framework/mapssyncd
+ 3546  2328   0.0  0.1   03:19 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/Passbook.app/PlugIns/PassbookWidgetsExtension-iPhone.appex/PassbookWidgetsExtension-iPhone -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuUGFzc2Jvb2suUGFzc2Jvb2tXaWRnZXRzIiwidHlwZSI6MX0=
+ 3558  2328   0.0  0.1   03:19 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/Fitness.app/PlugIns/MirroredWidgetExtension.appex/MirroredWidgetExtension -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuRml0bmVzcy5NaXJyb3JlZFdpZGdldCJ9
+ 3566     1   0.0  0.0   03:18 /System/Library/PrivateFrameworks/MobileAccessoryUpdater.framework/Support/fudHelperAgent
+ 3581  2328   0.0  0.1   03:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/PeopleViewService.app/PlugIns/SelectPerson_iOS.appex/SelectPerson_iOS -AppleLanguages ("en-US")
+ 3582  2328   0.0  0.1   03:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/Fitness.app/PlugIns/FitnessWidget.appex/FitnessWidget -LaunchArguments eyJ0eXBlIjoxLCJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5GaXRuZXNzLkZpdG5lc3NXaWRnZXQiLCJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZX0=
+ 3594  2328   0.0  0.1   03:17 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/AdaptiveMusicApp.app/PlugIns/AdaptiveMusicControl.appex/AdaptiveMusicControl -LaunchArguments eyJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5BZGFwdGl2ZU11c2ljQXBwLkFkYXB0aXZlTXVzaWNDb250cm9sIiwidHlwZSI6MSwiZW5oYW5jZWRTZWN1cml0eSI6ZmFsc2V9
+ 3606  2328   0.0  0.1   03:16 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/MusicRecognition.app/PlugIns/MusicRecognitionControls.appex/MusicRecognitionControls -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUubXVzaWNyZWNvZ25pdGlvbi5NdXNpY1JlY29nbml0aW9uQ29udHJvbHMifQ==
+ 3613  2328   0.0  0.1   03:15 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/Health.app/PlugIns/HealthCycleTrackingWidgetExtension.appex/HealthCycleTrackingWidgetExtension -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuSGVhbHRoLkhlYWx0aEN5Y2xlVHJhY2tpbmdXaWRnZXRFeHRlbnNpb24ifQ==
+ 3641  2328   0.0  0.1   03:15 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/Passbook.app/PlugIns/PassbookLockedWidgetsExtension.appex/PassbookLockedWidgetsExtension -LaunchArguments eyJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5QYXNzYm9vay5QYXNzYm9va0xvY2tlZFdpZGdldHMiLCJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MX0=
+ 3669  2328   0.0  0.1   03:14 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/Health.app/PlugIns/HealthMentalHealthWidgetExtension.appex/HealthMentalHealthWidgetExtension -LaunchArguments eyJ0eXBlIjoxLCJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuSGVhbHRoLkhlYWx0aE1lbnRhbEhlYWx0aFdpZGdldEV4dGVuc2lvbiJ9
+ 3670  2328   0.0  0.1   03:14 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/ExtensionKit/Extensions/ControlCenterControlsExtension.appex/ControlCenterControlsExtension -LaunchArguments eyJ0eXBlIjoxLCJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuQ29udHJvbENlbnRlci5Db250cm9sQ2VudGVyQ29udHJvbHNFeHRlbnNpb24ifQ==
+ 3678  2328   0.0  0.1   03:13 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/PassbookStub.app/PlugIns/PassbookWidgetsExtension-iPad.appex/PassbookWidgetsExtension-iPad -LaunchArguments eyJ0eXBlIjoxLCJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5QYXNzYm9va1N0dWIuUGFzc2Jvb2tXaWRnZXRzIiwiZW5oYW5jZWRTZWN1cml0eSI6ZmFsc2V9
+ 3688  2328   0.0  0.1   03:12 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/Shortcuts.app/PlugIns/ShortcutsWidgetExtension.appex/ShortcutsWidgetExtension -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuc2hvcnRjdXRzLlNob3J0Y3V0c1dpZGdldCJ9
+ 3711  2328   0.0  0.1   03:10 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/Maps.app/PlugIns/GeneralMapsWidget.appex/GeneralMapsWidget -LaunchArguments eyJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5NYXBzLkdlbmVyYWxNYXBzV2lkZ2V0IiwidHlwZSI6MSwiZW5oYW5jZWRTZWN1cml0eSI6ZmFsc2V9
+ 3805  2328   0.0  0.5   03:02 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AppleMediaServicesUI.framework/amsengagementd
+ 3896     1   0.0  0.1   02:59 /System/Library/PrivateFrameworks/DeviceCheckInternal.framework/devicecheckd
+ 3898  2328   0.0  0.1   02:59 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/FinHealth.framework/finhealthd
+ 3900  2328   0.0  0.1   02:59 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/RemoteManagement.framework/remotemanagementd
+ 3901     1   0.2  0.1   02:58 /System/Library/PrivateFrameworks/OnDeviceStorage.framework/Support/amsondevicestoraged
+ 3905  2328   0.0  0.1   02:58 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/SecuritySubscriber.xpc/SecuritySubscriber
+ 3908  2328   0.0  0.1   02:57 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/InteractiveLegacyProfilesSubscriber.xpc/InteractiveLegacyProfilesSubscriber
+ 3980  2062   0.0  0.1   02:56 /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild build-for-testing test-without-building -project /Users/runner/.appium/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent/WebDriverAgent.xcodeproj -scheme WebDriverAgentRunner -destination id=CA4DF79C-1A39-4AF7-9D83-2062297726A2 IPHONEOS_DEPLOYMENT_TARGET=26.2 GCC_TREAT_WARNINGS_AS_ERRORS=0 COMPILER_INDEX_STORE_ENABLE=NO APPIUM_XCODEBUILD_WDA_MARKER=1
+ 3981  2328   0.0  0.1   02:56 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/LegacyProfilesSubscriber.xpc/LegacyProfilesSubscriber
+ 3986  2328   0.0  0.1   02:56 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/PasscodeSettingsSubscriber.xpc/PasscodeSettingsSubscriber
+ 3989  2328   0.0  0.1   02:55 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/WatchEnrollmentSubscriber.xpc/WatchEnrollmentSubscriber
+ 3992  2328   0.0  0.1   02:54 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/AccountSubscriber.xpc/AccountSubscriber
+ 3993  2328   0.0  0.1   02:53 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagedAppsSubscriber.xpc/ManagedAppsSubscriber
+ 3996  2328   0.0  0.1   02:52 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagementTestSubscriber.xpc/ManagementTestSubscriber
+ 4000  2328   0.0  0.1   02:51 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ASConfigurationSubscriber.xpc/ASConfigurationSubscriber
+ 4001  2328   0.0  0.1   02:51 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagedSettingsSubscriber.xpc/ManagedSettingsSubscriber
+ 4174  3980   0.0  0.0   02:50 /Applications/Xcode_26.3.app/Contents/SharedFrameworks/SwiftBuild.framework/Versions/A/PlugIns/SWBBuildService.bundle/Contents/MacOS/SWBBuildService
+ 4516     1   0.0  0.0   02:44 /System/Library/PrivateFrameworks/AutomationMode.framework/automationmode-writer
+ 4539     1   0.0  0.1   02:41 /System/iOSSupport/System/Library/PrivateFrameworks/HomeEnergyDaemon.framework/Support/homeenergyd
+ 4540     1   0.0  0.1   02:41 /System/Cryptexes/App/System/Library/CoreServices/SafariSupport.bundle/Contents/MacOS/SafariBookmarksSyncAgent
+ 4541     1   0.0  0.1   02:41 /System/Library/PrivateFrameworks/DataAccess.framework/Support/dataaccessd
+ 4542     1   0.0  0.0   02:41 /usr/libexec/dirhelper
+ 5182     1   0.0  0.1   02:24 /usr/libexec/audioanalyticsd
+ 5191     1   0.0  0.1   02:21 /System/Library/PrivateFrameworks/NewDeviceOutreach.framework/ndoagent
+ 5632     1   0.0  0.1   02:17 /usr/sbin/WirelessRadioManagerd
+ 5947     1   0.0  0.0   02:06 /usr/libexec/PowerUIAgent
+ 6043     1   3.7  0.1   02:04 /System/Library/PrivateFrameworks/PrivateCloudCompute.framework/privatecloudcomputed.app/Contents/MacOS/privatecloudcomputed
+ 6185     1   0.0  0.1   02:02 /System/Library/PrivateFrameworks/GeoAnalytics.framework/geoanalyticsd
+ 6186     1   1.5  0.2   02:02 /usr/libexec/mlhostd
+ 6189     1   0.0  0.1   02:02 /System/Library/PrivateFrameworks/RemoteManagement.framework/remotemanagementd
+ 6418     1   0.0  0.0   01:58 /usr/sbin/distnoted agent
+ 6534     1   0.0  0.0   01:56 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/SecuritySubscriber.xpc/Contents/MacOS/SecuritySubscriber
+ 6546     1   0.0  0.0   01:55 /System/Library/PrivateFrameworks/CloudTelemetry.framework/Versions/A/XPCServices/CloudTelemetryService.xpc/Contents/MacOS/CloudTelemetryService
+ 7087     1   0.9  0.1   01:48 /System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/XPCServices/extensionkitservice.xpc/Contents/MacOS/extensionkitservice
+ 7124     1   0.0  0.1   01:43 /usr/libexec/coreduetd
+ 7134     1   0.0  0.1   01:41 /System/Library/Frameworks/CoreTelephony.framework/Support/CommCenter -L
+ 7699     1   0.0  0.0   01:31 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/InteractiveLegacyProfilesSubscriber.xpc/Contents/MacOS/InteractiveLegacyProfilesSubscriber
+ 7778     1   0.0  0.1   01:26 /System/Library/PrivateFrameworks/TVIdleServices.framework/idleassetsd
+ 7783     1   0.0  0.1   01:26 /usr/libexec/inputanalyticsd
+ 7847     1   0.0  0.1   01:24 /usr/libexec/replayd
+ 7910     1   0.0  0.1   01:23 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ScreenSharingSubscriber.xpc/Contents/MacOS/ScreenSharingSubscriber
+ 8087     1   0.0  0.0   01:22 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/LegacyProfilesSubscriber.xpc/Contents/MacOS/LegacyProfilesSubscriber
+ 8248     1   0.0  0.0   01:20 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/PasscodeSettingsSubscriber.xpc/Contents/MacOS/PasscodeSettingsSubscriber
+ 8338     1   0.0  0.0   01:20 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/DiskManagementSubscriber.xpc/Contents/MacOS/DiskManagementSubscriber
+ 8439     1   0.0  0.1   01:18 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/SoftwareUpdateSubscriber.xpc/Contents/MacOS/SoftwareUpdateSubscriber
+ 8440     1   0.0  0.0   01:18 /System/Library/CoreServices/liquiddetectiond.app/liquiddetectiond
+ 8451     1   0.0  0.1   01:17 /System/Library/PrivateFrameworks/MapsSync.framework/mapssyncd
+ 8452     1   0.0  0.0   01:17 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagementTestSubscriber.xpc/Contents/MacOS/ManagementTestSubscriber
+ 8454     1   0.0  0.0   01:17 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagedConfigurationFilesSubscriber.xpc/Contents/MacOS/ManagedConfigurationFilesSubscriber
+ 8459     1   0.0  0.1   01:15 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdworker -c MDSImporterWorker -m com.apple.mdworker.shared
+ 8461  2328   0.0  0.7   01:15 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/testmanagerd
+ 8465     1   0.0  0.1   01:14 /System/Library/PrivateFrameworks/iCloudNotification.framework/iCloudNotificationAgent
+ 8466     1   0.0  0.0   01:14 /usr/libexec/aneuserd
+ 8467     1   0.0  0.0   01:14 /usr/libexec/aned
+ 8468     1   0.0  0.0   01:14 /usr/libexec/online-auth-agent
+ 8469     1   0.0  0.0   01:14 /usr/libexec/securityd_system
+ 8475     1   0.0  0.0   01:13 /usr/libexec/nesessionmanager
+ 8476     1   0.0  0.1   01:13 /System/Library/Frameworks/SystemExtensions.framework/Versions/A/Helpers/sysextd
+ 8477     1   0.0  0.1   01:13 /System/Library/PrivateFrameworks/iCloudDriveCore.framework/Versions/A/Support/bird
+ 8478     1   0.0  0.0   01:13 /usr/libexec/MTLAssetUpgraderD
+ 8479     1   0.7  0.3   01:12 /usr/libexec/duetexpertd
+ 8480     1   0.0  0.1   01:12 /usr/libexec/dmd
+ 8481     1   0.0  0.0   01:12 /System/Library/Frameworks/MediaExtension.framework/Versions/A/Helpers/MENotificationAgent
+ 8492     1   0.0  0.0   01:10 /System/Library/PrivateFrameworks/PackageKit.framework/Resources/installd
+ 8494     1   0.0  0.0   01:10 /System/Library/PrivateFrameworks/GeoServices.framework/geodMachServiceBridge
+ 8495     1   0.0  0.1   01:10 /usr/libexec/AssetCache/AssetCache
+ 8496     1   0.0  0.0   01:10 /System/Library/PrivateFrameworks/PackageKit.framework/Resources/system_installd
+ 8500     1   0.0  0.0   01:10 /System/Library/PrivateFrameworks/AssetCacheServicesExtensions.framework/XPCServices/AssetCacheTetheratorService.xpc/Contents/MacOS/AssetCacheTetheratorService
+ 8504     1   0.0  0.1   01:10 /usr/libexec/modelmanagerd
+ 8517     1   0.0  0.2   01:08 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdworker -c MDSImporterWorker -m com.apple.mdworker.shared
+ 8532     1   1.2  0.2   01:08 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdworker -c MDSImporterWorker -m com.apple.mdworker.shared
+ 8682     1   0.0  0.1   01:06 /System/Library/PrivateFrameworks/AppPredictionFoundation.framework/Versions/A/XPCServices/AppPredictionIntentsHelperService.xpc/Contents/MacOS/AppPredictionIntentsHelperService
+ 8728  2328   0.0  0.1   01:06 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/FileProvider.framework/PlugIns/LocalStorageFileProvider.appex/LocalStorageFileProvider -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuRmlsZVByb3ZpZGVyLkxvY2FsU3RvcmFnZSJ9
+ 8734     1   0.0  0.2   01:06 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdworker -c MDSImporterWorker -m com.apple.mdworker.shared
+ 8781  2328   0.0  0.2   01:05 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/CloudDocs.framework/PlugIns/com.apple.CloudDocs.iCloudDriveFileProvider.appex/com.apple.CloudDocs.iCloudDriveFileProvider -LaunchArguments eyJ0eXBlIjoxLCJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5DbG91ZERvY3MuaUNsb3VkRHJpdmVGaWxlUHJvdmlkZXIiLCJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZX0=
+ 8878     1   0.0  0.0   01:03 /System/Library/CoreServices/pbs
+ 8883     1   0.0  0.1   01:03 /System/Library/PrivateFrameworks/CoreAnalytics.framework/Support/analyticsagent
+ 8955     1   0.0  0.1   01:03 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdworker -c MDSImporterWorker -m com.apple.mdworker.shared
+ 8957     1   0.0  0.2   01:03 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdworker -c MDSImporterWorker -m com.apple.mdworker.shared
+ 9092     1   0.0  0.0   01:01 /usr/libexec/ASPCarryLog
+ 9093     1   0.0  0.1   01:01 /System/Library/PrivateFrameworks/PhotoAnalysis.framework/Versions/A/Support/photoanalysisd
+ 9094     1   0.0  0.0   01:01 /usr/libexec/symptomsd-diag
+ 9095     1   1.3  0.1   01:01 /System/Library/PrivateFrameworks/PhotoLibraryServices.framework/Versions/A/Support/photolibraryd
+ 9096     1   0.0  0.1   01:01 /System/Library/CoreServices/ScopedBookmarkAgent
+ 9097     1   0.0  0.0   01:01 /System/Library/Frameworks/NetFS.framework/Versions/A/XPCServices/PlugInLibraryService.xpc/Contents/MacOS/PlugInLibraryService
+ 9098     1   0.0  0.1   01:01 cloudphotod
+ 9099     1   3.3  0.1   01:01 /System/Library/Frameworks/CoreSpotlight.framework/spotlightknowledged
+ 9102     1   0.0  0.0   01:01 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/CarbonCore.framework/Versions/A/XPCServices/csnameddatad.xpc/Contents/MacOS/csnameddatad
+ 9103  2328   0.0  0.2   01:00 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/videosubscriptionsd
+ 9105  2328   0.0  0.3   01:00 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/coreidvd
+ 9106  2328   0.0  0.2   01:00 /System/Library/Frameworks/StoreKit.framework/Support/storekitd
+ 9108  2328   0.0  0.4   01:00 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/FamilyControls.framework/FamilyControlsAgent
+ 9119  2328   0.0  1.1   00:56 /Users/runner/Library/Developer/CoreSimulator/Devices/CA4DF79C-1A39-4AF7-9D83-2062297726A2/data/Containers/Bundle/Application/1BC6E9E3-75DE-4149-915F-33BFBAE2A413/WebDriverAgentRunner-Runner.app/WebDriverAgentRunner-Runner
+ 9120     1   0.0  0.2   00:56 /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/PlugIns/CacheDeleteExtension.appex/Contents/MacOS/CacheDeleteExtension -AppleLanguages ("en-US")
+ 9122     1   0.0  0.1   00:56 /System/Applications/Mail.app/Contents/PlugIns/MailCacheDelete.appex/Contents/MacOS/MailCacheDelete -AppleLanguages ("en-US")
+ 9131  2328   0.0  0.2   00:55 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/DVTInstrumentsFoundation.framework/DTServiceHub
+ 9133  3980   0.0  0.0   00:54 /Applications/Xcode_26.3.app/Contents/SharedFrameworks/DVTInstrumentsFoundation.framework/Resources/DTServiceHub
+ 9139     1   0.0  0.0   00:54 /private/var/db/com.apple.xpc.roleaccountd.staging/exec/16777229.2460301.xpc/Contents/MacOS/com.apple.dt.instruments.dtarbiter
+ 9140     1   0.0  0.0   00:54 /usr/libexec/xpcroleaccountd -launchd
+ 9152     1   0.0  0.0   00:53 /private/var/db/com.apple.xpc.roleaccountd.staging/exec/16777229.2460333.xpc/Contents/MacOS/com.apple.dt.instruments.dtsecurity
+ 9182  2328   0.0  0.2   00:52 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AutomationMode.framework/automationmode-writer
+ 9204  2328   0.0  0.3   00:50 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AutomationMode.framework/AutomationModeUI.app/AutomationModeUI
+ 9756  2328   0.0  0.6   00:43 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/splashboardd
+ 9762  2328   0.0  0.5   00:41 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/WebPrivacy.framework/webprivacyd
+ 9763  2328   0.0  0.4   00:41 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/LocalAuthentication.framework/Support/coreauthd
+ 9764  2328   0.0  0.3   00:41 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/MediaAccessibility.framework/XPCServices/com.apple.accessibility.mediaaccessibilityd.xpc/com.apple.accessibility.mediaaccessibilityd
+ 9776  2328   0.0  0.9   00:39 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/TextInput/kbd
+ 9779  2328   0.0  0.9   00:38 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/InputUI.app/InputUI
+ 9979  2328   0.0  0.5   00:31 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Cryptexes/App/usr/libexec/com.apple.Safari.History
+10070  2328   0.0  1.1   00:30 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Applications/MobileCal.app/MobileCal
+10190  2328   0.0  0.5   00:26 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/TrialServer.framework/XPCServices/TrialArchivingService.xpc/TrialArchivingService
+10225     1   0.0  0.2   00:24 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdworker -c MDSImporterWorker -m com.apple.mdworker.shared
+10232     1   0.0  0.2   00:24 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdworker -c MDSImporterWorker -m com.apple.mdworker.shared
+10233     1   0.0  0.2   00:24 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdworker -c MDSImporterWorker -m com.apple.mdworker.shared
+10234     1   0.0  0.2   00:24 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdworker -c MDSImporterWorker -m com.apple.mdworker.shared
+10235     1   0.0  0.2   00:24 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdworker -c MDSImporterWorker -m com.apple.mdworker.shared
+10249  2328   0.0  0.5   00:22 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/SafariSafeBrowsing.framework/com.apple.Safari.SafeBrowsing.Service
+10251  2328   0.0  0.4   00:22 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AppSSO.framework/Support/AppSSODaemon
+10254  2328   0.0  0.3   00:22 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/GSS.framework/Helpers/GSSCred
+10288  2328   0.0  0.5   00:20 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/Synapse.framework/Support/contentlinkingd
+10328     1   1.5  0.3   00:19 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdworker -c MDSImporterWorker -m com.apple.mdworker.shared
+10330     1   1.1  0.2   00:19 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdworker -c MDSImporterWorker -m com.apple.mdworker.shared
+10332     1   1.8  0.3   00:19 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdworker -c MDSImporterWorker -m com.apple.mdworker.shared
+10387  2328   0.0  0.6   00:18 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Cryptexes/App/usr/libexec/AuthenticationServicesAgent
+10712  2328   0.0  0.7   00:13 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/CoreSpotlight.framework/spotlightknowledged -u
+11226     1   0.0  0.1   00:04 /System/Library/PrivateFrameworks/BusinessChatService.framework/businessservicesd
+11227     1   0.0  0.1   00:03 /System/Library/PrivateFrameworks/MessagesBlastDoorSupport.framework/Versions/A/XPCServices/MessagesBlastDoorService.xpc/Contents/MacOS/MessagesBlastDoorService
+11230     1   1.1  0.2   00:03 (MediaMLExtension)
+11233     1   1.2  0.3   00:02 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdworker -c MDSImporterWorker -m com.apple.mdworker.shared
+11259  1328   0.0  0.0   00:00 ps -axo pid,ppid,%cpu,%mem,etime,command
+   99     1   0.0  0.0   07:11 /usr/libexec/remoted

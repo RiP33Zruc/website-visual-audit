@@ -1,0 +1,27 @@
+{"stage":"command","bin":"xcrun","args":["simctl","list","--json"],"at":"2026-12-11T09:55:33.249Z"}
+{"stage":"command","bin":"xcodebuild","args":["-version"],"at":"2026-12-11T09:56:13.421Z"}
+{"stage":"command","bin":"sw_vers","args":[],"at":"2026-12-11T09:56:13.924Z"}
+{"stage":"command","bin":"uname","args":["-m"],"at":"2026-12-11T09:56:13.936Z"}
+{"stage":"command","bin":"xcrun","args":["simctl","create","Audit-iPad-48758637818","com.apple.CoreSimulator.SimDeviceType.iPad-Pro-11-inch-M4-8GB","com.apple.CoreSimulator.SimRuntime.iOS-26-2"],"at":"2026-12-11T09:56:13.940Z"}
+{"stage":"webdriver-command","method":"GET","route":"/status","elapsedMs":26,"at":"2026-12-11T09:56:14.634Z"}
+{"stage":"webdriver-command","method":"GET","route":"/status","elapsedMs":2,"at":"2026-12-11T09:56:15.136Z"}
+{"stage":"webdriver-command","method":"GET","route":"/status","elapsedMs":1,"at":"2026-12-11T09:56:15.637Z"}
+{"stage":"webdriver-command","method":"GET","route":"/status","elapsedMs":1,"at":"2026-12-11T09:56:16.139Z"}
+{"stage":"webdriver-command","method":"GET","route":"/status","elapsedMs":14,"at":"2026-12-11T09:56:16.653Z"}
+{"stage":"session-create-start","at":"2026-12-11T09:56:16.653Z"}
+{"stage":"webdriver-command","method":"POST","route":"/session","elapsedMs":303306,"at":"2026-12-11T10:01:19.959Z"}
+{"stage":"session-created","at":"2026-12-11T10:01:19.967Z"}
+{"stage":"webdriver-command","method":"POST","route":"/session/9d253d71-bc9d-4df9-aed4-db46c186648d/timeouts","elapsedMs":111,"at":"2026-12-11T10:01:20.078Z"}
+{"stage":"webdriver-command","method":"POST","route":"/session/9d253d71-bc9d-4df9-aed4-db46c186648d/url","elapsedMs":939,"at":"2026-12-11T10:01:21.017Z"}
+{"stage":"webdriver-command","method":"POST","route":"/session/9d253d71-bc9d-4df9-aed4-db46c186648d/elements","elapsedMs":109,"at":"2026-12-11T10:01:21.126Z"}
+{"stage":"webdriver-command","method":"POST","route":"/session/9d253d71-bc9d-4df9-aed4-db46c186648d/elements","elapsedMs":10,"at":"2026-12-11T10:01:21.136Z"}
+{"stage":"webdriver-command","method":"POST","route":"/session/9d253d71-bc9d-4df9-aed4-db46c186648d/execute/sync","elapsedMs":25,"at":"2026-12-11T10:01:21.161Z"}
+{"stage":"webdriver-command","method":"POST","route":"/session/9d253d71-bc9d-4df9-aed4-db46c186648d/execute/sync","elapsedMs":133,"at":"2026-12-11T10:01:21.294Z"}
+{"stage":"webdriver-command","method":"POST","route":"/session/9d253d71-bc9d-4df9-aed4-db46c186648d/execute/sync","elapsedMs":31,"at":"2026-12-11T10:01:21.325Z"}
+{"stage":"webdriver-command","method":"POST","route":"/session/9d253d71-bc9d-4df9-aed4-db46c186648d/element/:wdc:1796983281118/click","elapsedMs":1145,"at":"2026-12-11T10:01:22.972Z"}
+{"stage":"webdriver-command","method":"POST","route":"/session/9d253d71-bc9d-4df9-aed4-db46c186648d/execute/sync","elapsedMs":11,"at":"2026-12-11T10:01:22.984Z"}
+{"stage":"webdriver-command","method":"GET","route":"/session/9d253d71-bc9d-4df9-aed4-db46c186648d/screenshot","elapsedMs":502,"at":"2026-12-11T10:01:23.487Z"}
+{"stage":"failure","error":"Native web tap smoke failed","at":"2026-12-11T10:01:23.498Z"}
+{"stage":"webdriver-command","method":"DELETE","route":"/session/9d253d71-bc9d-4df9-aed4-db46c186648d","elapsedMs":2444,"at":"2026-12-11T10:01:25.945Z"}
+{"stage":"command","bin":"xcrun","args":["simctl","list","devices","--json"],"at":"2026-12-11T10:01:25.953Z"}
+{"stage":"command","bin":"ps","args":["-axo","pid,ppid,%cpu,%mem,etime,command"],"at":"2026-12-11T10:01:36.442Z"}

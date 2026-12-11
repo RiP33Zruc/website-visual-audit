@@ -1,0 +1,4 @@
+{
+  "error": "Native web tap smoke failed",
+  "stack": "Error: Native web tap smoke failed\n    at main (/Users/runner/work/website-visual-audit/website-visual-audit/scripts/ipados-appium.cjs:36:471)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)"
+}
