@@ -1,0 +1,125 @@
+{
+  "url": "http://127.0.0.1:8765/dialog",
+  "title": "Neutral dialog",
+  "viewport": {
+    "width": 1210,
+    "height": 748,
+    "dpr": 2
+  },
+  "scrollY": 0,
+  "fonts": "loaded",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.2 Safari/605.1.15",
+  "nodes": [
+    {
+      "selector": "dialog",
+      "tag": "DIALOG",
+      "id": "",
+      "classes": "",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "style": {
+        "display": "none",
+        "visibility": "visible",
+        "opacity": "1",
+        "position": "absolute",
+        "zIndex": "auto",
+        "width": "fit-content",
+        "height": "fit-content",
+        "minWidth": "0px",
+        "minHeight": "0px",
+        "maxWidth": "none",
+        "maxHeight": "none",
+        "aspectRatio": "auto",
+        "transform": "none",
+        "overflow": "visible"
+      },
+      "src": null,
+      "ancestors": [
+        {
+          "tag": "BODY",
+          "id": "",
+          "classes": "",
+          "rect": {
+            "x": 60,
+            "y": 60,
+            "width": 1090,
+            "height": 181.15625
+          },
+          "style": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "position": "static",
+            "zIndex": "auto",
+            "width": "1090px",
+            "height": "181.15625px",
+            "minWidth": "0px",
+            "minHeight": "0px",
+            "maxWidth": "none",
+            "maxHeight": "none",
+            "aspectRatio": "auto",
+            "transform": "none",
+            "overflow": "visible"
+          },
+          "src": null
+        },
+        {
+          "tag": "HTML",
+          "id": "",
+          "classes": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1210,
+            "height": 301.15625
+          },
+          "style": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "position": "static",
+            "zIndex": "auto",
+            "width": "1210px",
+            "height": "301.15625px",
+            "minWidth": "0px",
+            "minHeight": "0px",
+            "maxWidth": "none",
+            "maxHeight": "none",
+            "aspectRatio": "auto",
+            "transform": "none",
+            "overflow": "visible"
+          },
+          "src": null
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "testKind": "Safari-iPadOS-Simulator-Appium-XCUITest",
+  "physicalDevice": false,
+  "checkedAt": "2026-12-11T12:20:18.498Z",
+  "screenshot": "captures/dialog/ipados-26_2-landscape/closed.png",
+  "screenshotSha256": "64eba1e96e321d765bc727d6338ec8d57bc28626c439803c8087ea9ce2293ebc",
+  "page": "dialog",
+  "profile": {
+    "id": "ipados-26_2-landscape",
+    "engine": "safari",
+    "width": 1210,
+    "height": 748,
+    "dpr": 2
+  },
+  "orientation": "LANDSCAPE",
+  "state": "closed",
+  "checks": [
+    {
+      "selector": "dialog",
+      "expected": false,
+      "actual": false
+    }
+  ],
+  "visualReview": "pending"
+}

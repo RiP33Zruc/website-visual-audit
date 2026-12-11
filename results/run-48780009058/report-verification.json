@@ -1,0 +1,14 @@
+{
+  "missing": [],
+  "viewports": [
+    {
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "overflow": false
+    }
+  ],
+  "passed": true
+}

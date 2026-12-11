@@ -1,0 +1,56 @@
+{
+  "version": "0.3.0",
+  "nativeRun": "https://github.com/RiP33Zruc/website-visual-audit/actions/runs/48780009058",
+  "nativeSourceCommit": "000195a",
+  "nativeMethodHash": "bb7da4da5f6ec81d065a9964c03a741052e4c026d8967740e34360af98923811",
+  "finalMethodHash": "55f844c664e69b0908bc456d56d10ad78b4614a6c32d3ae47030a1c65317551e",
+  "postNativeChange": "Only Safari version metadata fallback when capabilities omit browserVersion; exact helper tested against recorded UA and capabilities. Native interaction code unchanged.",
+  "nativeCoverage": {
+    "planned": 18,
+    "captured": 18,
+    "failed": 0,
+    "pending": 0,
+    "nativeTaps": 13,
+    "fixturePages": 2,
+    "orientations": [
+      "PORTRAIT",
+      "LANDSCAPE"
+    ],
+    "screenshotHashesVerified": 18,
+    "nonFixturePagesVisited": 0
+  },
+  "environment": {
+    "xcode": "Xcode 26.3\nBuild version 17C529\n",
+    "os": "ProductName:\t\tmacOS\nProductVersion:\t\t15.8.3\nBuildVersion:\t\t24H241\n",
+    "arch": "arm64\n",
+    "developerDir": "/Applications/Xcode_26.3.app/Contents/Developer",
+    "appium": "4.1.0",
+    "xcuitest": "13.9.3",
+    "imageVersion": "20261207.0585.1",
+    "device": "iPad Pro 11-inch (M4)",
+    "platformVersion": "26.2",
+    "safariVersion": "26.2",
+    "versionEvidence": "Recorded smoke UA after verified native input; original manifest unknown preserved"
+  },
+  "localChecks": {
+    "existingAcceptance": "passed Chromium/Firefox/WebKit; capture, guards, reports, regression and portability",
+    "ipados": "passed contract, bounds, filtering, failure stop, coverage, DOM helpers, native-image regions/boards/report, version fallback; Chromium/WebKit",
+    "reportViewports": [
+      390,
+      1440
+    ],
+    "skill": "quick_validate passed"
+  },
+  "directReview": {
+    "method": "Native settled detail images and state contact sheets; explicit per-page/orientation checklist and SHA256",
+    "journal": "../results/run-48780009058/checklist.jsonl",
+    "scope": "Visible open/close/reopen and expand/collapse/re-expand lifecycle only"
+  },
+  "limits": [
+    "Only pinned iPadOS26.2/iPad Pro11-inch(M4) environment qualified",
+    "Simulator, not physical hardware",
+    "No claim about arbitrary controls, client websites, playback, audio or fullscreen",
+    "Native Safari has no network-wide write-method guard; each project action requires vetting"
+  ],
+  "productionChanges": false
+}

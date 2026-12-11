@@ -58,7 +58,7 @@ Pouze veřejný repozitář a standardní runner; nikdy soukromý caller workflo
 
 Pro nového klienta je nutný souhlas se zveřejněním sanitizovaného manifestu, cílových URL/logů a screenshotů/metrik. Výchozí publish=never a remoteSafari.enabled=false. Nepublikujte klientský config nebo designové podklady automaticky. Pokud souhlas není, veřejné CI nespouštějte; lokální Playwright dál funguje, případně lze použít vlastní Mac.
 
-Schválený veřejný JSON vložte samostatně do public-projects/<key>.json. Nastavte output.publish=approved-public, remoteSafari.enabled=true a publicationConsent=true; bez přihlašovacích údajů/soukromých souborů. Pak přímo v RiP33Zruc/website-visual-audit: Actions → Safari audit → Run workflow → manifest, batch/focused, standardní runner, publish_consent=true. Pro neutrální infrastrukturu existuje templates/public-smoke.json. Focused používá scope.targeted selektory. Žádné iOS Simulator sliby: experiment je neověřený a v běžném workflow vypnutý.
+Schválený veřejný JSON vložte samostatně do public-projects/<key>.json. Nastavte output.publish=approved-public, remoteSafari.enabled=true a publicationConsent=true; bez přihlašovacích údajů/soukromých souborů. Pak přímo v RiP33Zruc/website-visual-audit: Actions → Safari audit → Run workflow → manifest, batch/focused, standardní runner, publish_consent=true. Pro neutrální infrastrukturu existuje templates/public-smoke.json. Focused používá scope.targeted selektory. Pro ověřené interakce v iPadOS použijte režim ipados-appium podle samostatného návodu; historické experimenty nejsou důkazem pokrytí.
 
 Výsledky po skončení najdete v results/run-<id>. Při čistém checkoutu je stáhněte git pull --ff-only. Potom nad tímto runem spusťte stejné lokální visual-regions, render-review-boards a report příkazy. Není potřeba znovu pořizovat snímky. Neuploadujte nový lokální report/review žurnál bez souhlasu s publikací.
 
@@ -86,3 +86,7 @@ Offline analýzu již hotového sběru lze omezit přes visual-regions.cjs --pag
 ## Dlouhé dokumenty a hranice snímání
 
 Full-page overview se pořizuje jen do výšky 30 000 CSS px. Delší dokument má v základním běhu pouze viewportový snímek; nelze z něj tvrdit úplné vizuální pokrytí všech sekcí. Codex musí podle uložených units/geometrie pořídit cílené nové probe/visual-supplement běhy pro zbývající sekce a jejich důkazy připojit k reportu. Výchozí progresivní lazy-load scroll má rovněž rozpočtový limit; readiness.maxScrollHeight lze po vyhodnocení rozsahu zvýšit. Tato verze není neomezený crawler ani automatická certifikace všech částí dlouhého dokumentu.
+
+## Interakce v iPadOS Safari
+
+Režim `ipados-appium` ověřuje deklarativní interakce nativními tapy v iPadOS simulátoru. [Konfigurace, příklady, limity a CI postup](ipados-interactions.cs.md). Globální skill obsahuje odpovídající reference; produkční web se nemění.

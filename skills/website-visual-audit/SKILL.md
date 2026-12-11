@@ -1,6 +1,6 @@
 ---
 name: website-visual-audit
-description: Perform read-only responsive, cross-browser and multimodal visual website audits, design-consistency reviews and evidence-based regression checks. Use for auditing an existing website; does not itself authorize website fixes or publication of client data.
+description: Perform read-only responsive, cross-browser and multimodal visual website audits, design-consistency reviews and evidence-based regression checks. Use for auditing an existing website or verifying scoped user interactions in Safari/iPadOS; does not itself authorize website fixes or publication of client data.
 ---
 
 # Website visual audit
@@ -18,6 +18,10 @@ Find the project's `.website-audit/project.json`, then an existing run manifest,
 Read [methodology.md](references/methodology.md) when planning or resuming an audit. Inventory templates and unique components; propose representative pages and explain unique additions rather than testing an entire sitemap in every profile by default. Ask for missing design requirements, intended effects, support limits and exclusions when they materially change evaluation. A client's reference is not automatically an approved design baseline. Editorial exclusions are project-specific, not a universal rule.
 
 Use the project's approved matrix. Separate viewport, DPR/touch emulation, browser engine builds, actual Safari and physical hardware. WordPress/Bricks is optional: read [bricks.md](references/bricks.md) only for that specialization. No CMS is needed for normal DOM collection.
+
+## Scoped interactions
+
+For a dialog, menu or other specific interaction, keep only the requested pages and states; use this focused path instead of the full audit collection/checklist below. Read [interactions.md](references/interactions.md) before iPadOS Simulator/Appium testing; it supports reusable declarative, vetted non-mutating scenarios. Use the template and validator rather than project-specific scripts. Record actual system/version, native input proof, technical checks and direct screenshot review separately.
 
 ## Collect, inspect and record
 
