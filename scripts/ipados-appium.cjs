@@ -38,14 +38,22 @@ async function click(selector){
  }finally{await wd('POST','/context',{name:context});}
 }
 async function activateNativeUrl(url){
- // Use the supported OS URL-opening API; Safari 26 exposes duplicate dynamic address fields.
- await js('mobile: deepLink',[{url,bundleId:'com.apple.mobilesafari'}]);await sleep(1800);
- const contexts=await wd('GET','/contexts');const web=contexts.filter(c=>c.startsWith('WEBVIEW_'));
- for(const c of web.reverse()){
-  await wd('POST','/context',{name:c});const handles=await wd('GET','/window/handles');
-  for(const handle of handles.reverse()){await wd('POST','/window',{handle});const actual=await wd('GET','/url');if(actual===url||actual.replace(/\/$/,'')===url.replace(/\/$/,'')){event({stage:'native-deeplink-navigation',url,context:c,handle});return;}}
+ const prior=await wd('GET','/context');
+ try{
+  await wd('POST','/context',{name:'NATIVE_APP'});await wd('POST','/appium/settings',{settings:{defaultActiveApplication:'com.apple.mobilesafari'}});
+  const collect=async()=>{const fields=await wd('POST','/elements',{using:'-ios predicate string',value:'type == "XCUIElementTypeTextField" OR type == "XCUIElementTypeSearchField"'}),out=[];for(const e of fields){const rect=await wd('GET','/element/'+id(e)+'/rect');if(rect.y>=150||rect.width<=150)continue;const visible=await wd('GET','/element/'+id(e)+'/displayed');if(!visible)continue;out.push({e,rect,name:await wd('GET','/element/'+id(e)+'/attribute/name'),label:await wd('GET','/element/'+id(e)+'/attribute/label')});}return out;};
+  let fields=await collect();write('native-address-candidates.json',fields);let active=fields.filter(c=>c.name?.includes('isActive=true'));
+  if(!active.length){const positions=new Set(fields.map(c=>JSON.stringify(c.rect)));if(positions.size!==1)throw Error('Ambiguous native Safari chrome address position');await wd('POST','/element/'+id(fields[0].e)+'/click',{});fields=await collect();active=fields.filter(c=>c.name?.includes('isActive=true'));}
+  if(active.length!==1){fs.writeFileSync(path.join(root,'native-navigation-failed.xml'),await wd('GET','/source'));throw Error('Exactly one active Safari address editor required; found '+active.length);}
+  const field=active[0].e;await wd('POST','/element/'+id(field)+'/clear',{});await wd('POST','/element/'+id(field)+'/value',{text:url+'\n',value:[url+'\n']});await sleep(2000);await screenshot('native-navigation-after');event({stage:'native-address-navigation',url,field:active[0].name,rect:active[0].rect});
+ }finally{await wd('POST','/context',{name:prior});}
+ // Reattach to the page opened by Safari's real UI, rather than a stale inspector page.
+ for(let attempt=0;attempt<8;attempt++){
+  const contexts=(await wd('GET','/contexts')).filter(c=>c.startsWith('WEBVIEW_'));
+  for(const c of contexts.reverse()){try{await wd('POST','/context',{name:c});const handles=await wd('GET','/window/handles');for(const handle of handles.reverse()){await wd('POST','/window',{handle});const actual=await wd('GET','/url');if(actual===url||actual.replace(/\/$/,'')===url.replace(/\/$/,'')){event({stage:'native-page-attached',url,context:c,handle});return;}}}catch(e){event({stage:'context-readiness',error:e.message});}}
+  await sleep(500);
  }
- throw Error('No Safari web context matching native deep link '+url);
+ throw Error('No Safari context matching native navigation '+url);
 }
 async function screenshot(name){fs.writeFileSync(path.join(root,name+'.png'),await wd('GET','/screenshot'), 'base64');}
 async function capture(name,selectors){const m=await js('return ('+inspect.toString()+')(arguments[0])',[selectors]);m.errors=await js('return window.__auditErrors||[]');m.cookieBanner=await js('const e=document.querySelector("#cookiescript_injected");return e?{display:getComputedStyle(e).display,text:e.innerText.slice(0,800)}:null');m.testKind='Safari-iPadOS-Simulator-Appium-XCUITest';m.physicalDevice=false;m.checkedAt=new Date().toISOString();await screenshot(name);m.screenshot=name+'.png';m.screenshotSha256=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,m.screenshot))).digest('hex');write(name+'.json',m);event({stage:'capture',name,viewport:m.viewport});return m;}
@@ -69,7 +77,7 @@ async function main(){
  const log=fs.openSync(path.join(root,'appium.txt'),'a');appium=cp.spawn(process.env.APPIUM_BIN||'appium',['--address','127.0.0.1','--port','4723','--log-timestamp','--log-no-colors'],{stdio:['ignore',log,log],env:process.env});
  appium.on('error',e=>event({stage:'appium-spawn-error',error:e.message}));
  for(let i=0;i<60;i++){try{await request('GET','/status',undefined,1000);break;}catch{if(i===59)throw Error('Appium server not ready');await sleep(500);}}
- const caps={platformName:'iOS',browserName:'Safari','appium:automationName':'XCUITest','appium:deviceName':type.name,'appium:platformVersion':runtime.version,'appium:udid':udid,'appium:isHeadless':true,'appium:simulatorStartupTimeout':240000,'appium:usePrebuiltWDA':true,'appium:derivedDataPath':derived,'appium:wdaStartupRetries':1,'appium:wdaLaunchTimeout':240000,'appium:wdaConnectionTimeout':60000,'appium:newCommandTimeout':120,'appium:showXcodeLog':true,'appium:nativeWebTap':false,'appium:initialDeeplinkUrl':'http://127.0.0.1:8765/','appium:safariInitialUrl':'','appium:webviewConnectTimeout':60000};write('requested-capabilities.json',caps);
+ const caps={platformName:'iOS',browserName:'Safari','appium:automationName':'XCUITest','appium:deviceName':type.name,'appium:platformVersion':runtime.version,'appium:udid':udid,'appium:isHeadless':true,'appium:simulatorStartupTimeout':240000,'appium:usePrebuiltWDA':true,'appium:derivedDataPath':derived,'appium:wdaStartupRetries':1,'appium:wdaLaunchTimeout':240000,'appium:wdaConnectionTimeout':60000,'appium:newCommandTimeout':120,'appium:showXcodeLog':true,'appium:nativeWebTap':false,'appium:safariInitialUrl':'http://127.0.0.1:8765/','appium:webviewConnectTimeout':60000};write('requested-capabilities.json',caps);
  event({stage:'session-create-start'});const created=await request('POST','/session',{capabilities:{alwaysMatch:caps,firstMatch:[{}]}},720000);session=created.sessionId;if(!session)throw Error('No Appium session id');write('capabilities.json',created.capabilities);manifest.stages.infrastructure='session-created';write('manifest.json',manifest);event({stage:'session-created'});
  await wd('POST','/timeouts',{pageLoad:60000,script:15000,implicit:0});await wd('POST','/url',{url:'http://127.0.0.1:8765/'},90000);await ready('#open');await screenshot('web-smoke-before');write('web-smoke-contexts.json',{contexts:await wd('GET','/contexts'),context:await wd('GET','/context'),windows:await wd('GET','/window/handles')});await activateNativeUrl('http://127.0.0.1:8765/');await ready('#open');await click('#open');const smoke=await js('return {title:document.title,url:location.href,visible:!document.querySelector("#modal").hidden,ua:navigator.userAgent,viewport:{width:innerWidth,height:innerHeight,dpr:devicePixelRatio}}');write('web-smoke.json',smoke);await screenshot('web-smoke');if(!smoke.visible)throw Error('Native accessibility tap smoke failed');manifest.stages.webSmoke='passed';write('manifest.json',manifest);event({stage:'web-smoke-passed'});
  const results=[];
