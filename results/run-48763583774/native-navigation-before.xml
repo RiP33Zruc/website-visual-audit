@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AppiumAUT>
+  <XCUIElementTypeApplication type="XCUIElementTypeApplication" name="Safari" label="Safari" enabled="true" visible="true" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits="" processId="7920" bundleId="com.apple.mobilesafari">
+    <XCUIElementTypeWindow type="XCUIElementTypeWindow" enabled="true" visible="true" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits="">
+      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits="">
+        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits="">
+          <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits="">
+            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits="">
+              <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits="">
+                <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits="">
+                  <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits="">
+                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits="">
+                      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits="">
+                        <XCUIElementTypeOther type="XCUIElementTypeOther" name="SafariWindow?View=Regular&amp;BarsKeptMinimized=false&amp;UUID=DB77D8DF-53DC-42C9-AA97-C345C6091C23&amp;UsingLoweredBar=false&amp;IsSecure=false&amp;IsTabBarAvailable=true" enabled="true" visible="true" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits="">
+                          <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits="">
+                            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits="">
+                              <XCUIElementTypeOther type="XCUIElementTypeOther" name="Toolbar" enabled="true" visible="true" accessible="false" x="0" y="32" width="834" height="54" index="0" traits="">
+                                <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="834" height="86" index="0" traits=""/>
+                                <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="32" width="834" height="54" index="1" traits="">
+                                  <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="32" width="834" height="54" index="0" traits="">
+                                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="32" width="834" height="54" index="0" traits="">
+                                      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="32" width="834" height="54" index="0" traits="">
+                                        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="32" width="834" height="54" index="0" traits="">
+                                          <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="32" width="834" height="54" index="0" traits="">
+                                            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="32" width="834" height="64" index="0" traits=""/>
+                                          </XCUIElementTypeOther>
+                                        </XCUIElementTypeOther>
+                                        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="32" width="834" height="54" index="1" traits="">
+                                          <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="32" width="834" height="64" index="0" traits=""/>
+                                        </XCUIElementTypeOther>
+                                      </XCUIElementTypeOther>
+                                    </XCUIElementTypeOther>
+                                  </XCUIElementTypeOther>
+                                  <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="10" y="32" width="100" height="44" index="1" traits="">
+                                    <XCUIElementTypeButton type="XCUIElementTypeButton" name="SidebarButton" label="Show Sidebar" enabled="true" visible="true" accessible="true" x="10" y="32" width="44" height="44" index="0" traits="Button">
+                                      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="10" y="32" width="44" height="44" index="0" traits="">
+                                        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="10" y="32" width="44" height="44" index="0" traits="">
+                                          <XCUIElementTypeImage type="XCUIElementTypeImage" name="sidebar.leading" label="Toggle sidebar" enabled="true" visible="true" accessible="false" x="10" y="30" width="44" height="48" index="0" traits="Image"/>
+                                        </XCUIElementTypeOther>
+                                      </XCUIElementTypeOther>
+                                      <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" enabled="true" visible="false" accessible="false" x="10" y="32" width="0" height="0" index="1" traits="StaticText"/>
+                                    </XCUIElementTypeButton>
+                                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="66" y="32" width="44" height="44" index="1" traits="">
+                                      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="66" y="32" width="44" height="44" index="0" traits="">
+                                        <XCUIElementTypeButton type="XCUIElementTypeButton" name="BackButton" label="Back" enabled="false" visible="true" accessible="true" x="66" y="32" width="44" height="44" index="0" traits="NotEnabled, Button">
+                                          <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="66" y="32" width="44" height="44" index="0" traits="">
+                                            <XCUIElementTypeImage type="XCUIElementTypeImage" name="chevron.backward" label="Back" enabled="true" visible="true" accessible="false" x="66" y="30" width="44" height="48" index="0" traits="Image"/>
+                                          </XCUIElementTypeOther>
+                                          <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" enabled="true" visible="false" accessible="false" x="66" y="32" width="0" height="0" index="1" traits="StaticText"/>
+                                        </XCUIElementTypeButton>
+                                      </XCUIElementTypeOther>
+                                    </XCUIElementTypeOther>
+                                  </XCUIElementTypeOther>
+                                  <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="122" y="32" width="558" height="44" index="2" traits="">
+                                    <XCUIElementTypeScrollView type="XCUIElementTypeScrollView" enabled="true" visible="true" accessible="false" x="122" y="32" width="558" height="44" index="0" traits="">
+                                      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="122" y="32" width="558" height="44" index="0" traits=""/>
+                                      <XCUIElementTypeTextField type="XCUIElementTypeTextField" value="Search or enter website" name="SearchFieldItemView?isActive=true&amp;UUID=88246DCB-3FDA-40FD-92B3-F90DB6B6B58B&amp;isPinned=false&amp;isDistractionControlOverlayUp=false" label="Address" enabled="true" visible="true" accessible="true" x="237" y="32" width="360" height="44" index="1" placeholderValue="Search or enter website" traits="">
+                                        <XCUIElementTypeImage type="XCUIElementTypeImage" enabled="true" visible="false" accessible="false" x="417" y="54" width="0" height="0" index="0" traits="Image"/>
+                                        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="237" y="32" width="360" height="44" index="1" traits="">
+                                          <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="237" y="32" width="360" height="44" index="0" traits="">
+                                            <XCUIElementTypeTextField type="XCUIElementTypeTextField" value="‎127.0.0.1" name="TabBarItemTitleContainer" label="Address" enabled="true" visible="true" accessible="true" x="237" y="32" width="360" height="44" index="0" traits=""/>
+                                            <XCUIElementTypeOther type="XCUIElementTypeOther" name="SearchFieldIcon" enabled="true" visible="true" accessible="false" x="237" y="32" width="44" height="44" index="1" traits="">
+                                              <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="246" y="41" width="26" height="26" index="0" traits="">
+                                                <XCUIElementTypeImage type="XCUIElementTypeImage" name="magnifyingglass" label="Search" enabled="true" visible="true" accessible="false" x="247" y="42" width="24" height="24" index="0" traits="Image"/>
+                                              </XCUIElementTypeOther>
+                                            </XCUIElementTypeOther>
+                                            <XCUIElementTypeButton type="XCUIElementTypeButton" name="VoiceSearchButton" label="Voice Search" enabled="true" visible="true" accessible="true" x="558" y="32" width="30" height="44" index="2" traits="Button"/>
+                                          </XCUIElementTypeOther>
+                                        </XCUIElementTypeOther>
+                                        <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" enabled="true" visible="false" accessible="false" x="237" y="32" width="0" height="0" index="2" traits="StaticText"/>
+                                      </XCUIElementTypeTextField>
+                                    </XCUIElementTypeScrollView>
+                                  </XCUIElementTypeOther>
+                                  <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="692" y="32" width="132" height="44" index="3" traits="">
+                                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="692" y="32" width="132" height="44" index="0" traits="">
+                                      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="692" y="32" width="132" height="44" index="0" traits="">
+                                        <XCUIElementTypeButton type="XCUIElementTypeButton" name="ShareButton" label="Share" enabled="true" visible="true" accessible="true" x="692" y="32" width="44" height="44" index="0" traits="Button">
+                                          <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="692" y="32" width="44" height="44" index="0" traits="">
+                                            <XCUIElementTypeImage type="XCUIElementTypeImage" name="square.and.arrow.up" label="Share" enabled="true" visible="true" accessible="false" x="692" y="25" width="44" height="54" index="0" traits="Image"/>
+                                          </XCUIElementTypeOther>
+                                          <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" enabled="true" visible="false" accessible="false" x="692" y="32" width="0" height="0" index="1" traits="StaticText"/>
+                                        </XCUIElementTypeButton>
+                                        <XCUIElementTypeButton type="XCUIElementTypeButton" name="NewTabButton" label="New tab" enabled="true" visible="true" accessible="true" x="736" y="32" width="44" height="44" index="1" traits="Button">
+                                          <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="736" y="32" width="44" height="44" index="0" traits="">
+                                            <XCUIElementTypeImage type="XCUIElementTypeImage" name="plus" label="add" enabled="true" visible="true" accessible="false" x="736" y="31" width="44" height="46" index="0" traits="Image"/>
+                                          </XCUIElementTypeOther>
+                                          <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" enabled="true" visible="false" accessible="false" x="736" y="32" width="0" height="0" index="1" traits="StaticText"/>
+                                        </XCUIElementTypeButton>
+                                        <XCUIElementTypeButton type="XCUIElementTypeButton" name="TabOverviewButton" label="Tabs" enabled="true" visible="true" accessible="true" x="780" y="32" width="44" height="44" index="2" traits="Button">
+                                          <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="780" y="32" width="44" height="44" index="0" traits="">
+                                            <XCUIElementTypeImage type="XCUIElementTypeImage" name="square.on.square" label="Tabs" enabled="true" visible="true" accessible="false" x="780" y="28" width="44" height="52" index="0" traits="Image"/>
+                                          </XCUIElementTypeOther>
+                                          <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" enabled="true" visible="false" accessible="false" x="780" y="32" width="0" height="0" index="1" traits="StaticText"/>
+                                        </XCUIElementTypeButton>
+                                      </XCUIElementTypeOther>
+                                    </XCUIElementTypeOther>
+                                  </XCUIElementTypeOther>
+                                </XCUIElementTypeOther>
+                              </XCUIElementTypeOther>
+                              <XCUIElementTypeScrollView type="XCUIElementTypeScrollView" enabled="true" visible="false" accessible="false" x="0" y="0" width="834" height="1210" index="1" traits="">
+                                <XCUIElementTypeOther type="XCUIElementTypeOther" name="TabDocument?IsLoadedUsingDesktopUserAgent=true&amp;InReaderMode=false&amp;UUID=88246DCB-3FDA-40FD-92B3-F90DB6B6B58B&amp;IsPrivate=false&amp;IsPageLoaded=true&amp;WebViewProcessID=7928" enabled="true" visible="false" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits="">
+                                  <XCUIElementTypeWebView type="XCUIElementTypeWebView" name="WebView" enabled="true" visible="false" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits="">
+                                    <XCUIElementTypeWebView type="XCUIElementTypeWebView" enabled="true" visible="false" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits="">
+                                      <XCUIElementTypeWebView type="XCUIElementTypeWebView" enabled="true" visible="false" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits="">
+                                        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits="">
+                                          <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits="">
+                                            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="86" width="834" height="1210" index="0" traits="">
+                                              <XCUIElementTypeOther type="XCUIElementTypeOther" name="iPad Safari automation smoke" label="iPad Safari automation smoke" enabled="true" visible="true" accessible="false" x="0" y="86" width="834" height="1124" index="0" traits="">
+                                                <XCUIElementTypeButton type="XCUIElementTypeButton" name="Open test dialog" label="Open test dialog" enabled="true" visible="true" accessible="true" x="88" y="174" width="256" height="51" index="0" traits="Button"/>
+                                              </XCUIElementTypeOther>
+                                            </XCUIElementTypeOther>
+                                          </XCUIElementTypeOther>
+                                        </XCUIElementTypeOther>
+                                      </XCUIElementTypeWebView>
+                                      <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Vertical scroll bar, 1 page" label="Vertical scroll bar, 1 page" enabled="true" visible="false" accessible="false" x="801" y="86" width="30" height="784" index="1" traits="Adjustable">
+                                        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="828" y="860" width="3" height="7" index="0" traits=""/>
+                                      </XCUIElementTypeOther>
+                                      <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Horizontal scroll bar, 1 page" label="Horizontal scroll bar, 1 page" enabled="true" visible="false" accessible="false" x="32" y="837" width="770" height="30" index="2" traits="Adjustable">
+                                        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="801" y="864" width="7" height="3" index="0" traits=""/>
+                                      </XCUIElementTypeOther>
+                                      <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Vertical scroll bar, 1 page" label="Vertical scroll bar, 1 page" enabled="true" visible="false" accessible="false" x="801" y="86" width="30" height="784" index="3" traits="Adjustable">
+                                        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="828" y="860" width="3" height="7" index="0" traits=""/>
+                                      </XCUIElementTypeOther>
+                                      <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Horizontal scroll bar, 1 page" label="Horizontal scroll bar, 1 page" enabled="true" visible="false" accessible="false" x="32" y="837" width="770" height="30" index="4" traits="Adjustable">
+                                        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="801" y="864" width="7" height="3" index="0" traits=""/>
+                                      </XCUIElementTypeOther>
+                                    </XCUIElementTypeWebView>
+                                  </XCUIElementTypeWebView>
+                                </XCUIElementTypeOther>
+                                <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Horizontal scroll bar, 1 page" label="Horizontal scroll bar, 1 page" enabled="true" visible="false" accessible="false" x="32" y="1177" width="770" height="30" index="1" traits="Adjustable">
+                                  <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="35" y="1204" width="764" height="3" index="0" traits=""/>
+                                </XCUIElementTypeOther>
+                                <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Horizontal scroll bar, 1 page" label="Horizontal scroll bar, 1 page" enabled="true" visible="false" accessible="false" x="32" y="1177" width="770" height="30" index="2" traits="Adjustable">
+                                  <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="35" y="1204" width="764" height="3" index="0" traits=""/>
+                                </XCUIElementTypeOther>
+                              </XCUIElementTypeScrollView>
+                              <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="834" height="1210" index="2" traits="">
+                                <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits="">
+                                  <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits="">
+                                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits="">
+                                      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits="">
+                                        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits="">
+                                          <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits=""/>
+                                          <XCUIElementTypeCollectionView type="XCUIElementTypeCollectionView" name="StartPageCollectionView" enabled="true" visible="false" accessible="false" x="0" y="0" width="834" height="1210" index="1" traits="">
+                                            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits=""/>
+                                            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="834" height="1210" index="1" traits="">
+                                              <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="0" width="834" height="86" index="0" traits="">
+                                                <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="0" width="834" height="86" index="0" traits=""/>
+                                                <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="0" width="834" height="86" index="1" traits="">
+                                                  <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="0" width="834" height="86" index="0" traits=""/>
+                                                </XCUIElementTypeOther>
+                                              </XCUIElementTypeOther>
+                                            </XCUIElementTypeOther>
+                                            <XCUIElementTypeCell type="XCUIElementTypeCell" name="onboardingItemIdentifierContent-CustomizeStartPage" enabled="true" visible="true" accessible="false" x="62" y="120" width="710" height="181" index="2" traits="">
+                                              <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="62" y="120" width="710" height="181" index="0" traits="">
+                                                <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="62" y="120" width="710" height="181" index="0" traits=""/>
+                                              </XCUIElementTypeOther>
+                                              <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="62" y="120" width="710" height="181" index="1" traits="">
+                                                <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="93" y="145" width="300" height="131" index="0" traits="">
+                                                  <XCUIElementTypeImage type="XCUIElementTypeImage" name="SafariOnboardingCustomizeStartPage" enabled="true" visible="true" accessible="false" x="93" y="145" width="300" height="131" index="0" traits="Image"/>
+                                                </XCUIElementTypeOther>
+                                                <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="405" y="140" width="300" height="141" index="1" traits="">
+                                                  <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="Start Page" name="Start Page" label="Start Page" enabled="true" visible="true" accessible="true" x="405" y="140" width="84" height="21" index="0" traits="StaticText"/>
+                                                  <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="Customize your wallpaper and sections that appear when creating new tabs." name="Customize your wallpaper and sections that appear when creating new tabs." label="Customize your wallpaper and sections that appear when creating new tabs." enabled="true" visible="true" accessible="true" x="405" y="184" width="300" height="39" index="1" traits="StaticText"/>
+                                                  <XCUIElementTypeButton type="XCUIElementTypeButton" name="onboardingButton-CustomizeStartPage" label="Customize Start Page" enabled="true" visible="true" accessible="true" x="405" y="246" width="197" height="35" index="2" traits="Button">
+                                                    <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="Customize Start Page" name="Customize Start Page" label="Customize Start Page" enabled="true" visible="true" accessible="false" x="417" y="253" width="173" height="21" index="0" traits="StaticText"/>
+                                                  </XCUIElementTypeButton>
+                                                </XCUIElementTypeOther>
+                                                <XCUIElementTypeButton type="XCUIElementTypeButton" name="close" label="close" enabled="true" visible="true" accessible="true" x="733" y="136" width="23" height="23" index="2" traits="Button"/>
+                                              </XCUIElementTypeOther>
+                                            </XCUIElementTypeCell>
+                                            <XCUIElementTypeOther type="XCUIElementTypeOther" name="privacyReportIdentifierHeader" enabled="true" visible="true" accessible="false" x="62" y="331" width="710" height="37" index="3" traits="Header">
+                                              <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="62" y="331" width="151" height="27" index="0" traits="">
+                                                <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="Privacy Report" name="Privacy Report" label="Privacy Report" enabled="true" visible="true" accessible="true" x="62" y="331" width="151" height="27" index="0" traits="StaticText"/>
+                                              </XCUIElementTypeOther>
+                                            </XCUIElementTypeOther>
+                                            <XCUIElementTypeCell type="XCUIElementTypeCell" name="privacyReportIdentifierContent" enabled="true" visible="true" accessible="false" x="62" y="367" width="710" height="189" index="4" traits="">
+                                              <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="62" y="367" width="710" height="189" index="0" traits="">
+                                                <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="62" y="367" width="710" height="189" index="0" traits=""/>
+                                              </XCUIElementTypeOther>
+                                              <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="62" y="367" width="710" height="189" index="1" traits="">
+                                                <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="82" y="387" width="670" height="149" index="0" traits="">
+                                                  <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="82" y="387" width="670" height="149" index="0" traits="">
+                                                    <XCUIElementTypeImage type="XCUIElementTypeImage" name="shield.lefthalf.fill" label="shield.lefthalf.fill" enabled="true" visible="true" accessible="false" x="82" y="388" width="56" height="55" index="0" traits="Image"/>
+                                                    <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="Safari prevents trackers from profiling you." name="PrivacyReportLabel" label="Safari prevents trackers from profiling you." enabled="true" visible="true" accessible="true" x="82" y="451" width="670" height="21" index="1" traits="StaticText"/>
+                                                    <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="Show More" name="Show More" label="Show More" enabled="true" visible="true" accessible="true" x="82" y="515" width="86" height="21" index="2" traits="StaticText"/>
+                                                  </XCUIElementTypeOther>
+                                                </XCUIElementTypeOther>
+                                              </XCUIElementTypeOther>
+                                            </XCUIElementTypeCell>
+                                            <XCUIElementTypeCell type="XCUIElementTypeCell" name="com.apple.mobilesafari.framework-customization-sectionContent" enabled="true" visible="true" accessible="false" x="62" y="586" width="710" height="51" index="5" traits="">
+                                              <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="62" y="586" width="710" height="51" index="0" traits="">
+                                                <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="381" y="594" width="72" height="35" index="0" traits=""/>
+                                                <XCUIElementTypeButton type="XCUIElementTypeButton" name="customizationsSheetButton" label="Edit" enabled="true" visible="true" accessible="true" x="381" y="594" width="72" height="35" index="1" traits="Button">
+                                                  <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="Edit" name="Edit" label="Edit" enabled="true" visible="true" accessible="false" x="401" y="601" width="32" height="21" index="0" traits="StaticText"/>
+                                                </XCUIElementTypeButton>
+                                              </XCUIElementTypeOther>
+                                            </XCUIElementTypeCell>
+                                            <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Vertical scroll bar, 1 page" label="Vertical scroll bar, 1 page" enabled="true" visible="true" accessible="false" x="801" y="86" width="30" height="764" index="6" traits="Adjustable">
+                                              <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="828" y="628" width="3" height="219" index="0" traits=""/>
+                                            </XCUIElementTypeOther>
+                                            <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Horizontal scroll bar, 1 page" label="Horizontal scroll bar, 1 page" enabled="true" visible="false" accessible="false" x="32" y="1177" width="770" height="30" index="7" traits="Adjustable">
+                                              <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="35" y="1204" width="764" height="3" index="0" traits=""/>
+                                            </XCUIElementTypeOther>
+                                            <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Vertical scroll bar, 1 page" label="Vertical scroll bar, 1 page" enabled="true" visible="true" accessible="false" x="801" y="86" width="30" height="764" index="8" traits="Adjustable">
+                                              <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="828" y="628" width="3" height="219" index="0" traits=""/>
+                                            </XCUIElementTypeOther>
+                                            <XCUIElementTypeOther type="XCUIElementTypeOther" value="0%" name="Horizontal scroll bar, 1 page" label="Horizontal scroll bar, 1 page" enabled="true" visible="false" accessible="false" x="32" y="1177" width="770" height="30" index="9" traits="Adjustable">
+                                              <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="35" y="1204" width="764" height="3" index="0" traits=""/>
+                                            </XCUIElementTypeOther>
+                                          </XCUIElementTypeCollectionView>
+                                        </XCUIElementTypeOther>
+                                      </XCUIElementTypeOther>
+                                    </XCUIElementTypeOther>
+                                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="0" width="834" height="1210" index="1" traits="">
+                                      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits=""/>
+                                    </XCUIElementTypeOther>
+                                  </XCUIElementTypeOther>
+                                </XCUIElementTypeOther>
+                              </XCUIElementTypeOther>
+                            </XCUIElementTypeOther>
+                          </XCUIElementTypeOther>
+                        </XCUIElementTypeOther>
+                      </XCUIElementTypeOther>
+                    </XCUIElementTypeOther>
+                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="0" width="834" height="1210" index="1" traits="">
+                      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits=""/>
+                    </XCUIElementTypeOther>
+                  </XCUIElementTypeOther>
+                </XCUIElementTypeOther>
+              </XCUIElementTypeOther>
+              <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="834" height="1210" index="1" traits="">
+                <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits=""/>
+              </XCUIElementTypeOther>
+            </XCUIElementTypeOther>
+          </XCUIElementTypeOther>
+        </XCUIElementTypeOther>
+      </XCUIElementTypeOther>
+    </XCUIElementTypeWindow>
+    <XCUIElementTypeWindow type="XCUIElementTypeWindow" enabled="true" visible="false" accessible="false" x="0" y="0" width="834" height="1210" index="1" traits="">
+      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits="">
+        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits=""/>
+        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="870" width="834" height="340" index="1" traits="">
+          <XCUIElementTypeOther type="XCUIElementTypeOther" name="inputView" enabled="true" visible="false" accessible="false" x="0" y="870" width="834" height="340" index="0" traits=""/>
+        </XCUIElementTypeOther>
+      </XCUIElementTypeOther>
+    </XCUIElementTypeWindow>
+    <XCUIElementTypeWindow type="XCUIElementTypeWindow" enabled="true" visible="true" accessible="false" x="0" y="0" width="834" height="1210" index="2" traits="">
+      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="834" height="1210" index="0" traits="">
+        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="870" width="834" height="340" index="0" traits="">
+          <XCUIElementTypeOther type="XCUIElementTypeOther" name="SystemInputAssistantView" enabled="true" visible="true" accessible="false" x="0" y="870" width="834" height="55" index="0" traits="">
+            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="870" width="834" height="55" index="0" traits="">
+              <XCUIElementTypeOther type="XCUIElementTypeOther" name="LeftButtonBar" enabled="true" visible="true" accessible="false" x="0" y="870" width="417" height="49" index="0" traits="">
+                <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="28" y="870" width="389" height="49" index="0" traits="">
+                  <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="28" y="871" width="114" height="49" index="0" traits="">
+                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="28" y="871" width="22" height="49" index="0" traits="">
+                      <XCUIElementTypeButton type="XCUIElementTypeButton" name="assistantUndo" label="undo" enabled="false" visible="true" accessible="true" x="28" y="871" width="22" height="49" index="0" traits="NotEnabled, Button"/>
+                    </XCUIElementTypeOther>
+                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="74" y="871" width="22" height="49" index="1" traits="">
+                      <XCUIElementTypeButton type="XCUIElementTypeButton" name="assistantRedo" label="Redo" enabled="false" visible="true" accessible="true" x="74" y="871" width="22" height="49" index="0" traits="NotEnabled, Button"/>
+                    </XCUIElementTypeOther>
+                    <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="120" y="871" width="22" height="49" index="2" traits="">
+                      <XCUIElementTypeButton type="XCUIElementTypeButton" name="assistantPaste:forEvent:" label="Paste" enabled="false" visible="true" accessible="true" x="120" y="871" width="22" height="49" index="0" traits="NotEnabled, Button"/>
+                    </XCUIElementTypeOther>
+                  </XCUIElementTypeOther>
+                </XCUIElementTypeOther>
+              </XCUIElementTypeOther>
+              <XCUIElementTypeOther type="XCUIElementTypeOther" name="RightButtonBar" enabled="true" visible="true" accessible="false" x="417" y="870" width="417" height="49" index="1" traits="">
+                <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="417" y="870" width="389" height="49" index="0" traits=""/>
+              </XCUIElementTypeOther>
+            </XCUIElementTypeOther>
+          </XCUIElementTypeOther>
+          <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="870" width="834" height="340" index="1" traits="">
+            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="870" width="834" height="340" index="0" traits="">
+              <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="870" width="834" height="340" index="0" traits=""/>
+            </XCUIElementTypeOther>
+          </XCUIElementTypeOther>
+          <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="925" width="834" height="282" index="2" traits="">
+            <XCUIElementTypeKeyboard type="XCUIElementTypeKeyboard" enabled="true" visible="true" accessible="false" x="0" y="925" width="834" height="282" index="0" traits="">
+              <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="925" width="834" height="282" index="0" traits="">
+                <XCUIElementTypeOther type="XCUIElementTypeOther" name="UIKeyboardLayoutStar Preview" enabled="true" visible="true" accessible="false" x="0" y="925" width="834" height="282" index="0" traits="">
+                  <XCUIElementTypeButton type="XCUIElementTypeButton" name="tab" label="Tab" enabled="true" visible="true" accessible="true" x="6" y="932" width="83" height="65" index="0" traits="PlaysSound, KeyboardKey, Button"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="q" label="q" enabled="true" visible="true" accessible="true" x="88" y="932" width="67" height="65" index="1" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="w" label="w" enabled="true" visible="true" accessible="true" x="154" y="932" width="67" height="65" index="2" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="e" label="e" enabled="true" visible="true" accessible="true" x="221" y="932" width="66" height="65" index="3" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="r" label="r" enabled="true" visible="true" accessible="true" x="287" y="932" width="66" height="65" index="4" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="t" label="t" enabled="true" visible="true" accessible="true" x="353" y="932" width="66" height="65" index="5" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="y" label="y" enabled="true" visible="true" accessible="true" x="419" y="932" width="66" height="65" index="6" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="u" label="u" enabled="true" visible="true" accessible="true" x="485" y="932" width="66" height="65" index="7" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="i" label="i" enabled="true" visible="true" accessible="true" x="551" y="932" width="66" height="65" index="8" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="o" label="o" enabled="true" visible="true" accessible="true" x="617" y="932" width="67" height="65" index="9" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="p" label="p" enabled="true" visible="true" accessible="true" x="683" y="932" width="67" height="65" index="10" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="delete" label="delete" enabled="true" visible="true" accessible="true" x="749" y="932" width="83" height="65" index="11" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="caps-lock" label="Caps Lock" enabled="true" visible="true" accessible="true" x="6" y="996" width="103" height="65" index="12" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="a" label="a" enabled="true" visible="true" accessible="true" x="108" y="996" width="67" height="65" index="13" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="s" label="s" enabled="true" visible="true" accessible="true" x="174" y="996" width="67" height="65" index="14" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="d" label="d" enabled="true" visible="true" accessible="true" x="240" y="996" width="67" height="65" index="15" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="f" label="f" enabled="true" visible="true" accessible="true" x="306" y="996" width="67" height="65" index="16" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="g" label="g" enabled="true" visible="true" accessible="true" x="372" y="996" width="67" height="65" index="17" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="h" label="h" enabled="true" visible="true" accessible="true" x="439" y="996" width="66" height="65" index="18" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="j" label="j" enabled="true" visible="true" accessible="true" x="505" y="996" width="66" height="65" index="19" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="k" label="k" enabled="true" visible="true" accessible="true" x="571" y="996" width="66" height="65" index="20" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="l" label="l" enabled="true" visible="true" accessible="true" x="637" y="996" width="66" height="65" index="21" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeButton type="XCUIElementTypeButton" name="Go" label="go" enabled="true" visible="true" accessible="true" x="703" y="996" width="129" height="65" index="22" traits="PlaysSound, KeyboardKey, Button"/>
+                  <XCUIElementTypeButton type="XCUIElementTypeButton" name="shift" label="shift" enabled="true" visible="true" accessible="true" x="6" y="1061" width="132" height="65" index="23" traits="PlaysSound, KeyboardKey, Button"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="z" label="z" enabled="true" visible="true" accessible="true" x="138" y="1061" width="66" height="65" index="24" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="x" label="x" enabled="true" visible="true" accessible="true" x="204" y="1061" width="67" height="65" index="25" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="c" label="c" enabled="true" visible="true" accessible="true" x="270" y="1061" width="67" height="65" index="26" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="v" label="v" enabled="true" visible="true" accessible="true" x="336" y="1061" width="67" height="65" index="27" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="b" label="b" enabled="true" visible="true" accessible="true" x="402" y="1061" width="67" height="65" index="28" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="n" label="n" enabled="true" visible="true" accessible="true" x="468" y="1061" width="67" height="65" index="29" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="m" label="m" enabled="true" visible="true" accessible="true" x="534" y="1061" width="67" height="65" index="30" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="," label="," enabled="true" visible="true" accessible="true" x="600" y="1061" width="67" height="65" index="31" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="." label="." enabled="true" visible="true" accessible="true" x="667" y="1061" width="66" height="65" index="32" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="shift" label="shift" enabled="true" visible="true" accessible="true" x="733" y="1061" width="99" height="65" index="33" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeButton type="XCUIElementTypeButton" name="emoji" label="Emoji" enabled="true" visible="true" accessible="true" x="6" y="1125" width="70" height="65" index="34" traits="PlaysSound, KeyboardKey, Button"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="more" label="numbers" enabled="true" visible="true" accessible="true" x="75" y="1125" width="71" height="65" index="35" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeButton type="XCUIElementTypeButton" name="dictation" label="Dictate" enabled="true" visible="true" accessible="true" x="145" y="1125" width="70" height="65" index="36" traits="PlaysSound, KeyboardKey, Button, StartsMediaSession"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name=" " label=" " enabled="true" visible="true" accessible="true" x="215" y="1125" width="419" height="65" index="37" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeKey type="XCUIElementTypeKey" name="more" label="numbers" enabled="true" visible="true" accessible="true" x="634" y="1125" width="99" height="65" index="38" traits="PlaysSound, KeyboardKey"/>
+                  <XCUIElementTypeButton type="XCUIElementTypeButton" name="Hide keyboard" label="Hide keyboard" enabled="true" visible="true" accessible="true" x="733" y="1125" width="99" height="65" index="39" traits="PlaysSound, KeyboardKey, Button"/>
+                </XCUIElementTypeOther>
+              </XCUIElementTypeOther>
+            </XCUIElementTypeKeyboard>
+          </XCUIElementTypeOther>
+        </XCUIElementTypeOther>
+      </XCUIElementTypeOther>
+    </XCUIElementTypeWindow>
+  </XCUIElementTypeApplication>
+</AppiumAUT>

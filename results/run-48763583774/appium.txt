@@ -1,0 +1,263 @@
+2026-12-11 10:27:36:911 - [Appium] Welcome to Appium v4.1.0
+2026-12-11 10:27:36:912 - [Appium] Non-default server args:
+2026-12-11 10:27:36:912 - [Appium] { address: '127.0.0.1', logNoColors: true, logTimestamp: true }
+2026-12-11 10:27:36:913 - [Appium] Attempting to load driver xcuitest...
+2026-12-11 10:27:37:505 - [HTTP] Appium REST http interface listener started on http://127.0.0.1:4723
+2026-12-11 10:27:37:505 - [Appium] Available drivers:
+2026-12-11 10:27:37:505 - [Appium]   - xcuitest@13.9.3 (automationName 'XCUITest')
+2026-12-11 10:27:37:505 - [Appium] No plugins have been installed. Use the "appium plugin" command to install the one(s) you want to use.
+2026-12-11 10:27:37:799 - [HTTP] --> GET /status 
+2026-12-11 10:27:37:803 - [HTTP] <-- GET /status 200 3 ms - 110
+2026-12-11 10:27:37:814 - [HTTP] --> POST /session {"capabilities":{"alwaysMatch":{"platformName":"iOS","browserName":"Safari","appium:automationName":"XCUITest","appium:deviceName":"iPad Pro 11-inch (M4)","appium:platformVersion":"26.2","appium:udid":"B2305759-0671-41EA-B3F9-74E054A02252","appium:isHeadless":true,"appium:simulatorStartupTimeout":240000,"appium:usePrebuiltWDA":true,"appium:derivedDataPath":"/Users/runner/work/_temp/audit-wda-derived","appium:wdaStartupRetries":1,"appium:wdaLaunchTimeout":240000,"appium:wdaConnectionTimeout":60000,"appium:newCommandTimeout":120,"appium:showXcodeLog":true,"appium:nativeWebTap":false,"appium:safariInitialUrl":"http://127.0.0.1:8765/","appium:webviewConnectTimeout":60000},"firstMatch":[{}]}}
+2026-12-11 10:27:37:816 - [Appium] Attempting to find matching driver for automationName 'XCUITest' and platformName 'iOS'
+2026-12-11 10:27:37:816 - [Appium] The 'xcuitest' driver was installed and matched caps.
+2026-12-11 10:27:37:816 - [Appium] Will require it at /Users/runner/.appium/node_modules/appium-xcuitest-driver
+2026-12-11 10:27:37:817 - [AppiumDriver@f0f9] Appium v4.1.0 creating new XCUITestDriver (v13.9.3) session
+2026-12-11 10:27:37:817 - [AppiumDriver@f0f9] Checking BaseDriver versions for Appium and XCUITestDriver
+2026-12-11 10:27:37:817 - [AppiumDriver@f0f9] Appium's BaseDriver version is 11.0.3
+2026-12-11 10:27:37:817 - [AppiumDriver@f0f9] XCUITestDriver's BaseDriver version is 11.0.3
+2026-12-11 10:27:37:821 - [b53bbf6e][XCUITestDriver@4868] Session created with session id: b53bbf6e-4dcd-4d08-8754-b31612b149a5
+2026-12-11 10:27:38:341 - [b53bbf6e][XCUITestDriver@4868] Constructing iOS simulator for Xcode version 26.3 with udid 'B2305759-0671-41EA-B3F9-74E054A02252'
+2026-12-11 10:27:38:341 - [b53bbf6e][XCUITestDriver@4868] Determining device to run tests on: udid: 'B2305759-0671-41EA-B3F9-74E054A02252', real device: false
+2026-12-11 10:27:38:342 - [b53bbf6e][BaseDriver] Subscribing 4868d8c8-c080-4b54-8e25-de0f5dc43e4d to topic 'xcuitest:sessionUdidClaimed'
+2026-12-11 10:27:38:342 - [b53bbf6e][BaseDriver] Subscribing 4868d8c8-c080-4b54-8e25-de0f5dc43e4d to topic 'xcuitest:sessionUdidContended'
+2026-12-11 10:27:38:342 - [b53bbf6e][BaseDriver] Subscribing 4868d8c8-c080-4b54-8e25-de0f5dc43e4d to topic 'xcuitest:sessionUdidReleased'
+2026-12-11 10:27:38:355 - [b53bbf6e][BaseDriver] Unsubscribing 4868d8c8-c080-4b54-8e25-de0f5dc43e4d from topic 'xcuitest:sessionUdidContended'
+2026-12-11 10:27:38:355 - [b53bbf6e][BaseDriver] Unsubscribing 4868d8c8-c080-4b54-8e25-de0f5dc43e4d from topic 'xcuitest:sessionUdidReleased'
+2026-12-11 10:27:38:356 - [b53bbf6e][XCUITestDriver@4868] Safari test requested
+2026-12-11 10:27:38:377 - [b53bbf6e][XCUITestDriver@4868] Reset: failed to terminate Simulator application with id "com.apple.mobilesafari"
+2026-12-11 10:27:38:385 - [b53bbf6e][XCUITestDriver@4868] Unable to lookup in current state: Shutdown.
+2026-12-11 10:27:38:385 - [b53bbf6e][XCUITestDriver@4868] Reset: could not scrub Safari browser. Leaving as is.
+2026-12-11 10:27:38:385 - [b53bbf6e][XCUITestDriver@4868] Using WDA path: '/Users/runner/.appium/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent'
+2026-12-11 10:27:38:385 - [b53bbf6e][XCUITestDriver@4868] Using WDA agent: '/Users/runner/.appium/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent/WebDriverAgent.xcodeproj'
+2026-12-11 10:27:38:395 - [b53bbf6e][XCUITestDriver@4868] Continuing without capturing device logs: iOS Simulator with udid 'B2305759-0671-41EA-B3F9-74E054A02252' is not running
+2026-12-11 10:27:38:401 - [b53bbf6e][XCUITestDriver@4868] Setting up simulator
+2026-12-11 10:27:38:563 - [b53bbf6e][XCUITestDriver@4868] Booting Simulator with UDID 'B2305759-0671-41EA-B3F9-74E054A02252' in headless mode. All UI-related capabilities are going to be ignored
+2026-12-11 10:29:49:582 - [b53bbf6e][XCUITestDriver@4868] Simulator with UDID B2305759-0671-41EA-B3F9-74E054A02252 booted in 130.774s
+2026-12-11 10:30:40:498 - [b53bbf6e][XCUITestDriver@4868] Requesting connection for device B2305759-0671-41EA-B3F9-74E054A02252 on local port 8100
+2026-12-11 10:30:40:505 - [b53bbf6e][XCUITestDriver@4868] Successfully requested the connection for B2305759-0671-41EA-B3F9-74E054A02252:8100
+2026-12-11 10:30:41:490 - [b53bbf6e][WD Proxy] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:30:41:575 - [b53bbf6e][XCUITestDriver@4868] Selected 'simulator' WebDriverAgent startup strategy
+2026-12-11 10:30:41:576 - [b53bbf6e][XCUITestDriver@4868] Launching WebDriverAgent on the device
+2026-12-11 10:30:42:736 - [b53bbf6e][XCUITestDriver@4868] Skipped WDA project cleanup according to the provided capabilities
+2026-12-11 10:30:58:256 - [b53bbf6e][Xcode] Command line invocation:
+2026-12-11 10:30:58:261 - [b53bbf6e][Xcode]     /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project /Users/runner/.appium/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent/WebDriverAgent.xcodeproj -scheme WebDriverAgentRunner -derivedDataPath /Users/runner/work/_temp/audit-wda-derived -destination id=B2305759-0671-41EA-B3F9-74E054A02252 IPHONEOS_DEPLOYMENT_TARGET=26.2 GCC_TREAT_WARNINGS_AS_ERRORS=0 COMPILER_INDEX_STORE_ENABLE=NO APPIUM_XCODEBUILD_WDA_MARKER=1
+2026-12-11 10:30:58:262 - [b53bbf6e][Xcode] 
+2026-12-11 10:30:58:262 - [b53bbf6e][Xcode] Build settings from command line:
+2026-12-11 10:30:58:262 - [b53bbf6e][Xcode]     APPIUM_XCODEBUILD_WDA_MARKER = 1
+2026-12-11 10:30:58:262 - [b53bbf6e][Xcode]     COMPILER_INDEX_STORE_ENABLE = NO
+2026-12-11 10:30:58:262 - [b53bbf6e][Xcode]     GCC_TREAT_WARNINGS_AS_ERRORS = 0
+2026-12-11 10:30:58:262 - [b53bbf6e][Xcode]     IPHONEOS_DEPLOYMENT_TARGET = 26.2
+2026-12-11 10:30:58:262 - [b53bbf6e][Xcode] 
+2026-12-11 10:30:58:276 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:30:59:289 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:31:00:384 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:31:01:418 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:31:02:429 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:31:03:437 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:31:04:135 - [b53bbf6e][Xcode] --- xcodebuild: WARNING: Using the first of multiple matching destinations:
+2026-12-11 10:31:04:135 - [b53bbf6e][Xcode] { platform:iOS Simulator, arch:arm64, id:B2305759-0671-41EA-B3F9-74E054A02252, OS:26.2, name:Audit-iPad-48763583774 }
+2026-12-11 10:31:04:135 - [b53bbf6e][Xcode] { platform:iOS Simulator, arch:x86_64, id:B2305759-0671-41EA-B3F9-74E054A02252, OS:26.2, name:Audit-iPad-48763583774 }
+2026-12-11 10:31:04:441 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:31:05:463 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:31:06:469 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:31:07:475 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:31:08:484 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:31:09:490 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:31:10:512 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:31:11:535 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:31:12:538 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:31:13:541 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:31:14:563 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:31:15:660 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:31:16:667 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:31:17:684 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:31:18:687 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:31:19:716 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:31:20:724 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:31:21:729 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:31:22:753 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:31:24:181 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:31:25:397 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:31:27:185 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:31:28:905 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:31:31:794 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:31:34:002 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:32:14:681 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:32:24:164 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:32:27:354 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:32:28:372 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:32:29:428 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:32:30:607 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:32:32:509 - [b53bbf6e][Xcode] 2026-12-11 10:32:31.844981+0000 WebDriverAgentRunner-Runner[7465:26386] [Default] Running tests...
+2026-12-11 10:32:32:509 - [b53bbf6e][Xcode] 2026-12-11 10:32:32.049616+0000 WebDriverAgentRunner-Runner[7465:26386] [UIKit App Config] Update the Info.plist: Launch screens will soon be required.
+2026-12-11 10:32:32:509 - [b53bbf6e][Xcode] 2026-12-11 10:32:32.069195+0000 WebDriverAgentRunner-Runner[7465:26880] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-11 10:32:32:509 - [b53bbf6e][Xcode] 2026-12-11 10:32:32.110350+0000 WebDriverAgentRunner-Runner[7465:26883] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+2026-12-11 10:32:32:549 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:32:34:273 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:32:36:135 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:32:37:776 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:32:39:511 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:32:40:610 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:32:40:812 - [b53bbf6e][Xcode]     t =      nans Interface orientation changed to Portrait
+2026-12-11 10:32:41:615 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:32:42:621 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:32:42:825 - [b53bbf6e][Xcode] Test Suite 'All tests' started at 2026-12-11 10:32:42.787.
+2026-12-11 10:32:42:827 - [b53bbf6e][Xcode] Test Suite 'WebDriverAgentRunner.xctest' started at 2026-12-11 10:32:42.799.
+2026-12-11 10:32:42:828 - [b53bbf6e][Xcode] Test Suite 'UITestingUITests' started at 2026-12-11 10:32:42.799.
+2026-12-11 10:32:42:828 - [b53bbf6e][Xcode]     t =      nans Suite Set Up
+2026-12-11 10:32:44:537 - [b53bbf6e][XCUITestDriver@4868] connect ECONNREFUSED 127.0.0.1:8100
+2026-12-11 10:32:44:777 - [b53bbf6e][Xcode] Test Case '-[UITestingUITests testRunner]' started.
+2026-12-11 10:32:44:777 - [b53bbf6e][Xcode]     t =     0.01s Start Test at 2026-12-11 10:32:44.140
+2026-12-11 10:32:44:777 - [b53bbf6e][Xcode]     t =     0.04s Set Up
+2026-12-11 10:32:44:777 - [b53bbf6e][Xcode] 2026-12-11 10:32:44.177600+0000 WebDriverAgentRunner-Runner[7465:26386] Built at Dec 11 2026 10:27:33
+2026-12-11 10:32:44:949 - [b53bbf6e][Xcode] 2026-12-11 10:32:44.442606+0000 WebDriverAgentRunner-Runner[7465:26881] [] nw_listener_socket_inbox_create_socket setsockopt SO_NECP_LISTENUUID failed [2: No such file or directory]
+2026-12-11 10:32:44:950 - [b53bbf6e][Xcode] 2026-12-11 10:32:44.446144+0000 WebDriverAgentRunner-Runner[7465:26386] ServerURLHere->http://192.168.64.5:8100<-ServerURLHere
+2026-12-11 10:32:44:951 - [b53bbf6e][Xcode] 2026-12-11 10:32:44.452551+0000 WebDriverAgentRunner-Runner[7465:26877] [] nw_listener_socket_inbox_create_socket setsockopt SO_NECP_LISTENUUID failed [2: No such file or directory]
+2026-12-11 10:32:45:757 - [b53bbf6e][Xcode] 2026-12-11 10:32:45.743561+0000 WebDriverAgentRunner-Runner[7465:26877] Using singleton test manager
+2026-12-11 10:32:46:284 - [b53bbf6e][Xcode]     t =     2.05s Open com.apple.mobilesafari
+2026-12-11 10:32:46:284 - [b53bbf6e][Xcode]     t =     2.05s     Launch com.apple.mobilesafari
+2026-12-11 10:32:50:981 - [b53bbf6e][Xcode]     t =     4.54s         Setting up automation session
+2026-12-11 10:32:51:535 - [b53bbf6e][Xcode] 2026-12-11 10:32:49.298150+0000 WebDriverAgentRunner-Runner[7465:26386] Waiting up to 10s until com.apple.mobilesafari is in idle state (including animations)
+2026-12-11 10:32:51:535 - [b53bbf6e][Xcode]     t =     5.17s         Wait for com.apple.mobilesafari to idle
+2026-12-11 10:33:05:272 - [b53bbf6e][XCUITestDriver@4868] WDA session startup took 19407ms
+2026-12-11 10:33:05:297 - [b53bbf6e][XCUITestDriver@4868] WebDriverAgent version: '17.2.3'
+2026-12-11 10:33:06:420 - [b53bbf6e][RemoteDebugger] Remote Debugger version 19.1.44
+2026-12-11 10:33:16:280 - [b53bbf6e][RemoteDebugger] The application PID:7920 is not connectable yet: Empty page dictionary received
+2026-12-11 10:33:16:807 - [b53bbf6e][XCUITestDriver@4868] Picking webview 'WEBVIEW_7920.1' after 11504ms
+2026-12-11 10:33:17:322 - [b53bbf6e][RemoteDebugger] Skipping 'Target.targetCreated' event with type 'frame' for app 'PID:7920': {"targetId":"frame-8589934593","type":"frame"}
+2026-12-11 10:33:17:687 - [b53bbf6e][RemoteDebugger] Page '1' for app 'PID:7920' is ready after 13.987417ms
+2026-12-11 10:33:17:688 - [b53bbf6e][XCUITestDriver@4868] About to set the initial Safari URL to 'http://127.0.0.1:8765/'
+2026-12-11 10:33:22:659 - [b53bbf6e][XCUITestDriver@4868] Requesting connection for device B2305759-0671-41EA-B3F9-74E054A02252 on local port 9100, device port 9100
+2026-12-11 10:33:22:905 - [b53bbf6e][XCUITestDriver@4868] Successfully requested the connection for B2305759-0671-41EA-B3F9-74E054A02252:9100
+2026-12-11 10:33:23:015 - [b53bbf6e][BaseDriver] Unsubscribing 4868d8c8-c080-4b54-8e25-de0f5dc43e4d from topic 'xcuitest:sessionUdidClaimed'
+2026-12-11 10:33:23:074 - [b53bbf6e][BaseDriver] Subscribing 4868d8c8-c080-4b54-8e25-de0f5dc43e4d to topic 'xcuitest:sessionUdidClaimed'
+2026-12-11 10:33:23:167 - [b53bbf6e][AppiumDriver@f0f9] New XCUITestDriver session created successfully, session b53bbf6e-4dcd-4d08-8754-b31612b149a5 added to master session list
+2026-12-11 10:33:23:556 - [HTTP] <-- POST /session 200 345665 ms - 790
+2026-12-11 10:33:23:817 - [b53bbf6e][HTTP] --> POST /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/timeouts {"pageLoad":60000,"script":15000,"implicit":0}
+2026-12-11 10:33:23:823 - [HTTP] <-- POST /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/timeouts 200 6 ms - 14
+2026-12-11 10:33:24:059 - [b53bbf6e][HTTP] --> POST /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/url {"url":"http://127.0.0.1:8765/"}
+2026-12-11 10:33:26:189 - [HTTP] <-- POST /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/url 200 2139 ms - 14
+2026-12-11 10:33:26:301 - [b53bbf6e][HTTP] --> POST /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/elements {"using":"css selector","value":"#open"}
+2026-12-11 10:33:27:193 - [HTTP] <-- POST /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/elements 200 888 ms - 103
+2026-12-11 10:33:27:197 - [b53bbf6e][HTTP] --> GET /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/screenshot 
+2026-12-11 10:33:28:050 - [HTTP] <-- GET /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/screenshot 200 834 ms - 399848
+2026-12-11 10:33:28:050 - [b53bbf6e][Xcode] 2026-12-11 10:33:27.272528+0000 WebDriverAgentRunner-Runner[7465:26881] The device under test does not support HEIC image encoding. Falling back to PNG
+2026-12-11 10:33:28:064 - [b53bbf6e][HTTP] --> GET /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/contexts 
+2026-12-11 10:33:28:398 - [HTTP] <-- GET /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/contexts 200 268 ms - 41
+2026-12-11 10:33:28:427 - [b53bbf6e][HTTP] --> GET /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/context 
+2026-12-11 10:33:28:429 - [HTTP] <-- GET /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/context 200 2 ms - 26
+2026-12-11 10:33:28:449 - [b53bbf6e][HTTP] --> GET /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/window/handles 
+2026-12-11 10:33:28:509 - [HTTP] <-- GET /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/window/handles 200 60 ms - 20
+2026-12-11 10:33:28:514 - [b53bbf6e][HTTP] --> GET /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/context 
+2026-12-11 10:33:28:516 - [HTTP] <-- GET /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/context 200 2 ms - 26
+2026-12-11 10:33:28:520 - [b53bbf6e][HTTP] --> POST /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/context {"name":"NATIVE_APP"}
+2026-12-11 10:33:28:523 - [HTTP] <-- POST /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/context 200 3 ms - 14
+2026-12-11 10:33:28:535 - [b53bbf6e][HTTP] --> POST /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/appium/settings {"settings":{"defaultActiveApplication":"com.apple.mobilesafari"}}
+2026-12-11 10:33:28:737 - [HTTP] <-- POST /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/appium/settings 200 202 ms - 14
+2026-12-11 10:33:28:751 - [b53bbf6e][HTTP] --> GET /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/source 
+2026-12-11 10:33:28:783 - [b53bbf6e][Xcode] 2026-12-11 10:33:28.769151+0000 WebDriverAgentRunner-Runner[7465:26386] Waiting up to 2s until com.apple.mobilesafari is in idle state (including animations)
+2026-12-11 10:33:28:783 - [b53bbf6e][Xcode]     t =    44.64s Wait for com.apple.mobilesafari to idle
+2026-12-11 10:33:28:783 - [b53bbf6e][Xcode]     t =    44.65s Find the Application 'com.apple.mobilesafari'
+2026-12-11 10:33:28:795 - [b53bbf6e][Xcode]     t =    44.65s     Requesting snapshot of accessibility hierarchy for app with pid 7920
+2026-12-11 10:33:29:276 - [b53bbf6e][Xcode] 2026-12-11 10:33:29.270267+0000 WebDriverAgentRunner-Runner[7465:26386] The following attributes were requested to be included into the XML: {(
+2026-12-11 10:33:29:278 - [b53bbf6e][Xcode]     FBTraitsAttribute,
+2026-12-11 10:33:29:278 - [b53bbf6e][Xcode]     FBHeightAttribute,
+2026-12-11 10:33:29:278 - [b53bbf6e][Xcode]     FBWidthAttribute,
+2026-12-11 10:33:29:278 - [b53bbf6e][Xcode]     FBYAttribute,
+2026-12-11 10:33:29:278 - [b53bbf6e][Xcode]     FBXAttribute,
+2026-12-11 10:33:29:279 - [b53bbf6e][Xcode]     FBAccessibleAttribute,
+2026-12-11 10:33:29:279 - [b53bbf6e][Xcode]     FBEnabledAttribute,
+2026-12-11 10:33:29:279 - [b53bbf6e][Xcode]     FBLabelAttribute,
+2026-12-11 10:33:29:279 - [b53bbf6e][Xcode]     FBNameAttribute,
+2026-12-11 10:33:29:279 - [b53bbf6e][Xcode]     FBValueAttribute,
+2026-12-11 10:33:29:279 - [b53bbf6e][Xcode]     FBTypeAttribute,
+2026-12-11 10:33:29:279 - [b53bbf6e][Xcode]     FBIndexAttribute,
+2026-12-11 10:33:29:279 - [b53bbf6e][Xcode]     FBPlaceholderValueAttribute,
+2026-12-11 10:33:29:279 - [b53bbf6e][Xcode]     FBVisibleAttribute
+2026-12-11 10:33:29:279 - [b53bbf6e][Xcode] )}
+2026-12-11 10:33:30:782 - [b53bbf6e][Xcode] 2026-12-11 10:33:30.774254+0000 WebDriverAgentRunner-Runner[7465:26386] ! Fetching of XC_kAXXCAttributeIsVisible value for XCUIElementTypeOther took 0.06101799011230469s
+2026-12-11 10:33:31:347 - [b53bbf6e][Xcode] 2026-12-11 10:33:31.191282+0000 WebDriverAgentRunner-Runner[7465:26386] ! Fetching of XC_kAXXCAttributeIsVisible value for XCUIElementTypeOther took 0.05586695671081543s
+2026-12-11 10:33:31:347 - [b53bbf6e][Xcode] 2026-12-11 10:33:31.320293+0000 WebDriverAgentRunner-Runner[7465:26386] ! Fetching of XC_kAXXCAttributeIsVisible value for XCUIElementTypeOther took 0.05017292499542236s
+2026-12-11 10:33:32:135 - [HTTP] <-- GET /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/source 200 3383 ms - 57834
+2026-12-11 10:33:32:182 - [b53bbf6e][HTTP] --> GET /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/screenshot 
+2026-12-11 10:33:32:240 - [b53bbf6e][Xcode] 2026-12-11 10:33:32.207267+0000 WebDriverAgentRunner-Runner[7465:27946] The device under test does not support HEIC image encoding. Falling back to PNG
+2026-12-11 10:33:32:574 - [HTTP] <-- GET /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/screenshot 200 389 ms - 399848
+2026-12-11 10:33:32:596 - [b53bbf6e][HTTP] --> POST /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/elements {"using":"-ios predicate string","value":"type == \"XCUIElementTypeTextField\" OR type == \"XCUIElementTypeSearchField\""}
+2026-12-11 10:33:32:616 - [b53bbf6e][Xcode]     t =    48.48s Get all elements bound by accessibility element for: Elements matching predicate 'BLOCKPREDICATE(0x600000cb07b0)'
+2026-12-11 10:33:32:618 - [b53bbf6e][Xcode]     t =    48.48s     Requesting snapshot of accessibility hierarchy for app with pid 7920
+2026-12-11 10:33:32:846 - [b53bbf6e][Xcode]     t =    48.70s     Find: Descendants matching type Any
+2026-12-11 10:33:32:846 - [b53bbf6e][Xcode]     t =    48.71s     Find: Elements matching predicate 'BLOCKPREDICATE(0x600000cb07b0)'
+2026-12-11 10:33:32:853 - [HTTP] <-- POST /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/elements 200 257 ms - 267
+2026-12-11 10:33:32:854 - [b53bbf6e][HTTP] --> GET /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/element/76000000-0000-0000-F01E-000000000000/rect 
+2026-12-11 10:33:32:855 - [b53bbf6e][XCUITestDriver@4868] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 10:33:32:868 - [b53bbf6e][Xcode]     t =    48.72s Find the "SearchFieldItemView?isActive=true&UUID=88246DCB-3FDA-40FD-92B3-F90DB6B6B58B&isPinned=false&isDistractionControlOverlayUp=false" TextField
+2026-12-11 10:33:32:868 - [b53bbf6e][Xcode]     t =    48.73s     Requesting snapshot of accessibility hierarchy for app with pid 7920
+2026-12-11 10:33:32:970 - [b53bbf6e][Xcode]     t =    48.83s     Find: Descendants matching type Any
+2026-12-11 10:33:32:975 - [b53bbf6e][Xcode]     t =    48.84s     Find: Elements matching predicate 'BLOCKPREDICATE(0x600000cb07b0)'
+2026-12-11 10:33:32:981 - [b53bbf6e][Xcode]     t =    48.84s     Find: Identity Binding
+2026-12-11 10:33:33:024 - [HTTP] <-- GET /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/element/76000000-0000-0000-F01E-000000000000/rect 200 169 ms - 50
+2026-12-11 10:33:33:025 - [b53bbf6e][HTTP] --> GET /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/element/76000000-0000-0000-F01E-000000000000/displayed 
+2026-12-11 10:33:33:026 - [b53bbf6e][XCUITestDriver@4868] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 10:33:33:041 - [b53bbf6e][Xcode]     t =    48.90s Find the "SearchFieldItemView?isActive=true&UUID=88246DCB-3FDA-40FD-92B3-F90DB6B6B58B&isPinned=false&isDistractionControlOverlayUp=false" TextField
+2026-12-11 10:33:33:041 - [b53bbf6e][Xcode]     t =    48.90s     Requesting snapshot of accessibility hierarchy for app with pid 7920
+2026-12-11 10:33:33:135 - [b53bbf6e][Xcode]     t =    48.99s     Find: Descendants matching type Any
+2026-12-11 10:33:33:185 - [HTTP] <-- GET /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/element/76000000-0000-0000-F01E-000000000000/displayed 200 158 ms - 14
+2026-12-11 10:33:33:187 - [b53bbf6e][Xcode]     t =    49.00s     Find: Elements matching predicate 'BLOCKPREDICATE(0x600000cb07b0)'
+2026-12-11 10:33:33:187 - [b53bbf6e][HTTP] --> GET /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/element/76000000-0000-0000-F01E-000000000000/attribute/name 
+2026-12-11 10:33:33:189 - [b53bbf6e][Xcode]     t =    49.00s     Find: Identity Binding
+2026-12-11 10:33:33:208 - [b53bbf6e][Xcode]     t =    49.06s Find the "SearchFieldItemView?isActive=true&UUID=88246DCB-3FDA-40FD-92B3-F90DB6B6B58B&isPinned=false&isDistractionControlOverlayUp=false" TextField
+2026-12-11 10:33:33:209 - [b53bbf6e][Xcode]     t =    49.06s     Requesting snapshot of accessibility hierarchy for app with pid 7920
+2026-12-11 10:33:33:358 - [b53bbf6e][Xcode]     t =    49.20s     Find: Descendants matching type Any
+2026-12-11 10:33:33:358 - [b53bbf6e][Xcode]     t =    49.20s     Find: Elements matching predicate 'BLOCKPREDICATE(0x600000cb07b0)'
+2026-12-11 10:33:33:358 - [b53bbf6e][Xcode]     t =    49.21s     Find: Identity Binding
+2026-12-11 10:33:33:360 - [HTTP] <-- GET /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/element/76000000-0000-0000-F01E-000000000000/attribute/name 200 172 ms - 138
+2026-12-11 10:33:33:360 - [b53bbf6e][HTTP] --> GET /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/element/76000000-0000-0000-F01E-000000000000/attribute/label 
+2026-12-11 10:33:33:380 - [b53bbf6e][Xcode]     t =    49.23s Find the "SearchFieldItemView?isActive=true&UUID=88246DCB-3FDA-40FD-92B3-F90DB6B6B58B&isPinned=false&isDistractionControlOverlayUp=false" TextField
+2026-12-11 10:33:33:381 - [b53bbf6e][Xcode]     t =    49.23s     Requesting snapshot of accessibility hierarchy for app with pid 7920
+2026-12-11 10:33:33:456 - [b53bbf6e][Xcode]     t =    49.32s     Find: Descendants matching type Any
+2026-12-11 10:33:33:467 - [b53bbf6e][Xcode]     t =    49.32s     Find: Elements matching predicate 'BLOCKPREDICATE(0x600000cb07b0)'
+2026-12-11 10:33:33:467 - [b53bbf6e][Xcode]     t =    49.32s     Find: Identity Binding
+2026-12-11 10:33:33:471 - [HTTP] <-- GET /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/element/76000000-0000-0000-F01E-000000000000/attribute/label 200 109 ms - 19
+2026-12-11 10:33:33:471 - [b53bbf6e][HTTP] --> GET /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/element/99000000-0000-0000-F01E-000000000000/rect 
+2026-12-11 10:33:33:471 - [b53bbf6e][XCUITestDriver@4868] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 10:33:33:482 - [b53bbf6e][Xcode]     t =    49.34s Find the "TabBarItemTitleContainer" TextField
+2026-12-11 10:33:33:482 - [b53bbf6e][Xcode]     t =    49.34s     Requesting snapshot of accessibility hierarchy for app with pid 7920
+2026-12-11 10:33:33:587 - [b53bbf6e][Xcode]     t =    49.44s     Find: Descendants matching type Any
+2026-12-11 10:33:33:587 - [b53bbf6e][Xcode]     t =    49.44s     Find: Elements matching predicate 'BLOCKPREDICATE(0x600000cb07b0)'
+2026-12-11 10:33:33:587 - [b53bbf6e][Xcode]     t =    49.45s     Find: Identity Binding
+2026-12-11 10:33:33:600 - [HTTP] <-- GET /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/element/99000000-0000-0000-F01E-000000000000/rect 200 125 ms - 50
+2026-12-11 10:33:33:600 - [b53bbf6e][HTTP] --> GET /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/element/99000000-0000-0000-F01E-000000000000/displayed 
+2026-12-11 10:33:33:602 - [b53bbf6e][XCUITestDriver@4868] Driver proxy active, passing request on via HTTP proxy
+2026-12-11 10:33:33:647 - [b53bbf6e][Xcode]     t =    49.50s Find the "TabBarItemTitleContainer" TextField
+2026-12-11 10:33:33:647 - [b53bbf6e][Xcode]     t =    49.50s     Requesting snapshot of accessibility hierarchy for app with pid 7920
+2026-12-11 10:33:33:770 - [HTTP] <-- GET /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/element/99000000-0000-0000-F01E-000000000000/displayed 200 170 ms - 14
+2026-12-11 10:33:33:773 - [b53bbf6e][Xcode]     t =    49.61s     Find: Descendants matching type Any
+2026-12-11 10:33:33:773 - [b53bbf6e][Xcode]     t =    49.61s     Find: Elements matching predicate 'BLOCKPREDICATE(0x600000cb07b0)'
+2026-12-11 10:33:33:773 - [b53bbf6e][Xcode]     t =    49.62s     Find: Identity Binding
+2026-12-11 10:33:33:773 - [b53bbf6e][HTTP] --> GET /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/element/99000000-0000-0000-F01E-000000000000/attribute/name 
+2026-12-11 10:33:33:793 - [b53bbf6e][Xcode]     t =    49.65s Find the "TabBarItemTitleContainer" TextField
+2026-12-11 10:33:33:793 - [b53bbf6e][Xcode]     t =    49.65s     Requesting snapshot of accessibility hierarchy for app with pid 7920
+2026-12-11 10:33:33:892 - [b53bbf6e][Xcode]     t =    49.76s     Find: Descendants matching type Any
+2026-12-11 10:33:33:894 - [b53bbf6e][Xcode]     t =    49.76s     Find: Elements matching predicate 'BLOCKPREDICATE(0x600000cb07b0)'
+2026-12-11 10:33:33:898 - [b53bbf6e][Xcode]     t =    49.76s     Find: Identity Binding
+2026-12-11 10:33:33:904 - [HTTP] <-- GET /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/element/99000000-0000-0000-F01E-000000000000/attribute/name 200 131 ms - 36
+2026-12-11 10:33:33:906 - [b53bbf6e][HTTP] --> GET /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/element/99000000-0000-0000-F01E-000000000000/attribute/label 
+2026-12-11 10:33:33:912 - [b53bbf6e][Xcode]     t =    49.78s Find the "TabBarItemTitleContainer" TextField
+2026-12-11 10:33:33:913 - [b53bbf6e][Xcode]     t =    49.78s     Requesting snapshot of accessibility hierarchy for app with pid 7920
+2026-12-11 10:33:34:019 - [b53bbf6e][Xcode]     t =    49.87s     Find: Descendants matching type Any
+2026-12-11 10:33:34:019 - [b53bbf6e][Xcode]     t =    49.88s     Find: Elements matching predicate 'BLOCKPREDICATE(0x600000cb07b0)'
+2026-12-11 10:33:34:019 - [b53bbf6e][Xcode]     t =    49.88s     Find: Identity Binding
+2026-12-11 10:33:34:026 - [HTTP] <-- GET /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/element/99000000-0000-0000-F01E-000000000000/attribute/label 200 121 ms - 19
+2026-12-11 10:33:34:029 - [b53bbf6e][HTTP] --> POST /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/context {"name":"WEBVIEW_7920.1"}
+2026-12-11 10:33:34:030 - [HTTP] <-- POST /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5/context 200 1 ms - 14
+2026-12-11 10:33:34:036 - [b53bbf6e][HTTP] --> DELETE /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5 
+2026-12-11 10:33:34:038 - [b53bbf6e][BaseDriver] Unsubscribing 4868d8c8-c080-4b54-8e25-de0f5dc43e4d from topic 'xcuitest:sessionUdidClaimed'
+2026-12-11 10:33:35:963 - [b53bbf6e][Xcode]     t =    50.23s Terminate com.apple.mobilesafari:7920
+2026-12-11 10:33:36:071 - [b53bbf6e][XCUITestDriver@4868] Releasing connections for B2305759-0671-41EA-B3F9-74E054A02252 device on any port number
+2026-12-11 10:33:36:075 - [b53bbf6e][XCUITestDriver@4868] Found cached connections to release: ["B2305759-0671-41EA-B3F9-74E054A02252:8100","B2305759-0671-41EA-B3F9-74E054A02252:9100"]
+2026-12-11 10:33:36:507 - [b53bbf6e][AppiumDriver@f0f9] Removing session b53bbf6e-4dcd-4d08-8754-b31612b149a5 from our master session list
+2026-12-11 10:33:36:601 - [HTTP] <-- DELETE /session/b53bbf6e-4dcd-4d08-8754-b31612b149a5 200 2560 ms - 14
+2026-12-11 10:33:51:790 - [Appium] Received SIGTERM - shutting down
+2026-12-11 10:33:51:852 - [HTTP] Closing Appium HTTP server
+2026-12-11 10:33:51:871 - [HTTP] Appium HTTP server has been successfully closed after 14ms
