@@ -19,6 +19,10 @@ Read [methodology.md](references/methodology.md) when planning or resuming an au
 
 Use the project's approved matrix. Separate viewport, DPR/touch emulation, browser engine builds, actual Safari and physical hardware. WordPress/Bricks is optional: read [bricks.md](references/bricks.md) only for that specialization. No CMS is needed for normal DOM collection.
 
+## Scoped interactions
+
+For a dialog, menu or other specific interaction, keep only the requested pages and states; use this focused path instead of the full audit collection/checklist below. Read [interactions.md](references/interactions.md) before iPadOS Simulator/Appium testing; it supports reusable declarative, vetted non-mutating scenarios. Use the template and validator rather than project-specific scripts. Record actual system/version, native input proof, technical checks and direct screenshot review separately.
+
 ## Collect, inspect and record
 
 1. Run preflight/install checks as needed, then `capture.cjs`. Discovery, collection and technical candidates are not visual review or passes.
@@ -28,10 +32,6 @@ Use the project's approved matrix. Separate viewport, DPR/touch emulation, brows
 5. Generate `report.cjs` and `verify-final-report.cjs`; disclose pending reviews, technical-only boundaries, failed/incomplete captures and hardware/browser limitations. A report without findings is not a successful audit. Do not call an audit complete while required, available visual work remains.
 
 Read [safari.md](references/safari.md) before native Safari/CI. Public CI requires project-specific approval of public manifests, URLs/logs and screenshots/metrics. Default is local-only. Do not dispatch a private-repository workflow or enable paid/larger runners. Never publish credentials, sessions, private source/design/MCP exports or authenticated pages.
-
-## Scoped interactions
-
-For a dialog, menu or other specific interaction, keep only the requested pages and states. Read [interactions.md](references/interactions.md) before iPadOS Simulator/Appium testing; it supports reusable declarative, vetted non-mutating scenarios. Use the template and validator rather than project-specific scripts. Record actual system/version, native input proof, technical checks and direct screenshot review separately.
 
 ## Regression and boundaries
 
