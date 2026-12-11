@@ -47,7 +47,9 @@ jobs:
         if: inputs.mode == 'ipados-appium'
         env:
           MANIFEST: ${{ inputs.manifest }}
-        run: node scripts/ipados-appium.cjs --config "$MANIFEST" --validate
+        run: |
+          npm run test:ipados-contract
+          node scripts/ipados-appium.cjs --config "$MANIFEST" --validate
       - name: Install pinned Appium and select matching Xcode
         if: inputs.mode == 'ipados-appium'
         run: |
