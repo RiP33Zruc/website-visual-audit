@@ -1,0 +1,399 @@
+{
+  "scrollY": 600,
+  "motion": "no-preference",
+  "targets": [],
+  "headings": [
+    {
+      "id": "brxe-nvqjoi",
+      "rect": {
+        "y": -405.90625,
+        "w": 393.453125,
+        "x": 755.765625,
+        "h": 150.28125
+      },
+      "classes": "brxe-heading",
+      "display": "block",
+      "transform": "none",
+      "opacity": "1",
+      "tag": "H1",
+      "animation": "none",
+      "transitionProperty": "all",
+      "text": "404",
+      "visibility": "visible",
+      "image": null,
+      "transition": "0s",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "id": "brxe-rpdvyz",
+          "display": "flex",
+          "mask": "none",
+          "opacity": "1"
+        },
+        {
+          "visibility": "visible",
+          "id": "brxe-vhggav",
+          "display": "flex",
+          "mask": "none",
+          "opacity": "1"
+        },
+        {
+          "visibility": "visible",
+          "id": "brx-content",
+          "display": "block",
+          "mask": "none",
+          "opacity": "1"
+        },
+        {
+          "visibility": "visible",
+          "id": "",
+          "display": "flex",
+          "mask": "none",
+          "opacity": "1"
+        },
+        {
+          "visibility": "visible",
+          "id": "",
+          "display": "block",
+          "mask": "none",
+          "opacity": "1"
+        }
+      ]
+    },
+    {
+      "id": "brxe-qdoifr",
+      "rect": {
+        "y": -195.625,
+        "w": 800,
+        "x": 552.5,
+        "h": 93.96875
+      },
+      "classes": "brxe-heading",
+      "display": "block",
+      "transform": "none",
+      "opacity": "1",
+      "tag": "H2",
+      "animation": "none",
+      "transitionProperty": "all",
+      "text": "Tato stránka se ztratila ve stratosféře.",
+      "visibility": "visible",
+      "image": null,
+      "transition": "0s",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "id": "brxe-rpdvyz",
+          "display": "flex",
+          "mask": "none",
+          "opacity": "1"
+        },
+        {
+          "visibility": "visible",
+          "id": "brxe-vhggav",
+          "display": "flex",
+          "mask": "none",
+          "opacity": "1"
+        },
+        {
+          "visibility": "visible",
+          "id": "brx-content",
+          "display": "block",
+          "mask": "none",
+          "opacity": "1"
+        },
+        {
+          "visibility": "visible",
+          "id": "",
+          "display": "flex",
+          "mask": "none",
+          "opacity": "1"
+        },
+        {
+          "visibility": "visible",
+          "id": "",
+          "display": "block",
+          "mask": "none",
+          "opacity": "1"
+        }
+      ]
+    },
+    {
+      "id": "brxe-gilkxu",
+      "rect": {
+        "y": 337,
+        "w": 1000,
+        "x": 452.5,
+        "h": 46.984375
+      },
+      "classes": "brxe-heading",
+      "display": "block",
+      "transform": "none",
+      "opacity": "1",
+      "tag": "H2",
+      "animation": "none",
+      "transitionProperty": "all",
+      "text": "Suborbitální newsletter",
+      "visibility": "visible",
+      "image": null,
+      "transition": "0s",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "id": "brxe-depeaz",
+          "display": "grid",
+          "mask": "none",
+          "opacity": "1"
+        },
+        {
+          "visibility": "visible",
+          "id": "brxe-twqcah",
+          "display": "flex",
+          "mask": "none",
+          "opacity": "1"
+        },
+        {
+          "visibility": "visible",
+          "id": "brx-footer",
+          "display": "block",
+          "mask": "none",
+          "opacity": "1"
+        },
+        {
+          "visibility": "visible",
+          "id": "",
+          "display": "flex",
+          "mask": "none",
+          "opacity": "1"
+        },
+        {
+          "visibility": "visible",
+          "id": "",
+          "display": "block",
+          "mask": "none",
+          "opacity": "1"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "rect": {
+        "y": 0,
+        "w": 0,
+        "x": 0,
+        "h": 0
+      },
+      "classes": "",
+      "display": "none",
+      "transform": "none",
+      "opacity": "1",
+      "tag": "H2",
+      "animation": "none",
+      "transitionProperty": "none",
+      "text": "Dostávejte aktuality v e-mailu",
+      "visibility": "visible",
+      "image": null,
+      "transition": "0s",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "id": "",
+          "display": "block",
+          "mask": "none",
+          "opacity": "1"
+        },
+        {
+          "visibility": "visible",
+          "id": "",
+          "display": "table-cell",
+          "mask": "none",
+          "opacity": "1"
+        },
+        {
+          "visibility": "visible",
+          "id": "",
+          "display": "table",
+          "mask": "none",
+          "opacity": "1"
+        },
+        {
+          "visibility": "visible",
+          "id": "",
+          "display": "block",
+          "mask": "none",
+          "opacity": "1"
+        },
+        {
+          "visibility": "visible",
+          "id": "",
+          "display": "block",
+          "mask": "none",
+          "opacity": "1"
+        },
+        {
+          "visibility": "visible",
+          "id": "ec_form_5-ed07fd6b07ff0199fabc8509f995f058",
+          "display": "block",
+          "mask": "none",
+          "opacity": "1"
+        },
+        {
+          "visibility": "visible",
+          "id": "f-5-ed07fd6b07ff0199fabc8509f995f058",
+          "display": "block",
+          "mask": "none",
+          "opacity": "1"
+        }
+      ]
+    },
+    {
+      "id": "",
+      "rect": {
+        "y": 0,
+        "w": 0,
+        "x": 0,
+        "h": 0
+      },
+      "classes": "",
+      "display": "block",
+      "transform": "none",
+      "opacity": "1",
+      "tag": "H2",
+      "animation": "none",
+      "transitionProperty": "none",
+      "text": "Děkujeme za Váš odběr!",
+      "visibility": "visible",
+      "image": null,
+      "transition": "0s",
+      "ancestors": [
+        {
+          "visibility": "visible",
+          "id": "",
+          "display": "block",
+          "mask": "none",
+          "opacity": "1"
+        },
+        {
+          "visibility": "visible",
+          "id": "",
+          "display": "table-cell",
+          "mask": "none",
+          "opacity": "1"
+        },
+        {
+          "visibility": "visible",
+          "id": "",
+          "display": "none",
+          "mask": "none",
+          "opacity": "1"
+        },
+        {
+          "visibility": "visible",
+          "id": "",
+          "display": "block",
+          "mask": "none",
+          "opacity": "1"
+        },
+        {
+          "visibility": "visible",
+          "id": "",
+          "display": "block",
+          "mask": "none",
+          "opacity": "1"
+        },
+        {
+          "visibility": "visible",
+          "id": "ec_form_5-ed07fd6b07ff0199fabc8509f995f058",
+          "display": "block",
+          "mask": "none",
+          "opacity": "1"
+        },
+        {
+          "visibility": "visible",
+          "id": "f-5-ed07fd6b07ff0199fabc8509f995f058",
+          "display": "block",
+          "mask": "none",
+          "opacity": "1"
+        }
+      ]
+    },
+    {
+      "id": "brxe-ctatit",
+      "rect": {
+        "y": 187.515625,
+        "w": 758.484375,
+        "x": 573.25,
+        "h": 60.890625
+      },
+      "classes": "brxe-heading",
+      "display": "block",
+      "transform": "none",
+      "opacity": "1",
+      "tag": "H2",
+      "animation": "none",
+      "transitionProperty": "all",
+      "text": "Připraveni na start?",
+      "visibility": "hidden",
+      "image": null,
+      "transition": "0s",
+      "ancestors": [
+        {
+          "visibility": "hidden",
+          "id": "brxe-ctaint",
+          "display": "flex",
+          "mask": "none",
+          "opacity": "1"
+        },
+        {
+          "visibility": "hidden",
+          "id": "brxe-etcehj",
+          "display": "block",
+          "mask": "none",
+          "opacity": "1"
+        },
+        {
+          "visibility": "hidden",
+          "id": "",
+          "display": "block",
+          "mask": "none",
+          "opacity": "1"
+        },
+        {
+          "visibility": "hidden",
+          "id": "",
+          "display": "flex",
+          "mask": "none",
+          "opacity": "0"
+        },
+        {
+          "visibility": "visible",
+          "id": "",
+          "display": "flex",
+          "mask": "none",
+          "opacity": "1"
+        },
+        {
+          "visibility": "visible",
+          "id": "",
+          "display": "block",
+          "mask": "none",
+          "opacity": "1"
+        }
+      ]
+    }
+  ],
+  "url": "https://viva.richard-polak.cz/vaclav-krba/",
+  "viewport": {
+    "width": 1920,
+    "dpr": 1,
+    "height": 1080
+  },
+  "title": "Page Not Found - Výkonnostní online marketing - ViVa marketing",
+  "fonts": "loaded",
+  "cookieButtons": [],
+  "documentHeight": 1718,
+  "bodyClass": "error404 wp-theme-bricks wp-child-theme-bricks-child brx-body bricks-is-frontend wp-embed-responsive",
+  "scripts": [
+    "https://viva.richard-polak.cz/wp-content/themes/bricks-child/assets/js/gsap-anim.js?ver=1797242685",
+    "https://viva.richard-polak.cz/wp-content/themes/bricks-child/assets/js/fadeinout.js?ver=1788862712"
+  ]
+}

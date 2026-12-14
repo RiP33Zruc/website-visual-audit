@@ -1,0 +1,385 @@
+{
+  "startedAt": "2026-12-14T10:08:49.663Z",
+  "kind": "actual-desktop-safari",
+  "limitations": [
+    "Hosted macOS is not physical hardware or iOS.",
+    "Only vetted read-only scrolling and necessary-cookie dismissal; submit events blocked after navigation, no network-wide guard.",
+    "No modification of website files or loaded CSS/JS."
+  ],
+  "modes": [
+    {
+      "requested": "no-preference",
+      "defaultsStatus": 0,
+      "defaultsError": "",
+      "browser": {
+        "browserName": "Safari",
+        "browserVersion": "27.2",
+        "platformName": "macOS"
+      },
+      "actual": "no-preference"
+    },
+    {
+      "requested": "reduce",
+      "defaultsStatus": 0,
+      "defaultsError": "",
+      "browser": {
+        "browserName": "Safari",
+        "browserVersion": "27.2",
+        "platformName": "macOS"
+      },
+      "actual": "reduce"
+    }
+  ],
+  "captures": [
+    {
+      "page": "home",
+      "mode": "no-preference",
+      "requested": {
+        "width": 1280,
+        "height": 600
+      },
+      "actual": {
+        "width": 1280,
+        "dpr": 1,
+        "height": 600
+      },
+      "motion": "no-preference",
+      "selector": "#start",
+      "metric": "home-1280x600-no-preference-focus-0.json",
+      "screenshot": "home-1280x600-no-preference-focus-0.png"
+    },
+    {
+      "page": "home",
+      "mode": "no-preference",
+      "requested": {
+        "width": 1280,
+        "height": 600
+      },
+      "actual": {
+        "width": 1280,
+        "dpr": 1,
+        "height": 600
+      },
+      "motion": "no-preference",
+      "selector": "#brxe-nfepqv",
+      "metric": "home-1280x600-no-preference-focus-1.json",
+      "screenshot": "home-1280x600-no-preference-focus-1.png"
+    },
+    {
+      "page": "home",
+      "mode": "no-preference",
+      "requested": {
+        "width": 1440,
+        "height": 900
+      },
+      "actual": {
+        "width": 1440,
+        "dpr": 1,
+        "height": 900
+      },
+      "motion": "no-preference",
+      "selector": "#start",
+      "metric": "home-1440x900-no-preference-focus-0.json",
+      "screenshot": "home-1440x900-no-preference-focus-0.png"
+    },
+    {
+      "page": "home",
+      "mode": "no-preference",
+      "requested": {
+        "width": 1440,
+        "height": 900
+      },
+      "actual": {
+        "width": 1440,
+        "dpr": 1,
+        "height": 900
+      },
+      "motion": "no-preference",
+      "selector": "#brxe-nfepqv",
+      "metric": "home-1440x900-no-preference-focus-1.json",
+      "screenshot": "home-1440x900-no-preference-focus-1.png"
+    },
+    {
+      "page": "home",
+      "mode": "no-preference",
+      "requested": {
+        "width": 1920,
+        "height": 1080
+      },
+      "actual": {
+        "width": 1920,
+        "dpr": 1,
+        "height": 1080
+      },
+      "motion": "no-preference",
+      "selector": "#start",
+      "metric": "home-1920x1080-no-preference-focus-0.json",
+      "screenshot": "home-1920x1080-no-preference-focus-0.png"
+    },
+    {
+      "page": "home",
+      "mode": "no-preference",
+      "requested": {
+        "width": 1920,
+        "height": 1080
+      },
+      "actual": {
+        "width": 1920,
+        "dpr": 1,
+        "height": 1080
+      },
+      "motion": "no-preference",
+      "selector": "#brxe-nfepqv",
+      "metric": "home-1920x1080-no-preference-focus-1.json",
+      "screenshot": "home-1920x1080-no-preference-focus-1.png"
+    },
+    {
+      "page": "about",
+      "mode": "no-preference",
+      "requested": {
+        "width": 1280,
+        "height": 600
+      },
+      "actual": {
+        "width": 1280,
+        "dpr": 1,
+        "height": 600
+      },
+      "motion": "no-preference",
+      "selector": "#brxe-lqfpqz",
+      "metric": "about-1280x600-no-preference-focus-0.json",
+      "screenshot": "about-1280x600-no-preference-focus-0.png"
+    },
+    {
+      "page": "about",
+      "mode": "no-preference",
+      "requested": {
+        "width": 1440,
+        "height": 900
+      },
+      "actual": {
+        "width": 1440,
+        "dpr": 1,
+        "height": 900
+      },
+      "motion": "no-preference",
+      "selector": "#brxe-lqfpqz",
+      "metric": "about-1440x900-no-preference-focus-0.json",
+      "screenshot": "about-1440x900-no-preference-focus-0.png"
+    },
+    {
+      "page": "about",
+      "mode": "no-preference",
+      "requested": {
+        "width": 1920,
+        "height": 1080
+      },
+      "actual": {
+        "width": 1920,
+        "dpr": 1,
+        "height": 1080
+      },
+      "motion": "no-preference",
+      "selector": "#brxe-lqfpqz",
+      "metric": "about-1920x1080-no-preference-focus-0.json",
+      "screenshot": "about-1920x1080-no-preference-focus-0.png"
+    },
+    {
+      "page": "home",
+      "mode": "reduce",
+      "requested": {
+        "width": 1280,
+        "height": 600
+      },
+      "actual": {
+        "width": 1280,
+        "dpr": 1,
+        "height": 600
+      },
+      "motion": "reduce",
+      "selector": "#start",
+      "metric": "home-1280x600-reduce-focus-0.json",
+      "screenshot": "home-1280x600-reduce-focus-0.png"
+    },
+    {
+      "page": "home",
+      "mode": "reduce",
+      "requested": {
+        "width": 1280,
+        "height": 600
+      },
+      "actual": {
+        "width": 1280,
+        "dpr": 1,
+        "height": 600
+      },
+      "motion": "reduce",
+      "selector": "#brxe-nfepqv",
+      "metric": "home-1280x600-reduce-focus-1.json",
+      "screenshot": "home-1280x600-reduce-focus-1.png"
+    },
+    {
+      "page": "home",
+      "mode": "reduce",
+      "requested": {
+        "width": 1440,
+        "height": 900
+      },
+      "actual": {
+        "width": 1440,
+        "dpr": 1,
+        "height": 900
+      },
+      "motion": "reduce",
+      "selector": "#start",
+      "metric": "home-1440x900-reduce-focus-0.json",
+      "screenshot": "home-1440x900-reduce-focus-0.png"
+    },
+    {
+      "page": "home",
+      "mode": "reduce",
+      "requested": {
+        "width": 1440,
+        "height": 900
+      },
+      "actual": {
+        "width": 1440,
+        "dpr": 1,
+        "height": 900
+      },
+      "motion": "reduce",
+      "selector": "#brxe-nfepqv",
+      "metric": "home-1440x900-reduce-focus-1.json",
+      "screenshot": "home-1440x900-reduce-focus-1.png"
+    },
+    {
+      "page": "home",
+      "mode": "reduce",
+      "requested": {
+        "width": 1920,
+        "height": 1080
+      },
+      "actual": {
+        "width": 1920,
+        "dpr": 1,
+        "height": 1080
+      },
+      "motion": "reduce",
+      "selector": "#start",
+      "metric": "home-1920x1080-reduce-focus-0.json",
+      "screenshot": "home-1920x1080-reduce-focus-0.png"
+    },
+    {
+      "page": "home",
+      "mode": "reduce",
+      "requested": {
+        "width": 1920,
+        "height": 1080
+      },
+      "actual": {
+        "width": 1920,
+        "dpr": 1,
+        "height": 1080
+      },
+      "motion": "reduce",
+      "selector": "#brxe-nfepqv",
+      "metric": "home-1920x1080-reduce-focus-1.json",
+      "screenshot": "home-1920x1080-reduce-focus-1.png"
+    },
+    {
+      "page": "about",
+      "mode": "reduce",
+      "requested": {
+        "width": 1280,
+        "height": 600
+      },
+      "actual": {
+        "width": 1280,
+        "dpr": 1,
+        "height": 600
+      },
+      "motion": "reduce",
+      "selector": "#brxe-lqfpqz",
+      "metric": "about-1280x600-reduce-focus-0.json",
+      "screenshot": "about-1280x600-reduce-focus-0.png"
+    },
+    {
+      "page": "about",
+      "mode": "reduce",
+      "requested": {
+        "width": 1440,
+        "height": 900
+      },
+      "actual": {
+        "width": 1440,
+        "dpr": 1,
+        "height": 900
+      },
+      "motion": "reduce",
+      "selector": "#brxe-lqfpqz",
+      "metric": "about-1440x900-reduce-focus-0.json",
+      "screenshot": "about-1440x900-reduce-focus-0.png"
+    },
+    {
+      "page": "about",
+      "mode": "reduce",
+      "requested": {
+        "width": 1920,
+        "height": 1080
+      },
+      "actual": {
+        "width": 1920,
+        "dpr": 1,
+        "height": 1080
+      },
+      "motion": "reduce",
+      "selector": "#brxe-lqfpqz",
+      "metric": "about-1920x1080-reduce-focus-0.json",
+      "screenshot": "about-1920x1080-reduce-focus-0.png"
+    }
+  ],
+  "errors": [
+    {
+      "page": "krba",
+      "width": 1280,
+      "mode": "no-preference",
+      "missingSelector": "#brxe-yrjedn"
+    },
+    {
+      "page": "krba",
+      "width": 1440,
+      "mode": "no-preference",
+      "missingSelector": "#brxe-yrjedn"
+    },
+    {
+      "page": "krba",
+      "width": 1920,
+      "mode": "no-preference",
+      "missingSelector": "#brxe-yrjedn"
+    },
+    {
+      "page": "krba",
+      "width": 1280,
+      "mode": "reduce",
+      "missingSelector": "#brxe-yrjedn"
+    },
+    {
+      "page": "krba",
+      "width": 1440,
+      "mode": "reduce",
+      "missingSelector": "#brxe-yrjedn"
+    },
+    {
+      "page": "krba",
+      "width": 1920,
+      "mode": "reduce",
+      "missingSelector": "#brxe-yrjedn"
+    }
+  ],
+  "asset": {
+    "url": "https://viva.richard-polak.cz/wp-content/themes/bricks-child/assets/js/gsap-anim.js?ver=1788862712",
+    "status": 200,
+    "sha256": "3bd46af3e908c6affa1387a8770bf0d1560205472acca4b03526a5776d37dbcc"
+  },
+  "finishedAt": "2026-12-14T10:14:51.304Z"
+}
