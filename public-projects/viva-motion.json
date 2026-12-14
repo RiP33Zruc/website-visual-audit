@@ -1,0 +1,9 @@
+{
+  "publicationConsent": true,
+  "viewports": [[1280,600],[1440,900],[1920,1080]],
+  "pages": [
+    {"key":"home","url":"https://viva.richard-polak.cz/","selectors":["#start","#brxe-nfepqv"],"scriptUrl":"https://viva.richard-polak.cz/wp-content/themes/bricks-child/assets/js/gsap-anim.js?ver=1788862712"},
+    {"key":"about","url":"https://viva.richard-polak.cz/o-nas/","selectors":["#brxe-lqfpqz"]},
+    {"key":"krba","url":"https://viva.richard-polak.cz/vaclav-krba/","selectors":["#brxe-yrjedn"]}
+  ]
+}
