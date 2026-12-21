@@ -1,0 +1,163 @@
+{
+  "page": "home",
+  "profile": "safari-1440x1000-d1",
+  "state": "native-last",
+  "testKind": "real-desktop-safari-pointer-slider-pair",
+  "physicalDevice": false,
+  "measure": {
+    "index": 2,
+    "otherScroll": 0,
+    "prevDisabled": false,
+    "otherMax": 814,
+    "viewport": {
+      "width": 1440,
+      "dpr": 1,
+      "height": 1000
+    },
+    "fonts": "loaded",
+    "reducedMotion": true,
+    "nextDisabled": true,
+    "otherPrevDisabled": "true",
+    "cookieVisible": false,
+    "track": {
+      "y": 176.375,
+      "w": 1245,
+      "x": 90,
+      "h": 573.5
+    },
+    "otherNextDisabled": "false",
+    "cards": [
+      {
+        "x": -698,
+        "images": [
+          {
+            "naturalWidth": 851,
+            "complete": true
+          }
+        ],
+        "y": 176.375,
+        "h": 573.5,
+        "copy": {
+          "h": 67.171875,
+          "clamp": "3",
+          "lineHeight": 22.4
+        },
+        "text": "Jak ViVa marketing pomáhá budovat značku Krajinská27 – Případová studieSpolupráce mezi námi a Krajinskou 27 stojí na jednoduchém principu: ukázat lidem podnik takový, jaký skutečně je, živý, autentický, výjimečný a plný atmosféry. Nejde jen…Případová studiePřečíst článek",
+        "links": [
+          "https://viva.richard-polak.cz/jak-viva-marketing-pomaha-budovat-znacku-krajinska27-pripadova-studie/",
+          "https://viva.richard-polak.cz/jak-viva-marketing-pomaha-budovat-znacku-krajinska27-pripadova-studie/",
+          "https://viva.richard-polak.cz/category/pripadova-studie/",
+          "https://viva.richard-polak.cz/jak-viva-marketing-pomaha-budovat-znacku-krajinska27-pripadova-studie/"
+        ],
+        "w": 379
+      },
+      {
+        "x": -291,
+        "images": [
+          {
+            "naturalWidth": 851,
+            "complete": true
+          }
+        ],
+        "y": 176.375,
+        "h": 573.5,
+        "copy": {
+          "h": 67.171875,
+          "clamp": "3",
+          "lineHeight": 22.4
+        },
+        "text": "Střecha Budějc – 200% nárůst v obratu | Případová studieStřecha Budějc je výjimečný prostor v centru Českých Budějovic s výhledem na celé město. Klient nás oslovil s jasným cílem – proměnit silný produkt v…Případová studiePřečíst článek",
+        "links": [
+          "https://viva.richard-polak.cz/strecha-budejc-200-narust-v-obratu-pripadova-studie/",
+          "https://viva.richard-polak.cz/strecha-budejc-200-narust-v-obratu-pripadova-studie/",
+          "https://viva.richard-polak.cz/category/pripadova-studie/",
+          "https://viva.richard-polak.cz/strecha-budejc-200-narust-v-obratu-pripadova-studie/"
+        ],
+        "w": 379
+      },
+      {
+        "x": 116,
+        "images": [
+          {
+            "naturalWidth": 851,
+            "complete": true
+          }
+        ],
+        "y": 176.375,
+        "h": 573.5,
+        "copy": {
+          "h": 67.171875,
+          "clamp": "3",
+          "lineHeight": 22.4
+        },
+        "text": "Proč je marketingová agentura lepší volbou pro správu kampaní než Shoptet kampaně?Každý dnes bojuje o pozornost zákazníků a proto je kvalitní správa kampaní naprosto zásadní. Shoptet, populární e-commerce platforma, nabízí možnost správy kampaní přímo ve svém…Případová studiePřečíst článek",
+        "links": [
+          "https://viva.richard-polak.cz/shoptet-kampane-vs-agentura/",
+          "https://viva.richard-polak.cz/shoptet-kampane-vs-agentura/",
+          "https://viva.richard-polak.cz/category/pripadova-studie/",
+          "https://viva.richard-polak.cz/shoptet-kampane-vs-agentura/"
+        ],
+        "w": 379
+      },
+      {
+        "x": 523,
+        "images": [
+          {
+            "naturalWidth": 851,
+            "complete": true
+          }
+        ],
+        "y": 176.375,
+        "h": 573.5,
+        "copy": {
+          "h": 67.171875,
+          "clamp": "3",
+          "lineHeight": 22.4
+        },
+        "text": "Jak jsme 4x zvýšili organickou návštěvnost bezkarbonu.czKlient bezkarbonu.cz je společnost specializující se na vodíkovou dekarbonizaci motorů. Tato inovativní technologie pomáhá odstranit karbonové usazeniny v motoru, díky tomu zvyšovat jeho výkon a…Případová studiePřečíst článek",
+        "links": [
+          "https://viva.richard-polak.cz/jak-jsme-4x-zvysili-organickou-navstevnost-bezkarbonu-cz/",
+          "https://viva.richard-polak.cz/jak-jsme-4x-zvysili-organickou-navstevnost-bezkarbonu-cz/",
+          "https://viva.richard-polak.cz/category/pripadova-studie/",
+          "https://viva.richard-polak.cz/jak-jsme-4x-zvysili-organickou-navstevnost-bezkarbonu-cz/"
+        ],
+        "w": 379
+      },
+      {
+        "x": 930,
+        "images": [
+          {
+            "naturalWidth": 850,
+            "complete": true
+          }
+        ],
+        "y": 176.375,
+        "h": 573.5,
+        "copy": {
+          "h": 67.171875,
+          "clamp": "3",
+          "lineHeight": 22.4
+        },
+        "text": "Jedinečná byznysová konference v Č. Budějovicích, BYZON 2024 – online marketingLetos se nám poštěstilo být u 2. ročníku byznysové konference BYZON, která je jedinečnou konferencí svého tipu v našem rodném městě, tady v Českých Budějovicích.…Případová studiePřečíst článek",
+        "links": [
+          "https://viva.richard-polak.cz/jedinecna-byznysova-konference-v-c-budejovicich-byzon-2024-online-marketing/",
+          "https://viva.richard-polak.cz/jedinecna-byznysova-konference-v-c-budejovicich-byzon-2024-online-marketing/",
+          "https://viva.richard-polak.cz/category/pripadova-studie/",
+          "https://viva.richard-polak.cz/jedinecna-byznysova-konference-v-c-budejovicich-byzon-2024-online-marketing/"
+        ],
+        "w": 379
+      }
+    ]
+  },
+  "checks": {
+    "viewport": true,
+    "ready": true,
+    "contentUnchanged": true,
+    "clamp": true,
+    "images": true,
+    "endDisabled": true,
+    "lastVisible": true,
+    "otherStill": true
+  },
+  "screenshot": "slider-pairs/home/safari-1440x1000-d1/case-comparison-native-last.png"
+}
