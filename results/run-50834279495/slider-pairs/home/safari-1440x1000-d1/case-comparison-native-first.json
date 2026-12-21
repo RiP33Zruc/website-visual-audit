@@ -1,0 +1,179 @@
+{
+  "page": "home",
+  "profile": "safari-1440x1000-d1",
+  "state": "native-first",
+  "testKind": "real-desktop-safari-pointer-slider-pair",
+  "physicalDevice": false,
+  "gesture": null,
+  "measure": {
+    "dragEnabled": true,
+    "index": 0,
+    "otherScroll": 0,
+    "prevDisabled": true,
+    "otherMax": 814,
+    "viewport": {
+      "width": 1440,
+      "dpr": 1,
+      "height": 1000
+    },
+    "fonts": "loaded",
+    "reducedMotion": true,
+    "nextDisabled": false,
+    "otherPrevDisabled": "true",
+    "cookieVisible": false,
+    "track": {
+      "y": 176.375,
+      "w": 1245,
+      "x": 90,
+      "h": 573.5
+    },
+    "otherNextDisabled": "false",
+    "listTransform": "matrix(1, 0, 0, 1, 0, 0)",
+    "cards": [
+      {
+        "x": 116,
+        "images": [
+          {
+            "loading": "eager",
+            "naturalWidth": 851,
+            "dataSrc": null,
+            "complete": true,
+            "src": "https://viva.richard-polak.cz/wp-content/uploads/2026/03/Pripadova-studie-marketing-Krajinska-27.png"
+          }
+        ],
+        "y": 176.375,
+        "h": 573.5,
+        "copy": {
+          "h": 67.171875,
+          "clamp": "3",
+          "lineHeight": 22.4
+        },
+        "text": "Jak ViVa marketing pomáhá budovat značku Krajinská27 – Případová studieSpolupráce mezi námi a Krajinskou 27 stojí na jednoduchém principu: ukázat lidem podnik takový, jaký skutečně je, živý, autentický, výjimečný a plný atmosféry. Nejde jen…Případová studiePřečíst článek",
+        "links": [
+          "https://viva.richard-polak.cz/jak-viva-marketing-pomaha-budovat-znacku-krajinska27-pripadova-studie/",
+          "https://viva.richard-polak.cz/jak-viva-marketing-pomaha-budovat-znacku-krajinska27-pripadova-studie/",
+          "https://viva.richard-polak.cz/category/pripadova-studie/",
+          "https://viva.richard-polak.cz/jak-viva-marketing-pomaha-budovat-znacku-krajinska27-pripadova-studie/"
+        ],
+        "w": 379
+      },
+      {
+        "x": 523,
+        "images": [
+          {
+            "loading": "eager",
+            "naturalWidth": 851,
+            "dataSrc": null,
+            "complete": true,
+            "src": "https://viva.richard-polak.cz/wp-content/uploads/2025/11/Strecha-Budejc-marketingova-pripadova-studie.png"
+          }
+        ],
+        "y": 176.375,
+        "h": 573.5,
+        "copy": {
+          "h": 67.171875,
+          "clamp": "3",
+          "lineHeight": 22.4
+        },
+        "text": "Střecha Budějc – 200% nárůst v obratu | Případová studieStřecha Budějc je výjimečný prostor v centru Českých Budějovic s výhledem na celé město. Klient nás oslovil s jasným cílem – proměnit silný produkt v…Případová studiePřečíst článek",
+        "links": [
+          "https://viva.richard-polak.cz/strecha-budejc-200-narust-v-obratu-pripadova-studie/",
+          "https://viva.richard-polak.cz/strecha-budejc-200-narust-v-obratu-pripadova-studie/",
+          "https://viva.richard-polak.cz/category/pripadova-studie/",
+          "https://viva.richard-polak.cz/strecha-budejc-200-narust-v-obratu-pripadova-studie/"
+        ],
+        "w": 379
+      },
+      {
+        "x": 930,
+        "images": [
+          {
+            "loading": "eager",
+            "naturalWidth": 851,
+            "dataSrc": null,
+            "complete": true,
+            "src": "https://viva.richard-polak.cz/wp-content/uploads/2024/11/Shoptet-kampane-vs-marketingova-agentura.png"
+          }
+        ],
+        "y": 176.375,
+        "h": 573.5,
+        "copy": {
+          "h": 67.171875,
+          "clamp": "3",
+          "lineHeight": 22.4
+        },
+        "text": "Proč je marketingová agentura lepší volbou pro správu kampaní než Shoptet kampaně?Každý dnes bojuje o pozornost zákazníků a proto je kvalitní správa kampaní naprosto zásadní. Shoptet, populární e-commerce platforma, nabízí možnost správy kampaní přímo ve svém…Případová studiePřečíst článek",
+        "links": [
+          "https://viva.richard-polak.cz/shoptet-kampane-vs-agentura/",
+          "https://viva.richard-polak.cz/shoptet-kampane-vs-agentura/",
+          "https://viva.richard-polak.cz/category/pripadova-studie/",
+          "https://viva.richard-polak.cz/shoptet-kampane-vs-agentura/"
+        ],
+        "w": 379
+      },
+      {
+        "x": 1337,
+        "images": [
+          {
+            "loading": "eager",
+            "naturalWidth": 851,
+            "dataSrc": null,
+            "complete": true,
+            "src": "https://viva.richard-polak.cz/wp-content/uploads/2024/10/Kreslici-platno-74.png"
+          }
+        ],
+        "y": 176.375,
+        "h": 573.5,
+        "copy": {
+          "h": 67.171875,
+          "clamp": "3",
+          "lineHeight": 22.4
+        },
+        "text": "Jak jsme 4x zvýšili organickou návštěvnost bezkarbonu.czKlient bezkarbonu.cz je společnost specializující se na vodíkovou dekarbonizaci motorů. Tato inovativní technologie pomáhá odstranit karbonové usazeniny v motoru, díky tomu zvyšovat jeho výkon a…Případová studiePřečíst článek",
+        "links": [
+          "https://viva.richard-polak.cz/jak-jsme-4x-zvysili-organickou-navstevnost-bezkarbonu-cz/",
+          "https://viva.richard-polak.cz/jak-jsme-4x-zvysili-organickou-navstevnost-bezkarbonu-cz/",
+          "https://viva.richard-polak.cz/category/pripadova-studie/",
+          "https://viva.richard-polak.cz/jak-jsme-4x-zvysili-organickou-navstevnost-bezkarbonu-cz/"
+        ],
+        "w": 379
+      },
+      {
+        "x": 1744,
+        "images": [
+          {
+            "loading": "eager",
+            "naturalWidth": 850,
+            "dataSrc": null,
+            "complete": true,
+            "src": "https://viva.richard-polak.cz/wp-content/uploads/2024/09/Marketing-pro-BYZON-konferenci.png"
+          }
+        ],
+        "y": 176.375,
+        "h": 573.5,
+        "copy": {
+          "h": 67.171875,
+          "clamp": "3",
+          "lineHeight": 22.4
+        },
+        "text": "Jedinečná byznysová konference v Č. Budějovicích, BYZON 2024 – online marketingLetos se nám poštěstilo být u 2. ročníku byznysové konference BYZON, která je jedinečnou konferencí svého tipu v našem rodném městě, tady v Českých Budějovicích.…Případová studiePřečíst článek",
+        "links": [
+          "https://viva.richard-polak.cz/jedinecna-byznysova-konference-v-c-budejovicich-byzon-2024-online-marketing/",
+          "https://viva.richard-polak.cz/jedinecna-byznysova-konference-v-c-budejovicich-byzon-2024-online-marketing/",
+          "https://viva.richard-polak.cz/category/pripadova-studie/",
+          "https://viva.richard-polak.cz/jedinecna-byznysova-konference-v-c-budejovicich-byzon-2024-online-marketing/"
+        ],
+        "w": 379
+      }
+    ]
+  },
+  "checks": {
+    "viewport": true,
+    "ready": true,
+    "contentUnchanged": true,
+    "clamp": true,
+    "images": true,
+    "returned": true
+  },
+  "screenshot": "slider-pairs/home/safari-1440x1000-d1/case-comparison-native-first.png"
+}

@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "project": "viva-native-study-slider-20261221",
+  "createdAt": "2026-12-21T15:28:56.797Z",
+  "toolVersion": "0.3.0",
+  "methodHash": "17e8be2a11570ece4946596c156e1c3b406cd7724a77dec5bc9f47a1b6d844e2",
+  "configHash": "4d02ba6b80d58a230b8b7198015f8510c0826141fa98bce4fbe08d347b4f8626",
+  "testKind": "real-desktop-safari",
+  "focus": null,
+  "mode": "focused",
+  "physicalDevice": false,
+  "readOnly": true,
+  "publication": "approved-public",
+  "planned": [
+    {
+      "page": "home",
+      "url": "https://viva.richard-polak.cz/",
+      "profile": "safari-640x1000-d1",
+      "kind": "base"
+    },
+    {
+      "page": "home",
+      "url": "https://viva.richard-polak.cz/",
+      "profile": "safari-820x1000-d1",
+      "kind": "base"
+    },
+    {
+      "page": "home",
+      "url": "https://viva.richard-polak.cz/",
+      "profile": "safari-1440x1000-d1",
+      "kind": "base"
+    }
+  ],
+  "browserVersions": {
+    "safari": "27.2"
+  },
+  "limitations": [
+    "Actual desktop Safari through SafariDriver; hosted macOS is not a physical Mac/Retina test.",
+    "No mobile Safari/iOS/iPadOS verified.",
+    "Submit listener after navigation and vetted read-only actions; no network-wide POST interception as in Playwright.",
+    "No form scenarios, uploads or arbitrary actions in the native runner. Cookie action must be approved and non-mutating.",
+    "Viewport screenshot is not an exhaustive video/animation/accessibility test."
+  ],
+  "config": {
+    "schemaVersion": 1,
+    "project": "viva-native-study-slider-20261221",
+    "baseUrl": "https://viva.richard-polak.cz",
+    "scope": {
+      "pages": [
+        {
+          "key": "home",
+          "path": "/",
+          "components": [
+            "native-study-slider",
+            "original-study-slider"
+          ]
+        }
+      ],
+      "targeted": [
+        {
+          "page": "home",
+          "selectors": [
+            "#brxe-artgrd",
+            "#brxe-ncssld"
+          ]
+        }
+      ]
+    },
+    "matrix": {
+      "preset": "smoke",
+      "engines": [
+        "chromium",
+        "firefox",
+        "webkit"
+      ],
+      "safari": [
+        [
+          640,
+          1000
+        ],
+        [
+          820,
+          1000
+        ],
+        [
+          1440,
+          1000
+        ]
+      ]
+    },
+    "selectors": {
+      "regions": [
+        "#pripadovky",
+        "#pripadovky-native"
+      ],
+      "containers": [
+        "#brxe-artgrd",
+        "#brxe-ncssld"
+      ],
+      "sharedTags": [],
+      "cookieNecessary": ".mhcookie-banner.mhcookie-show .mhcookie-accept-required"
+    },
+    "design": {
+      "contextFiles": [],
+      "requirements": [
+        "Native slider arrows, start/end states and native pointer dragging work.",
+        "Original and native sliders stay independent.",
+        "Native excerpts remain clamped to three lines."
+      ],
+      "intentionalEffects": []
+    },
+    "scenarios": [],
+    "exceptions": [],
+    "readiness": {
+      "settleMs": 1800,
+      "imagesTimeoutMs": 3000,
+      "maxScrollHeight": 30000
+    },
+    "output": {
+      "directory": "./runs",
+      "publish": "approved-public"
+    },
+    "remoteSafari": {
+      "enabled": true,
+      "publicationConsent": true,
+      "reason": "User-approved native Safari pointer and slider independence regression; no website edits."
+    },
+    "specialization": null,
+    "limitations": [
+      "Actual desktop Safari native pointer drag, not physical iPhone touch.",
+      "No website edits or form submissions.",
+      "Settled screenshots do not certify every animation frame or reproduce the original iPhone complaint."
+    ],
+    "nativeSliderPairs": [
+      {
+        "key": "case-comparison",
+        "pages": [
+          "home"
+        ],
+        "slider": "#brxe-ncssld",
+        "instance": "ncssld",
+        "otherTrack": "#brxe-artgrd",
+        "otherPrev": "#brxe-artprv",
+        "otherNext": "#brxe-artnxt",
+        "cycles": 3
+      }
+    ]
+  },
+  "platform": "macOS"
+}
