@@ -2,7 +2,7 @@
 // Derived from the successful native batch/focused pilots. Actual SafariDriver.
 const fs=require('fs'),path=require('path'),{Builder,By}=require('selenium-webdriver'),P=require('./project.cjs'),inspect=require('./dom-audit.cjs'),measure=require('./measure.cjs');
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
-async function safari(a){const p=P.load(a.config),remote=!!process.env.GITHUB_ACTIONS;require('./safari-hover.cjs').validate(p.config);
+async function safari(a){const p=P.load(a.config),remote=!!process.env.GITHUB_ACTIONS;require('./safari-hover.cjs').validate(p.config);require('./safari-slider-pair.cjs').validate(p.config);
  if(process.platform!=='darwin')throw Error('Real Safari requires macOS; Windows WebKit is not a substitute');
  if(remote){if(process.env.GITHUB_REPOSITORY!=='RiP33Zruc/website-visual-audit'||process.env.PUBLIC_AUDIT_CONSENT!=='true')throw Error('Public repository and explicit publication consent required');if(!p.config.remoteSafari?.enabled||p.config.remoteSafari.publicationConsent!==true||p.config.output?.publish!=='approved-public')throw Error('Manifest must approve public screenshots/metrics');for(const page of p.pages){const u=new URL(page.url);if(u.protocol!=='https:'||u.search)throw Error('Remote targets must be public HTTPS without query strings');}if(p.config.design?.contextFiles?.length)throw Error('No private context files in public CI');}
  const pages=P.selection(p,{...a,engine:undefined,profiles:undefined}).pages,profiles=(p.config.matrix?.safari||[[1280,600],[1440,900],[1920,1080]]).map(v=>P.profile({engine:'safari',width:v[0],height:v[1],dpr:1}));
@@ -22,6 +22,7 @@ async function safari(a){const p=P.load(a.config),remote=!!process.env.GITHUB_AC
    const missing=m.media.filter(i=>i.tag==='IMG'&&(!i.complete||!i.naturalWidth));Object.assign(m,{page:item.key,profile,state,testKind:'real-desktop-safari',physicalDevice:false,configHash:p.hash,methodHash:run.manifest.methodHash,checkedAt:new Date().toISOString(),screenshot:path.relative(run.root,stem+'.png').replaceAll('\\','/'),screenshotSha256:P.hash(fs.readFileSync(stem+'.png')),capture:{fullPage:false,scrollY:y,cssPixelScale:true,animations:'natural'},readiness:{fonts:m.fonts,cookieVisible:m.cookieVisible,unsettledMedia:missing.map(i=>i.id||i.src),status:m.fonts==='loaded'&&!m.cookieVisible&&!missing.length?'ready':'needs-readiness-recheck'}});delete m.rules;P.write(stem+'.json',m);P.append(path.join(run.root,'coverage.jsonl'),{page:item.key,url:item.url,profile:profile.id,state:y===0?'default':state,status:'captured',kind:'native-viewport',metric:path.relative(run.root,stem+'.json').replaceAll('\\','/'),screenshot:m.screenshot,readiness:m.readiness.status});
   }
   await require('./safari-hover.cjs').run(driver,p,item,profile,run);
+  await require('./safari-slider-pair.cjs').run(driver,p,item,profile,run);
   console.log(item.key,profile.id,'executed');
  }catch(e){failures++;P.append(path.join(run.root,'coverage.jsonl'),{page:item.key,profile:profile.id,status:'failed',error:e.message});console.error(e.message);}}
  }finally{await driver?.quit();}return {run:run.root,failures};}

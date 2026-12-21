@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "project": "viva-native-study-slider-20261221",
+  "baseUrl": "https://viva.richard-polak.cz",
+  "scope": {
+    "pages": [
+      {
+        "key": "home",
+        "path": "/",
+        "components": [
+          "native-study-slider",
+          "original-study-slider"
+        ]
+      }
+    ],
+    "targeted": [
+      {
+        "page": "home",
+        "selectors": [
+          "#brxe-artgrd",
+          "#brxe-ncssld"
+        ]
+      }
+    ]
+  },
+  "matrix": {
+    "preset": "smoke",
+    "engines": [
+      "chromium",
+      "firefox",
+      "webkit"
+    ],
+    "safari": [
+      [
+        640,
+        1000
+      ],
+      [
+        820,
+        1000
+      ],
+      [
+        1440,
+        1000
+      ]
+    ]
+  },
+  "selectors": {
+    "regions": [
+      "#pripadovky",
+      "#pripadovky-native"
+    ],
+    "containers": [
+      "#brxe-artgrd",
+      "#brxe-ncssld"
+    ],
+    "sharedTags": [],
+    "cookieNecessary": ".mhcookie-banner.mhcookie-show .mhcookie-accept-required"
+  },
+  "design": {
+    "contextFiles": [],
+    "requirements": [
+      "Native slider arrows, start/end states and native pointer dragging work.",
+      "Original and native sliders stay independent.",
+      "Native excerpts remain clamped to three lines."
+    ],
+    "intentionalEffects": []
+  },
+  "scenarios": [],
+  "exceptions": [],
+  "readiness": {
+    "settleMs": 1800,
+    "imagesTimeoutMs": 3000,
+    "maxScrollHeight": 30000
+  },
+  "output": {
+    "directory": "./runs",
+    "publish": "approved-public"
+  },
+  "remoteSafari": {
+    "enabled": true,
+    "publicationConsent": true,
+    "reason": "User-approved native Safari pointer and slider independence regression; no website edits."
+  },
+  "specialization": null,
+  "limitations": [
+    "Actual desktop Safari native pointer drag, not physical iPhone touch.",
+    "No website edits or form submissions.",
+    "Settled screenshots do not certify every animation frame or reproduce the original iPhone complaint."
+  ],
+  "nativeSliderPairs": [
+    {
+      "key": "case-comparison",
+      "pages": [
+        "home"
+      ],
+      "slider": "#brxe-ncssld",
+      "instance": "ncssld",
+      "otherTrack": "#brxe-artgrd",
+      "otherPrev": "#brxe-artprv",
+      "otherNext": "#brxe-artnxt",
+      "cycles": 3
+    }
+  ]
+}
