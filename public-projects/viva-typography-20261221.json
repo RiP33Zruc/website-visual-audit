@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "project": "viva-typography-20261221",
+  "baseUrl": "https://viva.richard-polak.cz",
+  "scope": {
+    "pages": [
+      {
+        "key": "home",
+        "path": "/",
+        "template": "typography-regression",
+        "exclude": [
+          "#brxe-csbody",
+          "#brxe-mlqqzk"
+        ],
+        "components": [
+          "headings"
+        ]
+      },
+      {
+        "key": "about",
+        "path": "/o-nas/",
+        "template": "typography-regression",
+        "exclude": [
+          "#brxe-csbody",
+          "#brxe-mlqqzk"
+        ],
+        "components": [
+          "headings"
+        ]
+      },
+      {
+        "key": "career",
+        "path": "/kariera/",
+        "template": "typography-regression",
+        "exclude": [
+          "#brxe-csbody",
+          "#brxe-mlqqzk"
+        ],
+        "components": [
+          "headings"
+        ]
+      },
+      {
+        "key": "contact",
+        "path": "/kontakty/",
+        "template": "typography-regression",
+        "exclude": [
+          "#brxe-csbody",
+          "#brxe-mlqqzk"
+        ],
+        "components": [
+          "headings"
+        ]
+      },
+      {
+        "key": "blog",
+        "path": "/blog/",
+        "template": "typography-regression",
+        "exclude": [
+          "#brxe-csbody",
+          "#brxe-mlqqzk"
+        ],
+        "components": [
+          "headings"
+        ]
+      },
+      {
+        "key": "study",
+        "path": "/jak-viva-marketing-pomaha-budovat-znacku-krajinska27-pripadova-studie/",
+        "template": "typography-regression",
+        "exclude": [
+          "#brxe-csbody",
+          "#brxe-mlqqzk"
+        ],
+        "components": [
+          "headings"
+        ]
+      },
+      {
+        "key": "article",
+        "path": "/nase-recenze-reference-a-pr-obsah/",
+        "template": "typography-regression",
+        "exclude": [
+          "#brxe-csbody",
+          "#brxe-mlqqzk"
+        ],
+        "components": [
+          "headings"
+        ]
+      },
+      {
+        "key": "long-shoptet",
+        "path": "/shoptet-kampane-vs-agentura/",
+        "template": "typography-regression",
+        "exclude": [
+          "#brxe-csbody",
+          "#brxe-mlqqzk"
+        ],
+        "components": [
+          "headings"
+        ]
+      },
+      {
+        "key": "long-dph",
+        "path": "/nejste-platcem-dph-a-mate-reklamu-na-internetu-stavate-se-indetifikovanou-osobou/",
+        "template": "typography-regression",
+        "exclude": [
+          "#brxe-csbody",
+          "#brxe-mlqqzk"
+        ],
+        "components": [
+          "headings"
+        ]
+      }
+    ],
+    "targeted": [
+      {
+        "page": "home",
+        "selectors": [
+          "#brxe-jgolhd",
+          "#brxe-cudpoj"
+        ]
+      },
+      {
+        "page": "about",
+        "selectors": [
+          "#brxe-crewti",
+          "#brxe-ogfzoi"
+        ]
+      },
+      {
+        "page": "career",
+        "selectors": [
+          "#brxe-bzib3p",
+          "#brxe-zovgli"
+        ]
+      },
+      {
+        "page": "contact",
+        "selectors": [
+          "#brxe-iizwfm",
+          "#brxe-cntttl"
+        ]
+      },
+      {
+        "page": "blog",
+        "selectors": [
+          "#brxe-rputht",
+          "#brxe-blfeat h2"
+        ]
+      },
+      {
+        "page": "study",
+        "selectors": [
+          "#brxe-cshtit"
+        ]
+      },
+      {
+        "page": "article",
+        "selectors": [
+          "#brxe-sivene"
+        ]
+      },
+      {
+        "page": "long-shoptet",
+        "selectors": [
+          "#brxe-cshtit"
+        ]
+      },
+      {
+        "page": "long-dph",
+        "selectors": [
+          "#brxe-sivene"
+        ]
+      }
+    ]
+  },
+  "matrix": {
+    "preset": "smoke",
+    "engines": [
+      "chromium",
+      "firefox",
+      "webkit"
+    ],
+    "safari": [
+      [
+        640,
+        900
+      ],
+      [
+        820,
+        1000
+      ],
+      [
+        1280,
+        600
+      ],
+      [
+        1440,
+        900
+      ],
+      [
+        1920,
+        1080
+      ]
+    ]
+  },
+  "selectors": {
+    "regions": [
+      "#brx-content h1",
+      "#brx-content h2"
+    ],
+    "containers": [
+      "#brx-content"
+    ],
+    "sharedTags": [],
+    "cookieNecessary": ".mhcookie-banner.mhcookie-show .mhcookie-accept-required"
+  },
+  "design": {
+    "contextFiles": [],
+    "requirements": [
+      "Homepage H1 must remain exactly two lines.",
+      "Shared page H1; article H1; main H2 preserve heading-xl.",
+      "Check long title line bounds and contact/blog hierarchy."
+    ],
+    "intentionalEffects": []
+  },
+  "scenarios": [],
+  "exceptions": [],
+  "readiness": {
+    "settleMs": 1800,
+    "imagesTimeoutMs": 3000,
+    "maxScrollHeight": 30000
+  },
+  "output": {
+    "directory": "./runs",
+    "publish": "approved-public"
+  },
+  "remoteSafari": {
+    "enabled": true,
+    "publicationConsent": true,
+    "reason": "User-approved public ViVa typography regression, actual desktop Safari only; no website edits."
+  },
+  "specialization": null,
+  "limitations": [
+    "Actual desktop Safari with narrow window is not mobile Safari or physical iPhone.",
+    "No forms submitted. Editorial body excluded.",
+    "Natural animation states; DOM ranges and screenshots require qualification."
+  ]
+}
