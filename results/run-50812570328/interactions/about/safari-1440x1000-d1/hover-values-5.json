@@ -1,0 +1,376 @@
+{
+  "page": "about",
+  "profile": "safari-1440x1000-d1",
+  "state": "hover-values-5",
+  "testKind": "real-desktop-safari-native-pointer",
+  "physicalDevice": false,
+  "before": {
+    "fonts": "loaded",
+    "viewport": {
+      "width": 1440,
+      "dpr": 1,
+      "height": 1000
+    },
+    "cookieVisible": false,
+    "cards": [
+      {
+        "id": "brxe-x35mz4",
+        "hide": "1",
+        "x": 202.5,
+        "hover": false,
+        "y": -108.296875,
+        "width": 328,
+        "transform": "none",
+        "border": "rgba(243, 243, 243, 0.3)",
+        "text": "01Máme sebedisciplínuKlíč k dlouhodobému rozvoji. Pokud chceme být dobrými markeťáky, musíme být k sobě důslední. Kosmonauti se do stratosféry také nedostanou čirou náhodou, podstupují tvrdý fyzický i mentální trénink.",
+        "height": 241.234375,
+        "overflow": false,
+        "parts": [
+          {
+            "outside": false,
+            "text": "01"
+          },
+          {
+            "outside": false,
+            "text": "Máme sebedisciplínu"
+          },
+          {
+            "outside": false,
+            "text": "Klíč k dlouhodobému rozvoji. Pokud chceme být dobrými markeťáky, musíme být k sobě důslední. Kosmonauti se do stratosféry také nedostanou čirou náhodou, podstupují tvrdý fyzický i mentální trénink."
+          }
+        ],
+        "reveal": "0"
+      },
+      {
+        "id": "brxe-n8580d",
+        "hide": "1",
+        "x": 548.5,
+        "hover": false,
+        "y": -108.296875,
+        "width": 328,
+        "transform": "none",
+        "border": "rgba(243, 243, 243, 0.3)",
+        "text": "02Transparentnost a férovostŘíkáme vždy pravdu, držíme lidi v obraze a máme záložní plán, pokud něco nejde podle představ.",
+        "height": 241.234375,
+        "overflow": false,
+        "parts": [
+          {
+            "outside": false,
+            "text": "02"
+          },
+          {
+            "outside": false,
+            "text": "Transparentnost a férovost"
+          },
+          {
+            "outside": false,
+            "text": "Říkáme vždy pravdu, držíme lidi v obraze a máme záložní plán, pokud něco nejde podle představ."
+          }
+        ],
+        "reveal": "0"
+      },
+      {
+        "id": "brxe-8a5mgr",
+        "hide": "1",
+        "x": 894.5,
+        "hover": false,
+        "y": -108.296875,
+        "width": 328,
+        "transform": "none",
+        "border": "rgba(243, 243, 243, 0.3)",
+        "text": "03Chráníme si ViVa kulturuChovej se k druhým tak, jak bys chtěl, aby se oni chovali k tobě.",
+        "height": 241.234375,
+        "overflow": false,
+        "parts": [
+          {
+            "outside": false,
+            "text": "03"
+          },
+          {
+            "outside": false,
+            "text": "Chráníme si ViVa kulturu"
+          },
+          {
+            "outside": false,
+            "text": "Chovej se k druhým tak, jak bys chtěl, aby se oni chovali k tobě."
+          }
+        ],
+        "reveal": "0"
+      },
+      {
+        "id": "brxe-sv4mmu",
+        "hide": "1",
+        "x": 202.5,
+        "hover": false,
+        "y": 150.9375,
+        "width": 328,
+        "transform": "none",
+        "border": "rgba(243, 243, 243, 0.3)",
+        "text": "04Nejsme konvenčníNebojíme se být sami sebou a ukázat, co v nás je. Nedržíme se klasických metod, bádáme po nových způsobech řešení a nechybí nám originalita a humor.",
+        "height": 241.234375,
+        "overflow": false,
+        "parts": [
+          {
+            "outside": false,
+            "text": "04"
+          },
+          {
+            "outside": false,
+            "text": "Nejsme konvenční"
+          },
+          {
+            "outside": false,
+            "text": "Nebojíme se být sami sebou a ukázat, co v nás je. Nedržíme se klasických metod, bádáme po nových způsobech řešení a nechybí nám originalita a humor."
+          }
+        ],
+        "reveal": "0"
+      },
+      {
+        "id": "brxe-48dcuz",
+        "hide": "1",
+        "x": 548.5,
+        "hover": false,
+        "y": 150.9375,
+        "width": 328,
+        "transform": "none",
+        "border": "rgba(243, 243, 243, 0.3)",
+        "text": "05Orientujeme se na budoucnostZ našich zkušeností víme, že nejlepších výsledků klienti i marketéři dosahují na základě dlouhodobé spolupráce. Proto se na budoucnost orientujeme při práci s klienty i na sobě.",
+        "height": 241.234375,
+        "overflow": false,
+        "parts": [
+          {
+            "outside": false,
+            "text": "05"
+          },
+          {
+            "outside": false,
+            "text": "Orientujeme se na budoucnost"
+          },
+          {
+            "outside": false,
+            "text": "Z našich zkušeností víme, že nejlepších výsledků klienti i marketéři dosahují na základě dlouhodobé spolupráce. Proto se na budoucnost orientujeme při práci s klienty i na sobě."
+          }
+        ],
+        "reveal": "0"
+      },
+      {
+        "id": "brxe-k5sp8l",
+        "hide": "1",
+        "x": 894.5,
+        "hover": false,
+        "y": 150.9375,
+        "width": 328,
+        "transform": "none",
+        "border": "rgba(243, 243, 243, 0.3)",
+        "text": "06Komunikace jako základní stavební kámenPravidelná a kvalitní komunikace je pevnými stavebními základy každého formálního i neformálního vztahu.",
+        "height": 241.234375,
+        "overflow": false,
+        "parts": [
+          {
+            "outside": false,
+            "text": "06"
+          },
+          {
+            "outside": false,
+            "text": "Komunikace jako základní stavební kámen"
+          },
+          {
+            "outside": false,
+            "text": "Pravidelná a kvalitní komunikace je pevnými stavebními základy každého formálního i neformálního vztahu."
+          }
+        ],
+        "reveal": "0"
+      }
+    ]
+  },
+  "after": {
+    "fonts": "loaded",
+    "viewport": {
+      "width": 1440,
+      "dpr": 1,
+      "height": 1000
+    },
+    "cookieVisible": false,
+    "cards": [
+      {
+        "id": "brxe-x35mz4",
+        "hide": "1",
+        "x": 202.5,
+        "hover": false,
+        "y": -108.296875,
+        "width": 328,
+        "transform": "none",
+        "border": "rgba(243, 243, 243, 0.3)",
+        "text": "01Máme sebedisciplínuKlíč k dlouhodobému rozvoji. Pokud chceme být dobrými markeťáky, musíme být k sobě důslední. Kosmonauti se do stratosféry také nedostanou čirou náhodou, podstupují tvrdý fyzický i mentální trénink.",
+        "height": 241.234375,
+        "overflow": false,
+        "parts": [
+          {
+            "outside": false,
+            "text": "01"
+          },
+          {
+            "outside": false,
+            "text": "Máme sebedisciplínu"
+          },
+          {
+            "outside": false,
+            "text": "Klíč k dlouhodobému rozvoji. Pokud chceme být dobrými markeťáky, musíme být k sobě důslední. Kosmonauti se do stratosféry také nedostanou čirou náhodou, podstupují tvrdý fyzický i mentální trénink."
+          }
+        ],
+        "reveal": "0"
+      },
+      {
+        "id": "brxe-n8580d",
+        "hide": "1",
+        "x": 548.5,
+        "hover": false,
+        "y": -108.296875,
+        "width": 328,
+        "transform": "none",
+        "border": "rgba(243, 243, 243, 0.3)",
+        "text": "02Transparentnost a férovostŘíkáme vždy pravdu, držíme lidi v obraze a máme záložní plán, pokud něco nejde podle představ.",
+        "height": 241.234375,
+        "overflow": false,
+        "parts": [
+          {
+            "outside": false,
+            "text": "02"
+          },
+          {
+            "outside": false,
+            "text": "Transparentnost a férovost"
+          },
+          {
+            "outside": false,
+            "text": "Říkáme vždy pravdu, držíme lidi v obraze a máme záložní plán, pokud něco nejde podle představ."
+          }
+        ],
+        "reveal": "0"
+      },
+      {
+        "id": "brxe-8a5mgr",
+        "hide": "1",
+        "x": 894.5,
+        "hover": false,
+        "y": -108.296875,
+        "width": 328,
+        "transform": "none",
+        "border": "rgba(243, 243, 243, 0.3)",
+        "text": "03Chráníme si ViVa kulturuChovej se k druhým tak, jak bys chtěl, aby se oni chovali k tobě.",
+        "height": 241.234375,
+        "overflow": false,
+        "parts": [
+          {
+            "outside": false,
+            "text": "03"
+          },
+          {
+            "outside": false,
+            "text": "Chráníme si ViVa kulturu"
+          },
+          {
+            "outside": false,
+            "text": "Chovej se k druhým tak, jak bys chtěl, aby se oni chovali k tobě."
+          }
+        ],
+        "reveal": "0"
+      },
+      {
+        "id": "brxe-sv4mmu",
+        "hide": "1",
+        "x": 202.5,
+        "hover": false,
+        "y": 150.9375,
+        "width": 328,
+        "transform": "none",
+        "border": "rgba(243, 243, 243, 0.3)",
+        "text": "04Nejsme konvenčníNebojíme se být sami sebou a ukázat, co v nás je. Nedržíme se klasických metod, bádáme po nových způsobech řešení a nechybí nám originalita a humor.",
+        "height": 241.234375,
+        "overflow": false,
+        "parts": [
+          {
+            "outside": false,
+            "text": "04"
+          },
+          {
+            "outside": false,
+            "text": "Nejsme konvenční"
+          },
+          {
+            "outside": false,
+            "text": "Nebojíme se být sami sebou a ukázat, co v nás je. Nedržíme se klasických metod, bádáme po nových způsobech řešení a nechybí nám originalita a humor."
+          }
+        ],
+        "reveal": "0"
+      },
+      {
+        "id": "brxe-48dcuz",
+        "hide": "0",
+        "x": 548.5,
+        "hover": true,
+        "y": 146.9375,
+        "width": 328,
+        "transform": "matrix(1, 0, 0, 1, 0, -4)",
+        "border": "rgb(241, 83, 35)",
+        "text": "05Orientujeme se na budoucnostZ našich zkušeností víme, že nejlepších výsledků klienti i marketéři dosahují na základě dlouhodobé spolupráce. Proto se na budoucnost orientujeme při práci s klienty i na sobě.",
+        "height": 241.234375,
+        "overflow": false,
+        "parts": [
+          {
+            "outside": false,
+            "text": "05"
+          },
+          {
+            "outside": false,
+            "text": "Orientujeme se na budoucnost"
+          },
+          {
+            "outside": false,
+            "text": "Z našich zkušeností víme, že nejlepších výsledků klienti i marketéři dosahují na základě dlouhodobé spolupráce. Proto se na budoucnost orientujeme při práci s klienty i na sobě."
+          }
+        ],
+        "reveal": "1"
+      },
+      {
+        "id": "brxe-k5sp8l",
+        "hide": "1",
+        "x": 894.5,
+        "hover": false,
+        "y": 150.9375,
+        "width": 328,
+        "transform": "none",
+        "border": "rgba(243, 243, 243, 0.3)",
+        "text": "06Komunikace jako základní stavební kámenPravidelná a kvalitní komunikace je pevnými stavebními základy každého formálního i neformálního vztahu.",
+        "height": 241.234375,
+        "overflow": false,
+        "parts": [
+          {
+            "outside": false,
+            "text": "06"
+          },
+          {
+            "outside": false,
+            "text": "Komunikace jako základní stavební kámen"
+          },
+          {
+            "outside": false,
+            "text": "Pravidelná a kvalitní komunikace je pevnými stavebními základy každého formálního i neformálního vztahu."
+          }
+        ],
+        "reveal": "0"
+      }
+    ]
+  },
+  "checks": {
+    "equalHeight": true,
+    "heightUnchanged": true,
+    "contentUnchanged": true,
+    "hoverActive": true,
+    "copyVisible": true,
+    "numberExpected": true,
+    "noOverflow": true,
+    "ready": true
+  },
+  "screenshot": "interactions/about/safari-1440x1000-d1/hover-values-5.png"
+}

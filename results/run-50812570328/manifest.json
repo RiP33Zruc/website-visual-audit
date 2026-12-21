@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "project": "viva-values-hover-20261221",
+  "createdAt": "2026-12-21T13:36:08.215Z",
+  "toolVersion": "0.3.0",
+  "methodHash": "0a8721b81019a85ed524b1d5f6ab10392fd6bda7d047a0bd848bd75f9d1f48b6",
+  "configHash": "1c2451fe77cae2c307840758591641f0e53a65bb57e9ad1cd4a4fa94247ebac3",
+  "testKind": "real-desktop-safari",
+  "focus": null,
+  "mode": "focused",
+  "physicalDevice": false,
+  "readOnly": true,
+  "publication": "approved-public",
+  "planned": [
+    {
+      "page": "about",
+      "url": "https://viva.richard-polak.cz/o-nas/",
+      "profile": "safari-640x1000-d1",
+      "kind": "base"
+    },
+    {
+      "page": "about",
+      "url": "https://viva.richard-polak.cz/o-nas/",
+      "profile": "safari-820x1000-d1",
+      "kind": "base"
+    },
+    {
+      "page": "about",
+      "url": "https://viva.richard-polak.cz/o-nas/",
+      "profile": "safari-1440x1000-d1",
+      "kind": "base"
+    },
+    {
+      "page": "career",
+      "url": "https://viva.richard-polak.cz/kariera/",
+      "profile": "safari-640x1000-d1",
+      "kind": "base"
+    },
+    {
+      "page": "career",
+      "url": "https://viva.richard-polak.cz/kariera/",
+      "profile": "safari-820x1000-d1",
+      "kind": "base"
+    },
+    {
+      "page": "career",
+      "url": "https://viva.richard-polak.cz/kariera/",
+      "profile": "safari-1440x1000-d1",
+      "kind": "base"
+    }
+  ],
+  "browserVersions": {
+    "safari": "27.2"
+  },
+  "limitations": [
+    "Actual desktop Safari through SafariDriver; hosted macOS is not a physical Mac/Retina test.",
+    "No mobile Safari/iOS/iPadOS verified.",
+    "Submit listener after navigation and vetted read-only actions; no network-wide POST interception as in Playwright.",
+    "No form scenarios, uploads or arbitrary actions in the native runner. Cookie action must be approved and non-mutating.",
+    "Viewport screenshot is not an exhaustive video/animation/accessibility test."
+  ],
+  "config": {
+    "schemaVersion": 1,
+    "project": "viva-values-hover-20261221",
+    "baseUrl": "https://viva.richard-polak.cz",
+    "scope": {
+      "pages": [
+        {
+          "key": "about",
+          "path": "/o-nas/",
+          "components": [
+            "values"
+          ]
+        },
+        {
+          "key": "career",
+          "path": "/kariera/",
+          "components": [
+            "values"
+          ]
+        }
+      ],
+      "targeted": [
+        {
+          "page": "about",
+          "selectors": [
+            "#brxe-valgrd > .about-value"
+          ]
+        },
+        {
+          "page": "career",
+          "selectors": [
+            "#brxe-valgrd > .about-value"
+          ]
+        }
+      ]
+    },
+    "matrix": {
+      "preset": "smoke",
+      "engines": [
+        "chromium",
+        "firefox",
+        "webkit"
+      ],
+      "safari": [
+        [
+          640,
+          1000
+        ],
+        [
+          820,
+          1000
+        ],
+        [
+          1440,
+          1000
+        ]
+      ]
+    },
+    "selectors": {
+      "regions": [
+        "#brxe-valgrd"
+      ],
+      "containers": [
+        "#brxe-valgrd"
+      ],
+      "sharedTags": [],
+      "cookieNecessary": ".mhcookie-banner.mhcookie-show .mhcookie-accept-required"
+    },
+    "design": {
+      "contextFiles": [],
+      "requirements": [
+        "All six cards have equal height across all rows.",
+        "Native pointer hover must reveal copy without changing card heights or content."
+      ],
+      "intentionalEffects": []
+    },
+    "scenarios": [],
+    "exceptions": [],
+    "readiness": {
+      "settleMs": 1800,
+      "imagesTimeoutMs": 3000,
+      "maxScrollHeight": 30000
+    },
+    "output": {
+      "directory": "./runs",
+      "publish": "approved-public"
+    },
+    "remoteSafari": {
+      "enabled": true,
+      "publicationConsent": true,
+      "reason": "User-approved native Safari card height and hover regression; no website edits."
+    },
+    "specialization": null,
+    "limitations": [
+      "Actual desktop Safari, not physical hardware or iOS Safari.",
+      "Minimum tested window width 640 CSS px.",
+      "No submissions or website mutations."
+    ],
+    "nativeHover": [
+      {
+        "key": "values",
+        "pages": [
+          "about",
+          "career"
+        ],
+        "container": "#brxe-valgrd",
+        "items": ".about-value",
+        "reveal": ".about-value-copy",
+        "hide": ".about-value-number",
+        "hideFromWidth": 641
+      }
+    ]
+  },
+  "platform": "macOS"
+}
