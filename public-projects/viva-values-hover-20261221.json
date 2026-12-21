@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "project": "viva-values-hover-20261221",
+  "baseUrl": "https://viva.richard-polak.cz",
+  "scope": {
+    "pages": [
+      {
+        "key": "about",
+        "path": "/o-nas/",
+        "components": [
+          "values"
+        ]
+      },
+      {
+        "key": "career",
+        "path": "/kariera/",
+        "components": [
+          "values"
+        ]
+      }
+    ],
+    "targeted": [
+      {
+        "page": "about",
+        "selectors": [
+          "#brxe-valgrd > .about-value"
+        ]
+      },
+      {
+        "page": "career",
+        "selectors": [
+          "#brxe-valgrd > .about-value"
+        ]
+      }
+    ]
+  },
+  "matrix": {
+    "preset": "smoke",
+    "engines": [
+      "chromium",
+      "firefox",
+      "webkit"
+    ],
+    "safari": [
+      [
+        640,
+        1000
+      ],
+      [
+        820,
+        1000
+      ],
+      [
+        1440,
+        1000
+      ]
+    ]
+  },
+  "selectors": {
+    "regions": [
+      "#brxe-valgrd"
+    ],
+    "containers": [
+      "#brxe-valgrd"
+    ],
+    "sharedTags": [],
+    "cookieNecessary": ".mhcookie-banner.mhcookie-show .mhcookie-accept-required"
+  },
+  "design": {
+    "contextFiles": [],
+    "requirements": [
+      "All six cards have equal height across all rows.",
+      "Native pointer hover must reveal copy without changing card heights or content."
+    ],
+    "intentionalEffects": []
+  },
+  "scenarios": [],
+  "exceptions": [],
+  "readiness": {
+    "settleMs": 1800,
+    "imagesTimeoutMs": 3000,
+    "maxScrollHeight": 30000
+  },
+  "output": {
+    "directory": "./runs",
+    "publish": "approved-public"
+  },
+  "remoteSafari": {
+    "enabled": true,
+    "publicationConsent": true,
+    "reason": "User-approved native Safari card height and hover regression; no website edits."
+  },
+  "specialization": null,
+  "limitations": [
+    "Actual desktop Safari, not physical hardware or iOS Safari.",
+    "Minimum tested window width 640 CSS px.",
+    "No submissions or website mutations."
+  ],
+  "nativeHover": [
+    {
+      "key": "values",
+      "pages": [
+        "about",
+        "career"
+      ],
+      "container": "#brxe-valgrd",
+      "items": ".about-value",
+      "reveal": ".about-value-copy",
+      "hide": ".about-value-number",
+      "hideFromWidth": 641
+    }
+  ]
+}
