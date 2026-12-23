@@ -1,0 +1,10 @@
+'use strict';
+// Read-only evidence: existing bitmap export and independent macOS screen capture.
+const fs=require('fs'),{execFileSync}=require('child_process'),P=require('./project.cjs');
+async function capture(driver,g,state,stem){if(!g.canvasEvidence||!['mid-flight','height-800-1','scroll-down','scroll-up','scroll-return','progressive-down'].includes(state))return;
+ const result={state,osScreenshot:null,errors:[]};
+ try{execFileSync('/usr/sbin/screencapture',['-x','-t','png',stem+'-macos.png'],{timeout:10000});result.osScreenshot=stem.split(/[\\/]/).pop()+'-macos.png';}catch(e){result.errors.push('macOS capture: '+e.message);}
+ try{const data=await driver.executeScript(function(g){const c=document.querySelector(g.canvas),r=document.querySelector(g.moving),cr=c.getBoundingClientRect(),rr=r.getBoundingClientRect();const style=e=>{const s=getComputedStyle(e);return{tag:e.tagName,id:e.id,classes:typeof e.className==='string'?e.className:'',display:s.display,visibility:s.visibility,opacity:s.opacity,zIndex:s.zIndex,position:s.position,overflow:s.overflow,background:s.backgroundColor,transform:s.transform,filter:s.filter,maskImage:s.maskImage||s.webkitMaskImage,clipPath:s.clipPath,mixBlendMode:s.mixBlendMode}};const ancestors=[];let e=c;while(e&&ancestors.length<10){ancestors.push(style(e));e=e.parentElement;}const points=[15,60,110].map(d=>{const x=cr.left+cr.width/2,y=rr.bottom+d;return{x,y,stack:document.elementsFromPoint(x,y).slice(0,8).map(style)}});const n=document.createElement('canvas');n.width=n.height=1;n.getContext('2d').fillStyle='#ff0000';n.getContext('2d').fillRect(0,0,1,1);return{png:c.toDataURL('image/png'),ancestors,points,neutralReadback:[...n.getContext('2d').getImageData(0,0,1,1).data],screen:{width:screen.width,height:screen.height,screenX,screenY,outerWidth,outerHeight,innerWidth,innerHeight}};},g);const {png,...details}=data;fs.writeFileSync(stem+'-bitmap.png',Buffer.from(png.split(',')[1],'base64'));result.bitmap=stem.split(/[\\/]/).pop()+'-bitmap.png';Object.assign(result,details);}catch(e){result.errors.push('Canvas export: '+e.message);}
+ P.write(stem+'-canvas-evidence.json',result);
+}
+module.exports={capture};
