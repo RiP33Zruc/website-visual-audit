@@ -1,0 +1,77 @@
+{
+  "planned": 3,
+  "captured": 3,
+  "failed": 0,
+  "pending": 0,
+  "entries": [
+    {
+      "page": "home",
+      "url": "https://viva.richard-polak.cz/",
+      "profile": "safari-640x1000-d1",
+      "kind": "base",
+      "status": "captured",
+      "metric": "captures/home/safari-640x1000-d1/scroll-0.json",
+      "screenshot": "captures/home/safari-640x1000-d1/scroll-0.png",
+      "readiness": "ready"
+    },
+    {
+      "page": "home",
+      "url": "https://viva.richard-polak.cz/",
+      "profile": "safari-820x1180-d1",
+      "kind": "base",
+      "status": "captured",
+      "metric": "captures/home/safari-820x1180-d1/scroll-0.json",
+      "screenshot": "captures/home/safari-820x1180-d1/scroll-0.png",
+      "readiness": "ready"
+    },
+    {
+      "page": "home",
+      "url": "https://viva.richard-polak.cz/",
+      "profile": "safari-1440x900-d1",
+      "kind": "base",
+      "status": "captured",
+      "metric": "captures/home/safari-1440x900-d1/scroll-0.json",
+      "screenshot": "captures/home/safari-1440x900-d1/scroll-0.png",
+      "readiness": "ready"
+    }
+  ],
+  "states": [
+    {
+      "page": "home",
+      "url": "https://viva.richard-polak.cz/",
+      "profile": "safari-640x1000-d1",
+      "state": "scroll-122",
+      "status": "captured",
+      "kind": "native-viewport",
+      "metric": "captures/home/safari-640x1000-d1/scroll-122.json",
+      "screenshot": "captures/home/safari-640x1000-d1/scroll-122.png",
+      "readiness": "ready",
+      "at": "2026-12-23T07:07:02.855Z"
+    },
+    {
+      "page": "home",
+      "url": "https://viva.richard-polak.cz/",
+      "profile": "safari-820x1180-d1",
+      "state": "scroll-114",
+      "status": "captured",
+      "kind": "native-viewport",
+      "metric": "captures/home/safari-820x1180-d1/scroll-114.json",
+      "screenshot": "captures/home/safari-820x1180-d1/scroll-114.png",
+      "readiness": "ready",
+      "at": "2026-12-23T07:07:31.774Z"
+    },
+    {
+      "page": "home",
+      "url": "https://viva.richard-polak.cz/",
+      "profile": "safari-1440x900-d1",
+      "state": "scroll-114",
+      "status": "captured",
+      "kind": "native-viewport",
+      "metric": "captures/home/safari-1440x900-d1/scroll-114.json",
+      "screenshot": "captures/home/safari-1440x900-d1/scroll-114.png",
+      "readiness": "ready",
+      "at": "2026-12-23T07:08:01.439Z"
+    }
+  ],
+  "interpretation": "Captured/executed is not a visual pass."
+}

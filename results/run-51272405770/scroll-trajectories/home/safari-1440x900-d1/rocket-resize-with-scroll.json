@@ -1,0 +1,50 @@
+{
+  "page": "home",
+  "profile": "safari-1440x900-d1",
+  "state": "resize-with-scroll",
+  "testKind": "real-desktop-safari-scroll-height",
+  "physicalDevice": false,
+  "reference": {
+    "top": 34,
+    "height": 900,
+    "rocketHeight": 120.140625
+  },
+  "measure": {
+    "scrollY": 184,
+    "moving": {
+      "top": 380.6041564941406,
+      "transform": "matrix(1, 0, 0, 1, -9.039063, -333.442719)",
+      "screenTop": 196.60415649414062,
+      "width": 18.078125,
+      "height": 120.140625
+    },
+    "canvas": {
+      "width": 50,
+      "height": 800
+    },
+    "fonts": "loaded",
+    "cookieVisible": false,
+    "reducedMotion": true,
+    "visualViewport": {
+      "offsetTop": 0,
+      "height": 800
+    },
+    "wrapper": {
+      "top": 34.1875,
+      "height": 800
+    },
+    "viewport": {
+      "width": 1440,
+      "dpr": 1,
+      "height": 800
+    }
+  },
+  "trajectoryError": -0.000010172526003771054,
+  "checks": {
+    "viewport": true,
+    "ready": true,
+    "trajectory": true,
+    "appearance": true
+  },
+  "screenshot": "scroll-trajectories/home/safari-1440x900-d1/rocket-resize-with-scroll.png"
+}

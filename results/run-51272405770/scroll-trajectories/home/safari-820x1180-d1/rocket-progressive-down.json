@@ -1,0 +1,50 @@
+{
+  "page": "home",
+  "profile": "safari-820x1180-d1",
+  "state": "progressive-down",
+  "testKind": "real-desktop-safari-scroll-height",
+  "physicalDevice": false,
+  "reference": {
+    "top": 34,
+    "height": 1180,
+    "rocketHeight": 111.421875
+  },
+  "measure": {
+    "scrollY": 271,
+    "moving": {
+      "top": 387.17413330078125,
+      "transform": "matrix(1, 0, 0, 1, -8.382813, -715.403992)",
+      "screenTop": 116.17413330078125,
+      "width": 16.765625,
+      "height": 111.421875
+    },
+    "canvas": {
+      "width": 50,
+      "height": 1180
+    },
+    "fonts": "loaded",
+    "cookieVisible": false,
+    "reducedMotion": true,
+    "visualViewport": {
+      "offsetTop": 0,
+      "height": 1180
+    },
+    "wrapper": {
+      "top": 34,
+      "height": 1180
+    },
+    "viewport": {
+      "width": 820,
+      "dpr": 1,
+      "height": 1180
+    }
+  },
+  "trajectoryError": 0.000007241459229589964,
+  "checks": {
+    "viewport": true,
+    "ready": true,
+    "trajectory": true,
+    "appearance": true
+  },
+  "screenshot": "scroll-trajectories/home/safari-820x1180-d1/rocket-progressive-down.png"
+}

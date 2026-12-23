@@ -1,0 +1,51 @@
+{
+  "page": "home",
+  "profile": "safari-820x1180-d1",
+  "state": "scroll-down",
+  "testKind": "real-desktop-safari-scroll-height",
+  "physicalDevice": false,
+  "reference": {
+    "top": 34,
+    "height": 1180,
+    "rocketHeight": 111.421875
+  },
+  "measure": {
+    "scrollY": 231,
+    "moving": {
+      "top": 507.91741943359375,
+      "transform": "matrix(1, 0, 0, 1, -8.382813, -594.660706)",
+      "screenTop": 276.91741943359375,
+      "width": 16.765625,
+      "height": 111.421875
+    },
+    "canvas": {
+      "width": 50,
+      "height": 1180
+    },
+    "fonts": "loaded",
+    "cookieVisible": false,
+    "reducedMotion": true,
+    "visualViewport": {
+      "offsetTop": 0,
+      "height": 1180
+    },
+    "wrapper": {
+      "top": 34,
+      "height": 1180
+    },
+    "viewport": {
+      "width": 820,
+      "dpr": 1,
+      "height": 1180
+    }
+  },
+  "trajectoryError": 0.0000024138197431966546,
+  "checks": {
+    "viewport": true,
+    "ready": true,
+    "trajectory": true,
+    "appearance": true,
+    "direction": true
+  },
+  "screenshot": "scroll-trajectories/home/safari-820x1180-d1/rocket-scroll-down.png"
+}

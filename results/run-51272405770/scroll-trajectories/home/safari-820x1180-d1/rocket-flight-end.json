@@ -1,0 +1,50 @@
+{
+  "page": "home",
+  "profile": "safari-820x1180-d1",
+  "state": "flight-end",
+  "testKind": "real-desktop-safari-scroll-height",
+  "physicalDevice": false,
+  "reference": {
+    "top": 34,
+    "height": 1180,
+    "rocketHeight": 111.421875
+  },
+  "measure": {
+    "scrollY": 398,
+    "moving": {
+      "top": 34,
+      "transform": "matrix(1, 0, 0, 1, -8.382813, -1068.578125)",
+      "screenTop": -364,
+      "width": 16.765625,
+      "height": 111.421875
+    },
+    "canvas": {
+      "width": 50,
+      "height": 1180
+    },
+    "fonts": "loaded",
+    "cookieVisible": false,
+    "reducedMotion": true,
+    "visualViewport": {
+      "offsetTop": 0,
+      "height": 1180
+    },
+    "wrapper": {
+      "top": 34,
+      "height": 1180
+    },
+    "viewport": {
+      "width": 820,
+      "dpr": 1,
+      "height": 1180
+    }
+  },
+  "trajectoryError": 0,
+  "checks": {
+    "viewport": true,
+    "ready": true,
+    "trajectory": true,
+    "appearance": true
+  },
+  "screenshot": "scroll-trajectories/home/safari-820x1180-d1/rocket-flight-end.png"
+}
