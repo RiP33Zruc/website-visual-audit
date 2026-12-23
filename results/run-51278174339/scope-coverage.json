@@ -1,0 +1,33 @@
+{
+  "planned": 1,
+  "captured": 1,
+  "failed": 0,
+  "pending": 0,
+  "entries": [
+    {
+      "page": "home",
+      "url": "https://viva.richard-polak.cz/",
+      "profile": "safari-1440x900-d1",
+      "kind": "base",
+      "status": "captured",
+      "metric": "captures/home/safari-1440x900-d1/scroll-0.json",
+      "screenshot": "captures/home/safari-1440x900-d1/scroll-0.png",
+      "readiness": "ready"
+    }
+  ],
+  "states": [
+    {
+      "page": "home",
+      "url": "https://viva.richard-polak.cz/",
+      "profile": "safari-1440x900-d1",
+      "state": "scroll-114",
+      "status": "captured",
+      "kind": "native-viewport",
+      "metric": "captures/home/safari-1440x900-d1/scroll-114.json",
+      "screenshot": "captures/home/safari-1440x900-d1/scroll-114.png",
+      "readiness": "ready",
+      "at": "2026-12-23T07:41:03.905Z"
+    }
+  ],
+  "interpretation": "Captured/executed is not a visual pass."
+}

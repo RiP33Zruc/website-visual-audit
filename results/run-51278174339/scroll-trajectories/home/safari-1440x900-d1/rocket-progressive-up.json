@@ -1,0 +1,61 @@
+{
+  "page": "home",
+  "profile": "safari-1440x900-d1",
+  "state": "progressive-up",
+  "testKind": "real-desktop-safari-scroll-height",
+  "physicalDevice": false,
+  "reference": {
+    "top": 34,
+    "height": 900,
+    "rocketHeight": 120.140625
+  },
+  "measure": {
+    "scrollY": 169,
+    "moving": {
+      "top": 423.9296875,
+      "transform": "matrix(1, 0, 0, 1, -9.039063, -389.929688)",
+      "screenTop": 254.9296875,
+      "width": 18.078125,
+      "height": 120.140625
+    },
+    "canvas": {
+      "height": 900,
+      "zIndex": "auto",
+      "display": "block",
+      "width": 50,
+      "rect": {
+        "top": -135,
+        "width": 50,
+        "left": 687.5,
+        "height": 900
+      },
+      "opacity": "1",
+      "nonTransparentPixels": 1115,
+      "visibility": "visible"
+    },
+    "fonts": "loaded",
+    "cookieVisible": false,
+    "reducedMotion": true,
+    "visualViewport": {
+      "offsetTop": 0,
+      "height": 900
+    },
+    "wrapper": {
+      "top": 34,
+      "height": 900
+    },
+    "viewport": {
+      "width": 1440,
+      "dpr": 1,
+      "height": 900
+    }
+  },
+  "trajectoryError": 0,
+  "checks": {
+    "viewport": true,
+    "ready": true,
+    "trajectory": true,
+    "appearance": true
+  },
+  "screenshot": "scroll-trajectories/home/safari-1440x900-d1/rocket-progressive-up.png"
+}
