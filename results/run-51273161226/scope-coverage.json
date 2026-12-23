@@ -1,0 +1,17 @@
+{
+  "planned": 1,
+  "captured": 0,
+  "failed": 0,
+  "pending": 1,
+  "entries": [
+    {
+      "page": "home",
+      "url": "https://viva.richard-polak.cz/",
+      "profile": "safari-1440x900-d1",
+      "kind": "base",
+      "status": "pending"
+    }
+  ],
+  "states": [],
+  "interpretation": "Captured/executed is not a visual pass."
+}
