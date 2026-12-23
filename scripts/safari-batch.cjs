@@ -2,12 +2,12 @@
 // Derived from the successful native batch/focused pilots. Actual SafariDriver.
 const fs=require('fs'),path=require('path'),{Builder,By}=require('selenium-webdriver'),P=require('./project.cjs'),inspect=require('./dom-audit.cjs'),measure=require('./measure.cjs');
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
-async function safari(a){const p=P.load(a.config),remote=!!process.env.GITHUB_ACTIONS;require('./safari-hover.cjs').validate(p.config);require('./safari-slider-pair.cjs').validate(p.config);
+async function safari(a){const p=P.load(a.config),remote=!!process.env.GITHUB_ACTIONS;require('./safari-hover.cjs').validate(p.config);require('./safari-slider-pair.cjs').validate(p.config);require('./safari-scroll-trajectory.cjs').validate(p.config);
  if(process.platform!=='darwin')throw Error('Real Safari requires macOS; Windows WebKit is not a substitute');
  if(remote){if(process.env.GITHUB_REPOSITORY!=='RiP33Zruc/website-visual-audit'||process.env.PUBLIC_AUDIT_CONSENT!=='true')throw Error('Public repository and explicit publication consent required');if(!p.config.remoteSafari?.enabled||p.config.remoteSafari.publicationConsent!==true||p.config.output?.publish!=='approved-public')throw Error('Manifest must approve public screenshots/metrics');for(const page of p.pages){const u=new URL(page.url);if(u.protocol!=='https:'||u.search)throw Error('Remote targets must be public HTTPS without query strings');}if(p.config.design?.contextFiles?.length)throw Error('No private context files in public CI');}
  const pages=P.selection(p,{...a,engine:undefined,profiles:undefined}).pages,profiles=(p.config.matrix?.safari||[[1280,600],[1440,900],[1920,1080]]).map(v=>P.profile({engine:'safari',width:v[0],height:v[1],dpr:1}));
  const run=P.initRun(p,a,{pages,profiles},'real-desktop-safari');run.manifest.publication=remote?'approved-public':'local-only';run.manifest.limitations=['Actual desktop Safari through SafariDriver; hosted macOS is not a physical Mac/Retina test.','No mobile Safari/iOS/iPadOS verified.','Submit listener after navigation and vetted read-only actions; no network-wide POST interception as in Playwright.','No form scenarios, uploads or arbitrary actions in the native runner. Cookie action must be approved and non-mutating.','Viewport screenshot is not an exhaustive video/animation/accessibility test.'];P.write(run.file,run.manifest);
- let driver,failures=0;try{driver=await new Builder().forBrowser('safari').build();await driver.manage().setTimeouts({pageLoad:45000,script:15000});const caps=await driver.getCapabilities();P.browserVersion(run,'safari',caps.get('browserVersion'));run.manifest.platform=caps.get('platformName');P.write(run.file,run.manifest);
+ let driver,failures=0;try{driver=await new Builder().forBrowser('safari').build();await driver.manage().setTimeouts({pageLoad:45000,script:15000});const caps=await driver.getCapabilities();P.browserVersion(run,'safari',caps.get('browserVersion'));run.manifest.platform=caps.get('platformName');run.manifest.macosVersion=require('child_process').execFileSync('sw_vers',['-productVersion'],{encoding:'utf8'}).trim();P.write(run.file,run.manifest);
  for(const item of pages)for(const profile of profiles){try{
   await driver.manage().window().setRect({width:profile.width,height:profile.height});let actual=await driver.executeScript('return {w:innerWidth,h:innerHeight}');await driver.manage().window().setRect({width:2*profile.width-actual.w,height:2*profile.height-actual.h});await sleep(600);await driver.get(item.url);
   await driver.executeScript('document.addEventListener("submit",e=>e.preventDefault(),true)');await driver.executeAsyncScript('const done=arguments[arguments.length-1];Promise.race([document.fonts.ready,new Promise(r=>setTimeout(r,8000))]).then(()=>done())');
@@ -23,6 +23,7 @@ async function safari(a){const p=P.load(a.config),remote=!!process.env.GITHUB_AC
   }
   await require('./safari-hover.cjs').run(driver,p,item,profile,run);
   await require('./safari-slider-pair.cjs').run(driver,p,item,profile,run);
+  await require('./safari-scroll-trajectory.cjs').run(driver,p,item,profile,run);
   console.log(item.key,profile.id,'executed');
  }catch(e){failures++;P.append(path.join(run.root,'coverage.jsonl'),{page:item.key,profile:profile.id,status:'failed',error:e.message});console.error(e.message);}}
  }finally{await driver?.quit();}return {run:run.root,failures};}

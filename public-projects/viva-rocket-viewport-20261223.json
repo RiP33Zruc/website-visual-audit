@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "project": "viva-rocket-viewport-20261223",
+  "baseUrl": "https://viva.richard-polak.cz",
+  "scope": {
+    "pages": [
+      {
+        "key": "home",
+        "path": "/",
+        "components": [
+          "rocket-scroll-animation"
+        ]
+      }
+    ],
+    "targeted": [
+      {
+        "page": "home",
+        "selectors": [
+          ".raketa-anim-wrapper"
+        ]
+      }
+    ]
+  },
+  "matrix": {
+    "preset": "smoke",
+    "engines": [
+      "chromium",
+      "firefox",
+      "webkit"
+    ],
+    "safari": [
+      [
+        640,
+        1000
+      ],
+      [
+        820,
+        1180
+      ],
+      [
+        1440,
+        900
+      ]
+    ]
+  },
+  "selectors": {
+    "regions": [
+      "#brxe-inxzpb"
+    ],
+    "containers": [
+      ".raketa-anim-wrapper"
+    ],
+    "sharedTags": [],
+    "cookieNecessary": ".mhcookie-banner.mhcookie-show .mhcookie-accept-required"
+  },
+  "design": {
+    "contextFiles": [],
+    "requirements": [
+      "Rocket retains document trajectory through height-only viewport changes.",
+      "Scroll down and up moves the rocket along the unchanged original scroll curve."
+    ],
+    "intentionalEffects": []
+  },
+  "scenarios": [],
+  "exceptions": [],
+  "readiness": {
+    "settleMs": 1800,
+    "imagesTimeoutMs": 3000,
+    "maxScrollHeight": 30000
+  },
+  "output": {
+    "directory": "./runs",
+    "publish": "approved-public"
+  },
+  "remoteSafari": {
+    "enabled": true,
+    "publicationConsent": true,
+    "reason": "User-approved actual Safari rocket viewport-height and bidirectional-scroll regression; public consent persists for ViVa."
+  },
+  "specialization": null,
+  "limitations": [
+    "Actual desktop Safari window resizing is not iPhone address-bar animation.",
+    "No physical device or FPS measurement.",
+    "No website changes or form submissions."
+  ],
+  "nativeScrollTrajectories": [
+    {
+      "key": "rocket",
+      "pages": [
+        "home"
+      ],
+      "wrapper": ".raketa-anim-wrapper",
+      "moving": "#raketa",
+      "canvas": ".raketa-canvas",
+      "distanceFactor": 0.3,
+      "heightDelta": 100,
+      "cycles": 2
+    }
+  ]
+}
